@@ -228,6 +228,36 @@
       "prompt": "Under section 191(13) can I skip the CCMA and go straight to the Labour Court about the detriment I suffered for whistleblowing?",
       "expected_output": "No. s 191(13)(b) deems the referral made under s 191(5)(b), so conciliation comes first; PDA s 4(2)(b) allows the Labour Court route if conciliation fails. Refer within 90 days (s 191(1)(b)). Also mentions the PDA s 4(1)/(1B) damages route.",
       "files": []
+    },
+    {
+      "id": 39,
+      "prompt": "Our employer (420 staff) issued a section 189(3) notice on Monday 2 November 2026 proposing 45 retrenchments and didn't ask for a facilitator. Can our union still get one?",
+      "expected_output": "Confirms s 189A applies (s 189A(1)). s 189A(3)(b): the CCMA must appoint a facilitator if consulting parties representing the majority of the employees to be dismissed requested facilitation and notified the Commission within 15 days of the notice: 15 days from 2 Nov 2026 is Tue 17 Nov 2026 (Interpretation Act s 4), now passed, so only an agreed facilitator under s 189A(4) remains. Without one, no CCMA referral until 30 days after the notice (s 189A(8)(a)): Wed 2 Dec 2026.",
+      "files": []
+    },
+    {
+      "id": 40,
+      "prompt": "We've been given retrenchment notices under s 189A. Can the union strike and also take the fairness of the reason to the Labour Court?",
+      "expected_output": "No. s 189A(7)(b) / (8)(b)(ii): a registered union or the employees given notice may either give strike notice under s 64(1)(b) or (d) or refer the fair-reason dispute to the Labour Court under s 191(11). s 189A(10)(a) bars doing both for the same dismissal; s 189A(10)(b): a union's strike notice bars its members from the Labour Court route and deems their referrals withdrawn. Advises making the election deliberately.",
+      "files": []
+    },
+    {
+      "id": 41,
+      "prompt": "The employer skipped consultation steps in our large-scale retrenchment. What can the Labour Court order, and should I rely on the s 189A(19) test?",
+      "expected_output": "s 189A(13)(a)-(d): order compelling a fair procedure, interdict against dismissing before compliance, reinstatement until compliance, compensation only if (a)-(c) inappropriate; application within 30 days of the notice of termination (s 189A(17)). s 189A(19) was deleted by s 33(b) of Act 6 of 2014 and must not be cited.",
+      "files": []
+    },
+    {
+      "id": 42,
+      "prompt": "I earn 22% less than male colleagues doing substantially the same job. My employer says it's seniority and market rates. Which regulations apply and how do I answer that?",
+      "expected_output": "Employment Equity Regulations, 2025 (GN 6125, GG 52515, 15 April 2025), which repealed the 2014 Regulations (GG 37873). Regs 4-6 for same/substantially the same/equal value; reg 7(1)(a) seniority and (f) market value are listed factors, but reg 7(2) requires the employer to establish under s 11 that each is not biased on a listed ground and is applied proportionately. Must NOT cite the 2014 regulations as current.",
+      "files": []
+    },
+    {
+      "id": 43,
+      "prompt": "Can I take my equal-pay case to CCMA arbitration and claim all my back-pay since 2021 as damages?",
+      "expected_output": "EEA s 48(2): a CCMA award under s 10(6)(aA) or (b) may include s 50(2)(a)-(c) orders, but damages may not exceed the amount in the BCEA s 6(3) determination (fetch the current figure, no hardcoding). The Labour Court (s 10(6)(a), s 50(2)) has no such cap, so if the loss exceeds the threshold amount, prefer the Labour Court. Also flags the six-month s 10(2) period and condonation for older periods.",
+      "files": []
     }
   ]
 }
