@@ -24,6 +24,10 @@ FORBIDDEN = [
     ("*", r"Notice 3941[^.\n]{0,80}(levy|rate|Main Agreement)", "Notice 3941 renews RAECA only and carries no rates"),
     ("*", r"(Rules period, not the Act|come from the CCMA Rules, not the Act|set by the CCMA Rules, not the Act)", "the 90-day arbitration request period is LRA s 136(1)(b)"),
     ("*", r"s 91[^.\n]{0,40}applies to (RMA|a licensee|the licensee)", "s 91(1) names decisions of the Commissioner only"),
+    ("*", r"(OCR text of the gazette|read from OCR text|check the page image before quoting)", "CCMA Rules now checked against the page images"),
+    ("*", r"no joinder of a party not cited", "CCMA Rule 26 allows joinder at any stage before the arbitration ends"),
+    ("*", r"exclude Saturdays, Sundays and public holidays from that count", "CCMA Rule 3 counts calendar days"),
+    ("*", r"unless the parties consent or the commissioner allows", "Rule 25(1)(c)(i) needs the commissioner and all other parties to consent"),
     ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
 ]
 # (file, regex that MUST match, why)
@@ -41,6 +45,9 @@ REQUIRED = [
     ("SKILL.md", r"s 136\(1\)\(b\)", "arbitration request period"),
     ("SKILL.md", r"GN 4208, GG 55620", "CCMA Rules 2026"),
     ("references/lra-ccma.md", r"Stellenbosch Farmers' Winery", "credibility test"),
+    ("references/lra-ccma.md", r"checked against the gazette page images", "CCMA Rules verified against the scan"),
+    ("references/lra-ccma.md", r"Rule 26\(1\)", "joinder rule"),
+    ("SKILL.md", r"a \"day\" is a calendar day", "CCMA Rule 3 counting"),
     ("references/lra-ccma.md", r"Rule 25\(1\)\(c\)", "legal representation rule"),
     ("references/coida.md", r"reg 2\(3\)", "regulation 2(3) read in full"),
     ("references/coida.md", r"no express route against a licensee", "licensee objection gap"),
