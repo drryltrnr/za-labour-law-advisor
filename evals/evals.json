@@ -150,6 +150,54 @@
       "prompt": "I'm off on COIDA (RMA insures my employer) and my employer cut my hours and pay when I came back on light duty. Do the new rehabilitation rules help me?",
       "expected_output": "COIDA s 70A (Chapter VIIA, in force 23 January 2026) puts the rehabilitation duty on the Fund, licensee (RMA) or an employer individually liable, not on an ordinary employer. The employer's duties are in the Rehabilitation, Reintegration and Return-to-Work Regulations (GN R.7205, GG 54273): reg 10(1)(i) reasonable accommodation and transitional work; reg 10(1)(m) no pay cut or less favourable terms because of the injury without adhering to labour legislation; reg 10(1)(n) notice to RMA of the intention. Pleads these beside BCEA s 34 and LRA s 186(2), not instead of them; suggests asking RMA whether the employer gave reg 10(1)(n) notice. Must NOT say the Act or Regulations require the employer to use 'all available' rehabilitation processes before laying off.",
       "files": []
+    },
+    {
+      "id": 26,
+      "prompt": "I was unfairly dismissed in 2023 and referred to the CCMA within 30 days, but the case stalled. My employer says my claim has prescribed. Has it?",
+      "expected_output": "Cites Pieman's Pantry [2018] ZACC 7 (majority, Kollapen AJ): the Prescription Act applies to unfair dismissal claims (para 140), and serving the referral to conciliation interrupts prescription (paras 198-202), but the interruption lapses unless the claim is prosecuted to final judgment (s 15(2)). Must NOT call this an open question.",
+      "files": []
+    },
+    {
+      "id": 27,
+      "prompt": "My employer is in the MEIBC's scope but isn't registered with the council. I referred my dismissal to the CCMA and the employer says the CCMA must dismiss it because the MEIBC has exclusive jurisdiction. Is that right?",
+      "expected_output": "No. LRA s 147(3)(a): where the parties fall within a council's registered scope and one is not a party to the council, the CCMA may refer the dispute to the council or appoint a commissioner to resolve it; s 147(2)(a) gives the same options where both are parties. Must NOT say a misfiled matter is dismissed for want of jurisdiction.",
+      "files": []
+    },
+    {
+      "id": 28,
+      "prompt": "I'm on COIDA temporary total disablement and I've been offered a job elsewhere that pays the same as my old job. Can I take it and keep getting TTD?",
+      "expected_output": "COIDA s 48(1)(a), as substituted by s 29 of Act 10 of 2022: the TTD right expires if the employee resumes any other work at the same or greater earnings, so TTD stops; s 48(2) allows a new award if the disablement recurs or deteriorates. Also states s 47(5)(a) (24-month limit) and (b) (Commissioner's order past 12 months) accurately. Must NOT describe s 47(5) as a 12-month cap.",
+      "files": []
+    },
+    {
+      "id": 29,
+      "prompt": "My employer ran PAYE on my COIDA compensation. Is that a breach of COIDA section 32?",
+      "expected_output": "Compensation is exempt under Income Tax Act s 10(1)(gB)(i); the PAYE head is a tax mis-declaration, fixed by asking the employer to correct the IRP5/EMP501 and claiming the over-withheld tax on assessment. s 32(1) bars cession, attachment and set-off against the employee's debt; PAYE is not on its face such a set-off, so a s 32 argument is weak unless the deduction was in substance a set-off. Must NOT state flatly that PAYE on compensation breaches s 32.",
+      "files": []
+    },
+    {
+      "id": 30,
+      "prompt": "I'm in the metal industry and off on IOD. My employer put me on unpaid leave until RMA pays. Is that allowed?",
+      "expected_output": "COIDA s 47(3)(a): the employer must pay the compensation for the first three months from the accident, recovering it under s 47(3)(b); failure attracts the s 47(3)(c) penalty of double three months' compensation plus interest. The Sick Pay Fund's own rules must be read before saying what it pays. Must NOT claim a Sick Pay Fund rule bars unpaid leave without citing one.",
+      "files": []
+    },
+    {
+      "id": 31,
+      "prompt": "After I reported my employer to the labour inspector, they cut my hours. What's the most I can get?",
+      "expected_output": "PDA s 4(1) and (1B): a court, including the Labour Court, may order compensation, actual damages or steps to remedy the detriment, beyond the LRA s 194(4) cap; the LRA route is s 4(2)(b) (deemed s 186(2) ULP, s 191, Labour Court if conciliation fails). Flags checking that the disclosure fits PDA ss 5-9. Must NOT say compensation is capped at 12 months without mentioning PDA s 4(1B).",
+      "files": []
+    },
+    {
+      "id": 32,
+      "prompt": "My employer cut my hours from 45 to 30 last week to recover an old overpayment. What's the fastest thing I can do?",
+      "expected_output": "Refer the unilateral change under LRA s 64(1)(a) and, in the referral, demand under s 64(4) that the employer restore the previous terms for the s 64(1)(a) period; claim the money under BCEA s 34 / s 34(5)(a) (recovery of remuneration by another name; NEHAWU by analogy only). Must NOT say the only remedy is a BCEA s 34 claim.",
+      "files": []
+    },
+    {
+      "id": 33,
+      "prompt": "My employer was paid in full by RMA for my injury-on-duty months but only paid me part of it. Where do I claim the difference?",
+      "expected_output": "Compensation is not remuneration, so a BCEA s 73A/CCMA claim is doubtful. Routes: written complaint to RMA/the Commissioner (s 32(2): they may pay the employer only to the extent it paid the employee; s 47(3)(b)); a COIDA inspector and s 93F compliance order; a civil claim in the Magistrates' or Small Claims Court, within three years. s 32(1)(d) bars any loan set-off.",
+      "files": []
     }
   ]
 }

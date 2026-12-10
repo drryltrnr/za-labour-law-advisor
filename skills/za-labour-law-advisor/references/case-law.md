@@ -34,6 +34,7 @@ Add each case to the audit trail (SKILL.md Section 7, item 1) with: neutral cita
 ## Opened and pinned
 
 * *Stellenbosch Farmers' Winery Group Ltd v Martell & Cie SA* [2002] ZASCA 98, 2003 (1) SA 11 (SCA), 6 September 2002 (SAFLII, read 10 December 2026) — para 5: the technique for resolving two irreconcilable versions (credibility, reliability, probabilities, then onus).
+* *Food and Allied Workers Union obo Gaoshubelwe v Pieman's Pantry (Pty) Ltd* [2018] ZACC 7 (CCT 236/16), 20 March 2018 (Constitutional Court collections site, read 10 December 2026) — majority judgment of Kollapen AJ, paras [138]–[215], seven judges: the Prescription Act applies to LRA unfair dismissal claims (para 140); a referral to conciliation commences proceedings for the recovery of the debt and so interrupts prescription (paras 198–202). Zondi AJ (paras [1]–[76]) and Zondo DCJ (paras [77]–[137]) are the minority.
 
 ## Worked example — NWPL v NEHAWU
 

@@ -32,6 +32,7 @@ The neutral citation, parties and date were confirmed in the SAFLII listing. The
 * *North West Provincial Legislature v NEHAWU obo 158 Members* (JA17/22) [2023] ZALAC 12 (21 June 2023) — **opened 10 December 2026:** unilateral salary deductions to recover strike-period pay; paras 5, 15, 18, 21. Not about hours cuts or s 34(5) (`case-law.md`)
 * *Public Servants Association obo Ubogu v Head of the Department of Health, Gauteng* (CCT6/17, CCT14/17) [2017] ZACC 45 (7 December 2017)
 * *Stellenbosch Farmers' Winery Group Ltd v Martell & Cie SA* (427/01) [2002] ZASCA 98 (6 September 2002) — **opened 10 December 2026:** para 5, credibility, reliability and probabilities
+* *FAWU obo Gaoshubelwe v Pieman's Pantry (Pty) Ltd* [2018] ZACC 7 (20 March 2018) — **opened 10 December 2026:** majority paras 140, 198–202, referral to conciliation interrupts prescription
 * *Assign Services (Pty) Ltd v NUMSA* (CCT194/17) [2018] ZACC 22 (26 July 2018)
 
 ## Commentary relied on for the 2026 points above
