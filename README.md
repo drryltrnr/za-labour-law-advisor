@@ -62,6 +62,18 @@ Plugins need a paid Claude plan. Once installed, the skill activates automatical
 
 If you previously saved this as a standalone skill (the `.skill` package), turn that skill off after installing the plugin so the two copies don't compete.
 
+### Skill only (no plugin)
+
+For anyone who wants the skill without the plugin:
+
+1. Download `za-labour-law-advisor.skill` from the [latest release](https://github.com/drryltrnr/za-labour-law-advisor/releases/latest). It is a ZIP of the skill folder (`SKILL.md` plus `references/`). If an upload screen refuses the extension, rename it to `.zip`.
+2. **claude.ai or the desktop app:** open **Plugins** in the sidebar (claude.ai/plugins), choose **Add → Upload**, and select the file. If your sidebar still shows **Customize**, go to **Customize → Skills → + → Create skill → Upload a skill**. Skills saved to your account also sync into Claude Code sessions signed in to the same account.
+3. **Claude Code (local only):** unzip it so the folder sits at `~/.claude/skills/za-labour-law-advisor/` (personal) or `.claude/skills/za-labour-law-advisor/` in a project.
+4. **Updating:** a skill-only install never updates itself. Watch the repository's releases (**Watch → Custom → Releases**), and for each new version download the new `.skill`, then delete or replace the old copy before uploading. Two versions side by side give conflicting answers.
+5. **Don't run both:** if you also install the plugin, turn the standalone skill off (or remove the plugin). Only one copy should be active.
+
+The skill and the plugin carry the same files; `scripts/build_plugin.py` builds both from `skills/`.
+
 To build the packages yourself, run `python3 scripts/build_plugin.py`. It writes `dist/za-labour-law-advisor.plugin` (manifest, README, LICENSE and every file under `skills/`) and `dist/za-labour-law-advisor.skill` (the skill folder alone — `SKILL.md` plus `references/` — for a Claude **Save skill** upload), and refuses to build if `SKILL.md` points to a reference file that is missing.
 
 Releases are published by `.github/workflows/release.yml`, which builds both packages and attaches them to a GitHub release. Run it from the Actions tab with the tag (e.g. `v0.3.0`) to create that tag at the commit it runs on, or push a `v*` tag. The notes come from `release-notes/<tag>.md` if it exists, else the tag message. The tag must match the version in `.claude-plugin/plugin.json`, and an existing tag must point at the commit the workflow runs on.
