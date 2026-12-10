@@ -30,8 +30,11 @@ The core `SKILL.md` holds the method — the working sequence, the verification 
 | `leaving-employment.md` | Stay, resign or claim constructive dismissal; earning during a COIDA claim |
 | `pleading-hygiene.md` | Checks for anything signed, sworn, filed or served |
 | `watch-list.md` | Items that change on known dates, and points not yet confirmed against primary text |
+| `case-law.md` | Finding, opening and pinning judgments (SAFLII, lawlibrary.org.za, legal-research connectors) |
 
 They are part of the skill: the package must contain the whole skill folder (see Installing). `evals/evals.json` holds test prompts with known answers for checking the skill after an edit; it is not packaged.
+
+**Testing before a release.** Run `python3 scripts/check_skill.py`: it fails if a fixed error comes back (for example COIDA s 39(1) as thirty days, the s 34(2)(d) cap applied to a recovery, three years cited to s 43, a hardcoded rand figure) or a required correction goes missing. Then run the prompts in `evals/evals.json` against the built skill and compare each answer with its expected output.
 
 It also plans a worker's exit — stay, resign, or claim constructive dismissal — with each consequence for UIF, the onus of proof and any open claim, and tells the user plainly when a matter needs a practitioner (Legal Aid SA, SASLAW Pro Bono, law clinics).
 

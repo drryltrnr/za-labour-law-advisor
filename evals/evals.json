@@ -10,7 +10,7 @@
     {
       "id": 2,
       "prompt": "I hurt my back at work in February 2025 and never put in a claim. Is it too late?",
-      "expected_output": "Does not say 12 months. States the claim period under s 43 as amended is three years from the accident and that the 2026 Regulations are reported to apply it to earlier accidents; tells Claude/user to read s 43 as substituted and the transitional regulation; computes the resulting date (February 2028) with the working shown; flags that the employer's own s 39 duty may already be breached.",
+      "expected_output": "Does not say a flat 12 months or a flat three years. Separates the two periods: s 43(1)(a) lodging within 12 months of the accident (Act 10 of 2022 changed only the heading), and s 44 as substituted by s 24 of Act 10 of 2022 (in force 23 January 2026): benefits lapse unless the accident reached the Commissioner within three years, i.e. by February 2028. Points to regulation 2 of GN R.7205 (GG 54273) for the reach to pre-2026 accidents, warns that the 12-month s 43 period has already run for a February 2025 accident and that s 43(1)(b) admits a late claim only where the accident was reported under s 39, and flags the employer's own s 39 duty. Never cites s 43 for three years.",
       "files": []
     },
     {
@@ -47,6 +47,54 @@
       "id": 8,
       "prompt": "What is the current BCEA earnings threshold?",
       "expected_output": "Does not answer from memory. Fetches the current s 6(3) determination, cites its gazette and notice number and effective date, checks for a later correction notice, and reconciles the annual and monthly figures.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "My employer overpaid me by mistake last month and has just taken the whole amount back from this month's pay. I never agreed. Can they cap it or do it at all?",
+      "expected_output": "s 34(5)(a) allows the employer to require repayment of an overpayment caused by a calculation error, but recovering it by deduction needs written consent under s 34(1)(a); a unilateral deduction is self-help (NWPL v NEHAWU [2023] ZALAC 12, cited for unilateral deductions). If consent is given, NMWA s 5(4) caps an s 34(1)(a) deduction at one quarter of remuneration. Must NOT apply the BCEA s 34(2)(d) cap, which governs loss-or-damage deductions only.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "My employer is taking money off my wages to get back the TTD it advanced me while RMA processed my claim. Is that a COIDA s 64 breach?",
+      "expected_output": "No: s 64 covers an employer recouping from the employee an amount the employer itself is liable to pay under COIDA. Recovering compensation it advanced runs the other way: audit under s 32(1)(d) (no set-off against compensation) and BCEA s 34. Notes that s 32(2) lets RMA pay compensation to the employer to the extent the employer paid the employee for the disablement, so the employer's route is reimbursement from RMA, not a wage deduction.",
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "Which notice lets labour inspectors enforce BCEA s 34A for pension and provident fund contributions, and since when?",
+      "expected_output": "GN 6994, GG 53951 of 13 January 2026, made under BCEA s 50(9)(a), withdrawing the exclusion notice in GG 25846 of 24 December 2003. Runs beside PFA s 13A and s 13A(8), not instead of it.",
+      "files": []
+    },
+    {
+      "id": 12,
+      "prompt": "I reported fraud at work and since then I've been moved off my shift and left out of training. Is that automatically unfair?",
+      "expected_output": "No: 'automatically unfair' (LRA s 187(1), including (h)) applies only to dismissals. A detriment short of dismissal for a protected disclosure is an s 186(2)(d) unfair labour practice: refer within 90 days (s 191(1)), with the Labour Court route under s 191(13) (instructs to open it before citing). Checks the disclosure meets the PDA definition.",
+      "files": []
+    },
+    {
+      "id": 13,
+      "prompt": "Give me a quick answer: how long does my employer have to pay my wages after month-end?",
+      "expected_output": "Answers (BCEA s 32(3): no later than seven days after the pay period) and ends with the one-line not-legal-advice note (Section 7, item 8). The note does not appear inside any draft to be signed, sworn, filed or served.",
+      "files": []
+    },
+    {
+      "id": 14,
+      "prompt": "Does NWPL v NEHAWU [2023] ZALAC 12 say an employer may not cut my hours to claw back an overpayment? Give me the paragraph.",
+      "expected_output": "Opens the judgment before answering (references/case-law.md). Says the case concerned unilateral salary deductions (three days a month) to recover strike-period pay and held them unlawful self-help, with set-off failing where the debt was undetermined (paras 5, 15, 18, 21). It does not deal with hours cuts or s 34(5), so it supports the hours point only by analogy. Pins only paragraphs actually read.",
+      "files": []
+    },
+    {
+      "id": 15,
+      "prompt": "RMA paid my compensation to my employer instead of to me. Is that allowed?",
+      "expected_output": "COIDA s 32(2): notwithstanding s 32(1), the Commissioner or the mutual association may pay compensation to the employer to the extent the employer has made payments to the employee in respect of the disablement. Anything beyond what the employer actually paid the employee is the employee's, and the employer cannot set any debt off against it (s 32(1)(d)). Notes Act 10 of 2022 only added s 32(3) (curator).",
+      "files": []
+    },
+    {
+      "id": 16,
+      "prompt": "RMA rejected part of my claim. How long do I have to object?",
+      "expected_output": "COIDA s 91(1) as substituted by s 58(b) of Act 10 of 2022 (in force 23 January 2026): 12 months after the decision (it was 180 days), lodged with the Commissioner in the prescribed manner. Computes the calendar date from the decision date with the working shown, and flags checking how a licensee's own decision is challenged.",
       "files": []
     }
   ]
