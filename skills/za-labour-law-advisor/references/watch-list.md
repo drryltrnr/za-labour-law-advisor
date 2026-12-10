@@ -22,7 +22,7 @@
 | BCEA s 6(3) earnings threshold | GN 7384 of 17 April 2026 at v0.3.1 | Annual — check for a new determination and any correction notice | 2.A, 1.E |
 | National Minimum Wage | Annual review under NMWA s 6(2) | Each year | 2.A, 1.E |
 | COIDA Schedule 4 maximum and minimum amounts | Notice 7349 of 2026 cited for the Item 1 wording | Annual notices | 2.B, 1.E |
-| CCMA Rules | **GN 4208 of 2026, GG 55620, effective 23 October 2026** (s 115(2A)); read from OCR text — check page images before quoting a rule number | Check for amendments before each filing | 1.F, 2.C |
+| CCMA Rules | **GN 4208 of 2026, GG 55620, effective 23 October 2026** (s 115(2A)); rules 1A, 3, 5A, 6, 7, 10, 16, 17, 18, 20, 25, 26, 29, 30 and 31 checked against the page images, 10 December 2026 | Check for amendments before each filing | 1.F, 2.C |
 | COIDA — objecting to a licensee's own decision | No express route in the Act; s 91(1) names decisions of the Commissioner | Watch for regulations, rules or case law on licensee objections | SKILL.md Section 6 |
 
 ## Authorities whose citations were confirmed on 3 October 2026

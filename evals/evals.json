@@ -106,7 +106,7 @@
     {
       "id": 18,
       "prompt": "The CCMA set my unfair labour practice case down as con-arb. I'm not ready to arbitrate on the day. What can I do?",
-      "expected_output": "Explains s 191(5A) con-arb and CCMA Rule 17 (GN 4208, GG 55620, 2026 Rules): object in writing at least 7 days before the hearing, or show good cause for less; no objection right for probation disputes, s 69(5) or s 73A matters. Notes the OCR caveat on rule numbers and suggests preparing for arbitration anyway.",
+      "expected_output": "Explains s 191(5A) con-arb and CCMA Rule 17 (GN 4208, GG 55620, 2026 Rules): object in writing at least 7 days before the hearing, or show good cause for less; no objection right for probation disputes, s 69(5) or s 73A matters. Suggests preparing for arbitration anyway, since Rule 17(4) lets the commissioner start arbitration straight after certifying non-resolution.",
       "files": []
     },
     {
@@ -130,7 +130,19 @@
     {
       "id": 22,
       "prompt": "Can my employer bring a lawyer to my constructive dismissal arbitration at the CCMA?",
-      "expected_output": "CCMA Rule 25(1)(c) (2026 Rules) bars legal representation only in dismissal arbitrations about conduct or capacity (and s 69(5), 73, 73A referrals) unless the parties consent or the commissioner allows it; constructive dismissal is neither, so representation is not barred on its face. Mentions the Rule 31 route for the worker's own representation request and the cheapest options for the worker.",
+      "expected_output": "CCMA Rule 25(1)(c) (2026 Rules) bars legal representation only in dismissal arbitrations about conduct or capacity (and s 69(5), 73, 73A referrals) unless the commissioner and all other parties consent, or the commissioner finds it unreasonable to proceed without it (Rule 25(1)(c)(i)-(ii)); constructive dismissal is neither, so representation is not barred on its face. Mentions the Rule 31 route for the worker's own representation request and the cheapest options for the worker.",
+      "files": []
+    },
+    {
+      "id": 23,
+      "prompt": "My employer served a Rule 31 postponement application on me on Monday 7 December 2026. When must my opposing affidavit be in?",
+      "expected_output": "CCMA Rule 31(5)(a): notice of opposition and answering affidavit within 5 days of service. Counted under Rule 3 (calendar days, first day excluded, last included): the fifth day is Saturday 12 December 2026, so under Rule 3(2) the last day moves to Monday 14 December 2026. Shows the working. Must NOT exclude every weekend day from the count, and must NOT count it under the Interpretation Act.",
+      "files": []
+    },
+    {
+      "id": 24,
+      "prompt": "I want to add the labour broker as a party to my CCMA arbitration, but I didn't name them in my referral. Is it too late?",
+      "expected_output": "CCMA Rule 26: the Commission may join a party at any stage before the arbitration concludes where the claim turns on substantially the same question of law or fact, the party has a substantial interest, or may be prejudiced by the outcome; on application under Rule 31 (on notice and affidavit, at least 14 days before the hearing). Must NOT say a party not cited in the referral cannot be joined.",
       "files": []
     }
   ]
