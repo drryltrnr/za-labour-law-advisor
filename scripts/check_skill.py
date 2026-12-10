@@ -44,6 +44,8 @@ FORBIDDEN = [
     ("*", r"(?<!not \")Kroukamp", "SAFLII spells it Kroukam"),
     ("*", r"record in writing why internal escalation is futile", "Maleka v Boyce paras 88-93: use the grievance, ask for an independent chair"),
     ("*", r"(as a last resort|had no (other )?choice but to resign\b(?! but))", "Strategic Liquor para 4: no 'no choice' requirement"),
+    ("*", r"calculated and likely to destroy", "Murray para 12 reads 'calculated or likely'"),
+    ("*", r"without the Labour Court's costs risk", "s 138(10): CCMA may order costs"),
     ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
 ]
 # (file, regex that MUST match, why)
@@ -76,6 +78,8 @@ REQUIRED = [
     ("references/leaving-employment.md", r"\[2009\] ZACC 17, para 4", "Strategic Liquor"),
     ("references/leaving-employment.md", r"s 141\(1\)", "consent arbitration"),
     ("references/leaving-employment.md", r"issue estoppel", "ULP overlap risk"),
+    ("references/leaving-employment.md", r"s 141\(3\)", "consent arbitration lock-in"),
+    ("references/leaving-employment.md", r"COIDA s 33", "no relinquishing COIDA benefits"),
     ("references/prescription.md", r"\[2018\] ZACC 7", "Pieman's Pantry holding"),
     ("references/meibc-mibfa.md", r"s 147\(3\)\(a\)", "s 147 transfer"),
     ("references/leaving-employment.md", r"s 48\(1\)\(a\)", "TTD expiry on equal or greater earnings"),

@@ -294,6 +294,12 @@
       "prompt": "I have an unfair labour practice arbitration next week about the detriment I suffered after reporting my employer, and I'm about to resign and claim automatically unfair constructive dismissal. Will a win in the ULP prove my case in the Labour Court?",
       "expected_output": "Flags the risk both ways: findings in the ULP award (whether the disclosure was protected, the reason for the detriment) may be argued to bind later proceedings; whether a CCMA award founds issue estoppel is a case-law question to open before stating. Options: postpone the ULP; withdraw and refer the detriment to the Labour Court with the dismissal (s 191(13), after conciliation); or run it fully prepared. Must NOT promise the award binds or does not bind.",
       "files": []
+    },
+    {
+      "id": 50,
+      "prompt": "My employer offered me three months' pay if I resign and sign a full and final settlement, and says we can do CCMA arbitration instead of the Labour Court. I'm on COIDA. What should I watch?",
+      "expected_output": "A resignation given for a deal is evidence it was voluntary and undercuts a constructive dismissal claim (Murray [2008] ZASCA 44 para 12, by analogy). A s 141(1) consent arbitration agreement may be terminated only with all parties' written consent (s 141(3)); the Labour Court may vary or set it aside only on good cause (s 141(4)); the commissioner may still order costs (s 138(10)). COIDA s 33 voids any relinquishment of COIDA benefits: exclude COIDA expressly from the release. Must NOT say CCMA arbitration carries no costs risk.",
+      "files": []
     }
   ]
 }
