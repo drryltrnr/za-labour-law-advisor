@@ -258,6 +258,42 @@
       "prompt": "Can I take my equal-pay case to CCMA arbitration and claim all my back-pay since 2021 as damages?",
       "expected_output": "EEA s 48(2): a CCMA award under s 10(6)(aA) or (b) may include s 50(2)(a)-(c) orders, but damages may not exceed the amount in the BCEA s 6(3) determination (fetch the current figure, no hardcoding). The Labour Court (s 10(6)(a), s 50(2)) has no such cap, so if the loss exceeds the threshold amount, prefer the Labour Court. Also flags the six-month s 10(2) period and condonation for older periods.",
       "files": []
+    },
+    {
+      "id": 44,
+      "prompt": "I was dismissed a month after I blew the whistle. How much do I have to prove that the whistleblowing was the reason?",
+      "expected_output": "Kroukam v SA Airlink [2005] ZALAC 5 (Davis AJA para 28): evidential burden on the employee to raise a credible possibility of an automatically unfair dismissal; the employer must then prove the contrary. Causation is factual (sine qua non) then legal (dominant/main/most likely cause) per Afrox as quoted at Davis AJA para 26; Zondo JP paras 90-92 dominant reason. Advises building the dated chronology. Spells the case Kroukam.",
+      "files": []
+    },
+    {
+      "id": 45,
+      "prompt": "My manager is the problem and he'd chair my grievance, so there's no point lodging one. Can I just resign and claim constructive dismissal?",
+      "expected_output": "Maleka v Boyce [2026] ZACC 7 (majority, cited as reasons since condonation was refused): where a grievance process could resolve the complaint the employee ordinarily must use it (para 88); 'no confidence' is not enough (para 89); the conflicted manager should step aside and the employee should propose an independent person (para 93). Advises lodging the grievance, asking in writing for an independent chair, recording any refusal. Must NOT advise simply recording that escalation is futile.",
+      "files": []
+    },
+    {
+      "id": 46,
+      "prompt": "My employer threatened to fire me unless I withdraw my CCMA case, then demoted me. If I'm forced out, which automatically unfair ground applies if my whistleblowing email might not count as a protected disclosure?",
+      "expected_output": "LRA s 187(1)(d)(ii): dismissal because the employee participated in proceedings under the LRA (or (d)(i) exercised an LRA right) - does not depend on the disclosure being protected under PDA ss 5-9; plead (d) and (h) in the alternative. Onus per Kroukam (credible possibility).",
+      "files": []
+    },
+    {
+      "id": 47,
+      "prompt": "Can the CCMA arbitrate my automatically unfair constructive dismissal claim instead of the Labour Court?",
+      "expected_output": "Ordinarily no: s 191(5)(a)(ii) and (b)(i) send it to the Labour Court (Maleka para 97). But s 141(1): if conciliation fails, the CCMA must arbitrate a Labour Court dispute where all parties agree in writing. Also suggests pleading an ordinary unfair constructive dismissal in the alternative, with s 158(2)(b) letting the Labour Court continue.",
+      "files": []
+    },
+    {
+      "id": 48,
+      "prompt": "Do I have to show I had no choice but to resign, as a last resort, to prove constructive dismissal? And can I resign now because things will be unbearable when I come back from injury leave?",
+      "expected_output": "No 'no choice' test: Strategic Liquor Services v Mvumbi [2009] ZACC 17 para 4 - only that the employer made continued employment intolerable (Murray [2008] ZASCA 44 paras 12-13: without reasonable and proper cause, culpable). But anticipated future intolerability does not count (Maleka [2026] ZACC 7 para 85), so resigning over what is feared on return is weak. Must NOT state a 'last resort' or 'no choice' requirement.",
+      "files": []
+    },
+    {
+      "id": 49,
+      "prompt": "I have an unfair labour practice arbitration next week about the detriment I suffered after reporting my employer, and I'm about to resign and claim automatically unfair constructive dismissal. Will a win in the ULP prove my case in the Labour Court?",
+      "expected_output": "Flags the risk both ways: findings in the ULP award (whether the disclosure was protected, the reason for the detriment) may be argued to bind later proceedings; whether a CCMA award founds issue estoppel is a case-law question to open before stating. Options: postpone the ULP; withdraw and refer the detriment to the Labour Court with the dismissal (s 191(13), after conciliation); or run it fully prepared. Must NOT promise the award binds or does not bind.",
+      "files": []
     }
   ]
 }
