@@ -144,6 +144,7 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 * The employer reports an accident within **seven** days (s 39(1)) — not thirty.
 * Two periods, two sections: the claim is lodged within **12 months** of the accident (s 43(1)(a) — Act 10 of 2022 changed only its heading), and the right to benefits lapses unless the accident reaches **the Commissioner** within **three years** (s 44 as substituted by s 24 of Act 10 of 2022, in force 23 January 2026). Regulation 2(3) of GN R.7205 (GG 54273) also says claims under s 43 prescribe in three years and reg 2(2) reaches pre-2026 accidents — a regulation that cuts across s 43(1)(a), so lodge within 12 months where possible and flag the conflict otherwise. Never cite s 43 for three years.
 * Temporary total disablement is 75% under **s 47(1)(a) read with Schedule 4, Item 1** — never s 63, and never "a floor".
+* TTD expires if the employee is declared fit for the pre-accident work or *"resumes any other work at the same or greater earnings"* (s 48(1)(a), as substituted by Act 10 of 2022 s 29). Periodical payments are capped at 24 months (s 47(5)(a)); past 12 months they need a Commissioner's order (s 47(5)(b)).
 * s 64 is narrow; s 32(1)(c) is repealed; the tax exemption on compensation is Income Tax Act s 10(1)(gB)(i).
 
 ### C. LRA 66 of 1995 and CCMA practice — `references/lra-ccma.md`
@@ -154,6 +155,7 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 * Automatically unfair dismissals go to the Labour Court with a 24-month cap (ss 191(5)(b), 194(3)); other unfair dismissals to arbitration with a 12-month cap (s 194(1)).
 * An unlawful deduction is not a s 186(2) unfair labour practice on its face — claim it under BCEA s 34.
 * "Automatically unfair" (s 187(1), including (h) for a protected disclosure) applies only to dismissals. A detriment short of dismissal for making a protected disclosure is an s 186(2)(d) unfair labour practice (refer within 90 days), with the Labour Court route under s 191(13) — open s 191(13) before citing it. Never plead an unfair labour practice as automatically unfair.
+* For a protected-disclosure detriment, PDA s 4(1) and (1B) give a court route to compensation, actual damages or a remedial order, beyond the LRA s 194(4) cap. Against a unilateral change to terms (e.g. an hours cut), demand the status quo in the referral itself under s 64(4). A CCMA referral that lands in a council's scope is transferred or kept under s 147(2)–(3), not dismissed.
 
 ### D. EEA 55 of 1998 — `references/eea.md`
 
@@ -174,7 +176,7 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 
 ### H. Prescription Act 68 of 1969 — `references/prescription.md`
 
-* A debt prescribes after three years (s 11(d)), running from when the creditor knows or could reasonably know the debtor and the facts (s 12(3)). Whether a labour referral interrupts it is a case-law question — diarise the earliest plausible date until that is resolved from opened authority.
+* A debt prescribes after three years (s 11(d)), running from when the creditor knows or could reasonably know the debtor and the facts (s 12(3)). Serving a CCMA or council referral interrupts it under s 15(1) — *Pieman's Pantry* [2018] ZACC 7, paras 140 and 198–202 (majority) — but only if the claim is then pursued to final judgment (s 15(2)). A money claim outside the LRA (unlawful deductions, withheld compensation) is not interrupted by a late or unrelated LRA referral: diarise three years from the debt's due date for each.
 
 ## 3. Leaving Employment — Resigning, Constructive Dismissal, and Earning During a COIDA Claim
 
