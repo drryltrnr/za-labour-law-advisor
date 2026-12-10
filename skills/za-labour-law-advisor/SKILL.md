@@ -154,6 +154,7 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 * At arbitration the commissioner decides the substantial merits with the minimum of legal formalities (s 138(1)); each party may give evidence, call and question witnesses and argue (s 138(2)). Disputed facts are resolved on credibility, reliability and the probabilities, and then the onus (*Stellenbosch Farmers' Winery v Martell* [2002] ZASCA 98, para 5). Build every case to that test (`lra-ccma.md`).
 * Apply the Code of Good Practice: Dismissal in force at the date of dismissal — the 2025 Code from 4 September 2025, Schedule 8 before.
 * Automatically unfair dismissals go to the Labour Court with a 24-month cap (ss 191(5)(b), 194(3)); other unfair dismissals to arbitration with a 12-month cap (s 194(1)).
+* Large-scale retrenchment (s 189A): the majority must ask for a facilitator within 15 days of the s 189(3) notice (s 189A(3)(b)); afterwards a union or the employees must choose strike or Labour Court — not both (s 189A(7)(b), (8)(b)(ii), (10)). s 189A(19) was deleted in 2014.
 * An unlawful deduction is not a s 186(2) unfair labour practice on its face — claim it under BCEA s 34.
 * "Automatically unfair" (s 187(1), including (h) for a protected disclosure) applies only to dismissals. A detriment short of dismissal for making a protected disclosure is an s 186(2)(d) unfair labour practice (refer within 90 days), with the Labour Court route under s 191(13) — open s 191(13) before citing it. Never plead an unfair labour practice as automatically unfair.
 * For a protected-disclosure detriment, PDA s 4(1) and (1B) give a court route to compensation, actual damages or a remedial order, beyond the LRA s 194(4) cap. Against a unilateral change to terms (e.g. an hours cut), demand the status quo in the referral itself under s 64(4). A CCMA referral that lands in a council's scope is transferred or kept under s 147(2)–(3), not dismissed. A TES placement ended at the client's request to avoid deeming, or because the worker exercised an LRA right, is a dismissal (s 198A(4)).
@@ -162,6 +163,7 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 
 * Choose and plead the ground deliberately: on a listed ground the employer carries the burden; on an arbitrary ground the complainant does (s 11).
 * Refer within six months (s 10(2)). A discriminatory dismissal is not an s 10 dispute — it goes under LRA s 187(1)(f) and s 191.
+* Equal pay: cite the Employment Equity Regulations, 2025 (GN 6125, GG 52515), not the repealed 2014 regulations; reg 7(2) makes the employer prove a justifying factor is unbiased and proportionate. CCMA damages are capped at the BCEA s 6(3) threshold amount (EEA s 48(2)); the Labour Court is not.
 
 ### E–F. MEIBC, MIBFA and Pension Funds Act s 13A — `references/meibc-mibfa.md`
 
