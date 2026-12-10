@@ -36,6 +36,8 @@ FORBIDDEN = [
     ("*", r"capped at 12 months unless extended", "s 47(5)(a) is 24 months"),
     ("*", r"a COIDA s 32\(1\) breach\.", "PAYE on compensation is a tax issue, not on its face s 32(1)"),
     ("*", r"cannot force an employee onto unpaid leave while a COIDA", "unsourced Sick Pay Fund rule"),
+    ("*", r"late or unrelated LRA referral", "no authority that a late referral fails to interrupt prescription"),
+    ("*", r"may go to the Labour Court instead \(s 191\(13\)\)", "s 191(13)(b): conciliation first"),
     ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
 ]
 # (file, regex that MUST match, why)
@@ -49,6 +51,11 @@ REQUIRED = [
     ("references/coida.md", r"GG 53990", "commencement proclamation"),
     ("references/coida.md", r"GN R\.7205", "2026 regulations"),
     ("references/coida.md", r"recouping from the employee", "s 64 description"),
+    ("references/coida.md", r"a temporary employment services who against payment provides a person", "TES is the COIDA employer"),
+    ("references/lra-ccma.md", r"\*\*s 198A\(4\)\*\*", "TES termination is a dismissal"),
+    ("references/lra-ccma.md", r"\*\*s 198A\(5\)\*\*", "equal treatment of deemed employees"),
+    ("references/eea.md", r"s 57\(2\)", "TES and client jointly liable for discrimination"),
+    ("SKILL.md", r"TES that pays the worker is the COIDA employer", "COIDA/LRA employer split"),
     ("references/prescription.md", r"\[2018\] ZACC 7", "Pieman's Pantry holding"),
     ("references/meibc-mibfa.md", r"s 147\(3\)\(a\)", "s 147 transfer"),
     ("references/leaving-employment.md", r"s 48\(1\)\(a\)", "TTD expiry on equal or greater earnings"),

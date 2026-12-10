@@ -198,6 +198,36 @@
       "prompt": "My employer was paid in full by RMA for my injury-on-duty months but only paid me part of it. Where do I claim the difference?",
       "expected_output": "Compensation is not remuneration, so a BCEA s 73A/CCMA claim is doubtful. Routes: written complaint to RMA/the Commissioner (s 32(2): they may pay the employer only to the extent it paid the employee; s 47(3)(b)); a COIDA inspector and s 93F compliance order; a civil claim in the Magistrates' or Small Claims Court, within three years. s 32(1)(d) bars any loan set-off.",
       "files": []
+    },
+    {
+      "id": 34,
+      "prompt": "I'm a welder placed at a steel company by a labour broker. I got injured on duty. Who must pay my injury money for the first three months, the broker or the client?",
+      "expected_output": "COIDA s 1 'employer' para (c), as substituted by Act 10 of 2022 s 1(i) (in force 23 January 2026): the TES that provides the worker and pays them is the employer, so the TES owes the s 47(3)(a) three-month payment and faces the s 47(3)(c) penalty. Contrasts LRA s 198A(3)(b), which may make the client the employer for LRA purposes. Must NOT name the client as the COIDA employer.",
+      "files": []
+    },
+    {
+      "id": 35,
+      "prompt": "The client told my labour broker not to send me back after my injury, and the broker put me on standby with no work and no pay. The broker says I wasn't dismissed. Was I?",
+      "expected_output": "LRA s 198A(4): termination by the TES of the employee's service with a client, at the instance of either, to avoid s 198A(3)(b) or because the employee exercised a right under the LRA, is a dismissal. Refer within 30 days (s 191(1)); mentions s 198A(5) equal treatment for a deemed employee and the COIDA payer split (TES).",
+      "files": []
+    },
+    {
+      "id": 36,
+      "prompt": "The labour broker paid me less than the client's own staff because the client said it didn't want people of my nationality on full rates. Can I claim against the client as well?",
+      "expected_output": "EEA s 57(2): where a TES commits unfair discrimination on the express or implied instructions of a client, both are jointly and severally liable — cite both in the s 10 referral within six months. Notes s 57(1) deems the client the employer only for Chapter III. If the worker is a deemed client employee, also raises LRA s 198A(5).",
+      "files": []
+    },
+    {
+      "id": 37,
+      "prompt": "My CCMA referral about my wages was late. Does that mean it didn't interrupt prescription on my unpaid deductions?",
+      "expected_output": "Prescription Act s 15(1): service of process claiming payment of the debt interrupts it; Pieman's Pantry [2018] ZACC 7 treats a CCMA referral as such process for unfair dismissal claims. Lateness under the LRA is a condonation question, not a s 15 question; what matters is whether the referral claimed that debt and is pursued to final judgment (s 15(2)). Must NOT say a late referral fails to interrupt prescription.",
+      "files": []
+    },
+    {
+      "id": 38,
+      "prompt": "Under section 191(13) can I skip the CCMA and go straight to the Labour Court about the detriment I suffered for whistleblowing?",
+      "expected_output": "No. s 191(13)(b) deems the referral made under s 191(5)(b), so conciliation comes first; PDA s 4(2)(b) allows the Labour Court route if conciliation fails. Refer within 90 days (s 191(1)(b)). Also mentions the PDA s 4(1)/(1B) damages route.",
+      "files": []
     }
   ]
 }
