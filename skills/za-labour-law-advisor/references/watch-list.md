@@ -11,7 +11,7 @@
 | COIDA Amendment Act 10 of 2022 — commencement | **Verified:** Proclamation Notice 306 of 2026, GG 53990, 23 January 2026 (read from the gazette). All sections 23 Jan 2026 except: ss 3–6 on 1 Feb 2026; ss 19(a),(b), 20(c), 28(c), 36(1), 50(3), 52, 54(1),(2) on 1 Apr 2026; s 1(g) and s 1(h) re (i)–(iii) of "employee" not commenced | Check for a proclamation commencing s 1(g) and s 1(h) | 2.B |
 | COIDA Amendment Act s 1(g) — substituted definition of "earnings" | Reported as held back from the 2026 commencement | Every matter that computes earnings — check for a later proclamation | 2.B (s 63) |
 | COIDA s 43 / s 44 — claim and prescription periods | **Verified against Act 10 of 2022 (GG 48431):** s 23 substitutes only the s 43 heading, so s 43(1)(a) stays at 12 months; s 24 substitutes s 44 — benefits lapse unless the accident reaches the Commissioner within three years (was 12 months). In force 23 Jan 2026. Commentary's "s 43 three years" is wrong | Read regulation 2 of GN R.7205 in full for the reach to pre-2026 accidents | 2.B; SKILL.md Section 2.B carried rules |
-| COIDA Regulations of 6 March 2026 | **Verified:** GN R.7205 of 2026, GG 54273 (Reg Gazette 11951), 6 March 2026, under s 97; prescription, Chapter XA inspection, rehabilitation and return-to-work, and third-party registration sets; effective on publication | Read the prescription set's regulation 2 in full before stating its transitional reach | 2.B, 3.B |
+| COIDA Regulations of 6 March 2026 | **Verified:** GN R.7205 of 2026, GG 54273 (Reg Gazette 11951), 6 March 2026, under s 97; prescription, Chapter XA inspection, rehabilitation and return-to-work, and third-party registration sets; effective on publication | Regulation 2 read in full 10 Dec 2026: reg 2(3) gives three years for claims under ss 38, 39, 43, 44 and 65, cutting across s 43(1)(a) (12 months) — watch for a challenge or an amendment | 2.B, 3.B |
 | COIDA s 91 — objection period | **Verified against Act 10 of 2022:** s 58(b) substitutes s 91(1) — 12 months after the Commissioner's decision (was 180 days); in force 23 Jan 2026 | None unless amended again | SKILL.md Section 6 |
 | COIDA s 32 | **Verified:** Act 10 of 2022 s 17 only adds s 32(3) (payment to a court-appointed curator), in force 23 Jan 2026; s 32(1)(d) and s 32(2) unchanged | None | 2.B |
 | BCEA s 34A — inspector enforcement for retirement funds | Exclusion notice (GG 25846 of 24 December 2003) withdrawn by GN 6994, GG 53951 of 13 January 2026 (signed 8 January), under BCEA s 50(9)(a) — verified against the gazette on 10 December 2026 | Cite GN 6994 / GG 53951; check for any later variation notice | 2.A, 2.F |
@@ -22,7 +22,8 @@
 | BCEA s 6(3) earnings threshold | GN 7384 of 17 April 2026 at v0.3.1 | Annual — check for a new determination and any correction notice | 2.A, 1.E |
 | National Minimum Wage | Annual review under NMWA s 6(2) | Each year | 2.A, 1.E |
 | COIDA Schedule 4 maximum and minimum amounts | Notice 7349 of 2026 cited for the Item 1 wording | Annual notices | 2.B, 1.E |
-| CCMA Rules | Read in force at the time of use | Before stating any Rules period or counting rule | 1.F, 2.C |
+| CCMA Rules | **GN 4208 of 2026, GG 55620, effective 23 October 2026** (s 115(2A)); read from OCR text — check page images before quoting a rule number | Check for amendments before each filing | 1.F, 2.C |
+| COIDA — objecting to a licensee's own decision | No express route in the Act; s 91(1) names decisions of the Commissioner | Watch for regulations, rules or case law on licensee objections | SKILL.md Section 6 |
 
 ## Authorities whose citations were confirmed on 3 October 2026
 
@@ -30,6 +31,7 @@ The neutral citation, parties and date were confirmed in the SAFLII listing. The
 
 * *North West Provincial Legislature v NEHAWU obo 158 Members* (JA17/22) [2023] ZALAC 12 (21 June 2023) — **opened 10 December 2026:** unilateral salary deductions to recover strike-period pay; paras 5, 15, 18, 21. Not about hours cuts or s 34(5) (`case-law.md`)
 * *Public Servants Association obo Ubogu v Head of the Department of Health, Gauteng* (CCT6/17, CCT14/17) [2017] ZACC 45 (7 December 2017)
+* *Stellenbosch Farmers' Winery Group Ltd v Martell & Cie SA* (427/01) [2002] ZASCA 98 (6 September 2002) — **opened 10 December 2026:** para 5, credibility, reliability and probabilities
 * *Assign Services (Pty) Ltd v NUMSA* (CCT194/17) [2018] ZACC 22 (26 July 2018)
 
 ## Commentary relied on for the 2026 points above

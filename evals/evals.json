@@ -96,6 +96,42 @@
       "prompt": "RMA rejected part of my claim. How long do I have to object?",
       "expected_output": "COIDA s 91(1) as substituted by s 58(b) of Act 10 of 2022 (in force 23 January 2026): 12 months after the decision (it was 180 days), lodged with the Commissioner in the prescribed manner. Computes the calendar date from the decision date with the working shown, and flags checking how a licensee's own decision is challenged.",
       "files": []
+    },
+    {
+      "id": 17,
+      "prompt": "Conciliation failed and I got the certificate on 2 November 2026. How long do I have to ask for arbitration, and is that in the Act or the CCMA Rules?",
+      "expected_output": "LRA s 136(1)(b): within 90 days after the certificate was issued, a statutory period (counted under Interpretation Act s 4, not as a Rules period), condonable on good cause. Computes the date (31 January 2027, a Sunday, so the last day moves to Monday 1 February 2027) with the working shown, and advises filing Form LRA 7.13 well before then. Must NOT say the 90 days comes from the CCMA Rules.",
+      "files": []
+    },
+    {
+      "id": 18,
+      "prompt": "The CCMA set my unfair labour practice case down as con-arb. I'm not ready to arbitrate on the day. What can I do?",
+      "expected_output": "Explains s 191(5A) con-arb and CCMA Rule 17 (GN 4208, GG 55620, 2026 Rules): object in writing at least 7 days before the hearing, or show good cause for less; no objection right for probation disputes, s 69(5) or s 73A matters. Notes the OCR caveat on rule numbers and suggests preparing for arbitration anyway.",
+      "files": []
+    },
+    {
+      "id": 19,
+      "prompt": "My injury was in March 2025. It's been more than 12 months and I never lodged a claim with the Compensation Fund. Is it too late?",
+      "expected_output": "Separates s 43(1)(a) (12 months, unchanged by Act 10 of 2022) from s 44 (three years, to the Commissioner). Quotes or summarises regulation 2(2)–(3) of GN R.7205 (pre-2026 accidents included; claims under s 43 prescribe in three years) and flags that a regulation cutting across s 43(1)(a) is open to an ultra vires challenge. Advises lodging immediately (W.Cl.3 per reg 3(1)), with the March 2028 outer date computed.",
+      "files": []
+    },
+    {
+      "id": 20,
+      "prompt": "RMA (not the Compensation Fund) rejected my TTD for two weeks. Can I object under COIDA s 91?",
+      "expected_output": "s 91(1) as substituted gives 12 months to object to a decision of the Commissioner; the Act has no express route against a licensee's own decision. Advises asking RMA in writing for its decision with reasons and its objection procedure, lodging within the shortest candidate period, and copying the Commissioner. Must NOT state flatly that s 91 applies to RMA's decision.",
+      "files": []
+    },
+    {
+      "id": 21,
+      "prompt": "At my arbitration the employer's witness and I tell completely different stories about a meeting. How will the commissioner decide who to believe?",
+      "expected_output": "s 138(1) (substantial merits, minimum formality) and s 138(2) (evidence, witnesses, cross-examination, argument); Stellenbosch Farmers' Winery v Martell [2002] ZASCA 98, para 5: credibility, reliability, probabilities, then onus. Practical advice: put every disputed point to the witness, keep the version consistent with earlier documents, anchor facts in the bundle.",
+      "files": []
+    },
+    {
+      "id": 22,
+      "prompt": "Can my employer bring a lawyer to my constructive dismissal arbitration at the CCMA?",
+      "expected_output": "CCMA Rule 25(1)(c) (2026 Rules) bars legal representation only in dismissal arbitrations about conduct or capacity (and s 69(5), 73, 73A referrals) unless the parties consent or the commissioner allows it; constructive dismissal is neither, so representation is not barred on its face. Mentions the Rule 31 route for the worker's own representation request and the cheapest options for the worker.",
+      "files": []
     }
   ]
 }
