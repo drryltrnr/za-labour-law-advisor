@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Static regression check for the skill text. Run before every release:
+
+    python3 scripts/check_skill.py
+
+Fails if an error that was found and fixed comes back, or if a required
+correction goes missing. It checks the text only; the behavioural tests are
+the prompts in evals/evals.json, run by hand against the built skill.
+"""
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SKILL = ROOT / "skills" / "za-labour-law-advisor"
+
+# (file, regex that must NOT match, why)
+FORBIDDEN = [
+    ("*", r"s 39\(1\)[^.\n]{0,80}\bwithin (30|thirty) days", "COIDA s 39(1) is seven days"),
+    ("*", r"one-quarter caps? in BCEA s 34\(2\)\(d\) and NMWA", "s 34(2)(d) cap applied to a recovery"),
+    ("*", r"lodged[^.\n]{0,60}within \*{0,2}three years", "lodging period is 12 months (s 43); three years is s 44"),
+    ("*", r"s 43 as substituted", "Act 10 of 2022 substituted only the s 43 heading"),
+    ("*", r"deducting expenses from wages", "loose description of COIDA s 64"),
+    ("*", r"Notice 3941[^.\n]{0,80}(levy|rate|Main Agreement)", "Notice 3941 renews RAECA only and carries no rates"),
+    ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
+]
+# (file, regex that MUST match, why)
+REQUIRED = [
+    ("SKILL.md", r"never apply it to an s 34\(5\) overpayment recovery", "s 34(2)(d) cap rule"),
+    ("SKILL.md", r"GN 6994, GG 53951", "s 34A withdrawal notice"),
+    ("SKILL.md", r"applies only to dismissals", "s 187(1)(h) rule"),
+    ("SKILL.md", r"Not legal advice", "rule 7.8"),
+    ("SKILL.md", r"pin a paragraph only after reading it", "case-law pin rule"),
+    ("SKILL.md", r"s 44 as substituted", "s 44 prescription"),
+    ("references/coida.md", r"GG 53990", "commencement proclamation"),
+    ("references/coida.md", r"GN R\.7205", "2026 regulations"),
+    ("references/coida.md", r"recouping from the employee", "s 64 description"),
+    ("references/case-law.md", r"only after you have read that paragraph", "case-law routine"),
+]
+
+
+def files(pattern):
+    if pattern == "*":
+        return sorted(SKILL.rglob("*.md"))
+    return [SKILL / pattern]
+
+
+def main() -> int:
+    errors = []
+    for pattern, rx, why in FORBIDDEN:
+        for f in files(pattern):
+            for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                if re.search(rx, line):
+                    errors.append(f"FORBIDDEN {f.relative_to(ROOT)}:{n}: {why}")
+    for pattern, rx, why in REQUIRED:
+        for f in files(pattern):
+            if not f.is_file() or not re.search(rx, f.read_text(encoding="utf-8")):
+                errors.append(f"MISSING  {f.relative_to(ROOT)}: {why}")
+    for e in errors:
+        print(e)
+    print("OK" if not errors else f"{len(errors)} problem(s)")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

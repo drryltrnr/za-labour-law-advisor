@@ -9,7 +9,7 @@ description: "Worker-side analysis and drafting for any South African employment
 
 Worker-side analysis of any South African employment dispute, audits of employer payroll and statutory non-compliance, and drafting of letters of demand, CCMA and bargaining council referral statements, resignation letters, Pension Funds Adjudicator complaints, sworn affidavits and COIDA correspondence. This file holds the method: the working sequence, the verification rules, the traps carried into every matter, the behavioural protocol, escalation and output formats. The statute-by-statute detail sits in reference files loaded only when the facts trigger them (Section 0.C). Run the rules in the order of Section 0, and stop at Section 6 when a matter needs a practitioner.
 
-**Last verified: 3 October 2026.** Some of the law below moves on known dates — renewal notices lapse, deferred provisions commence, bills become Acts. `references/watch-list.md` lists those dates; once one has passed, re-fetch the affected instrument before relying on what this skill says about it.
+**Last verified: 10 December 2026.** Some of the law below moves on known dates — renewal notices lapse, deferred provisions commence, bills become Acts. `references/watch-list.md` lists those dates; once one has passed, re-fetch the affected instrument before relying on what this skill says about it.
 
 ## 0. Working Sequence
 
@@ -40,6 +40,7 @@ Where a request falls between rows, take the lighter row and offer the heavier o
 | Section | File | Load when |
 | :--- | :--- | :--- |
 | 1.B search patterns and sources, 1.C citation format, 1.E fetch table | `references/gazette-verification.md` | Fetching any figure, notice, proclamation or Act text; a search comes back empty; setting out citations in a document |
+| 1.G case-law research | `references/case-law.md` | Any case is about to be cited, the user or the other side cites one, or the answer turns on how a court read a provision |
 | 2.A BCEA and NMWA | `references/bcea-nmwa.md` | Hours, overtime, pay and payslips, deductions and clawbacks, leave, notice, severance and termination pay, the earnings threshold, the forum for a money claim, the minimum wage, BCEA s 34A fund remittance |
 | 2.B COIDA | `references/coida.md` | A workplace injury or occupational disease; any dealing with the Compensation Fund or a licensee (e.g. RMA); a compensation clawback; rehabilitation, return to work or an incapacity process after an injury |
 | 2.C LRA and CCMA practice | `references/lra-ccma.md` | Any dismissal, retrenchment, unfair labour practice, referral, conciliation, arbitration, award enforcement, rescission or review; labour-broker (TES) placements |
@@ -98,7 +99,7 @@ Every citation carries the title, number and year of the Act and the amending Ac
 * Never cite historical earnings thresholds, minimum wages, contribution rates or unproclaimed bills from memory.
 * Never cite a BCEA baseline where a collective agreement binding the employer sets a different standard — never cite the 45-hour week for an employer bound by the MEIBC 40-hour standard (Section 2.E).
 * Never cite the superseded Schedule 8 of the LRA for dismissal procedure without the currently operative Code of Good Practice: Dismissal.
-* **Never cite a case you have not opened.** Confirm the neutral citation, court and holding on SAFLII before it goes into a document; a case quoted in commentary may have been overturned on appeal.
+* **Never cite a case you have not opened, and never pin a paragraph you have not read.** Confirm the neutral citation, court and holding on SAFLII before it goes into a document; a case quoted in commentary may have been overturned on appeal. Follow `references/case-law.md` (Section 1.G).
 * **Statutory time periods are as easy to misremember as section numbers, and are repeated confidently and wrongly across the internet.** Read the period off the Act, and check whether an amendment Act substituted the subsection you are quoting. The seven-day employer accident report under COIDA s 39(1) — routinely misquoted as thirty days — is the standing example.
 * **A notice covers only what its own heading and text say it covers.** Where commentary reports several instruments moving together, that means several *separate* notices at consecutive numbers. Do not attribute to one notice what a group of them did — enumerate the neighbours per Section 1.B and read each.
 * **A renewal or extension notice frequently contains no figures at all.** Many consist of a single operative sentence declaring an earlier notice effective for a further period. Rates, levies and wage tables live in the underlying agreement and in the council's circulars. Never cite a notice as the source of a number you did not read in that notice.
@@ -123,6 +124,10 @@ The fetch table — what sets each figure and where to fetch it — and the thre
 * **When the counting rule is genuinely uncertain**, file by the earliest candidate date and say so. A day saved costs nothing; a day lost costs condonation.
 * **Prescription** — diarise the earliest plausible prescription date for every money claim (Section 2.H) even where the question did not ask about it.
 
+### G. Case Law — Find, Open, Pin
+
+The skill carries no case-law database. Search the session's South African legal-research connector first (for example the Legal Data Hunter MCP with country ZA), then SAFLII and lawlibrary.org.za. Open the judgment before citing it, check for an appeal, and **pin a paragraph only after reading it**. State a case for what it decided on its facts; where the user's facts differ, cite it by analogy and say so. The routine is in `references/case-law.md`.
+
 ## 2. Core Legislative Frameworks — Carried Rules
 
 The statute-by-statute detail is in the reference files (Section 0.C). The rules below travel into every matter even when no file is loaded, because they are the mistakes most often made. Each is verified against primary text before it goes into a document (Section 1).
@@ -137,7 +142,7 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 
 * The Amendment Act commenced in tranches in 2026, with the new definition of "earnings" held back. Date the conduct and the document before choosing between the old and new text.
 * The employer reports an accident within **seven** days (s 39(1)) — not thirty.
-* A claim is lodged within **three years** of the accident since the 2026 commencement (s 43 as substituted, read with the 2026 Regulations' transitional rule; recorded from commentary — open the substituted text, `watch-list.md`) — never state the old 12 months without checking which regime governs the accident.
+* Two periods, two sections: the claim is lodged within **12 months** of the accident (s 43(1)(a) — Act 10 of 2022 changed only its heading), and the right to benefits lapses unless the accident reaches **the Commissioner** within **three years** (s 44 as substituted by s 24 of Act 10 of 2022, in force 23 January 2026; regulation 2 of GN R.7205, GG 54273). Never cite s 43 for three years.
 * Temporary total disablement is 75% under **s 47(1)(a) read with Schedule 4, Item 1** — never s 63, and never "a floor".
 * s 64 is narrow; s 32(1)(c) is repealed; the tax exemption on compensation is Income Tax Act s 10(1)(gB)(i).
 
@@ -197,7 +202,7 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 This skill makes the analysis and the paperwork rigorous. It does not represent anyone. Say so plainly, at the top of the output, when any of these triggers fires:
 
 * **Labour Court or Labour Appeal Court proceedings** — review of an arbitration award, an automatically unfair dismissal claim under s 191(5)(b), urgent interdicts, contempt, or enforcement of an unpaid award.
-* **COIDA objections and appeals against the Commissioner or a licensee** where the amount or the disablement assessment is disputed — read the Act's objection and appeal provisions for the period and forum, and flag the deadline. Objections lie under s 91; commentary on the 2026 amendments reports the period as 12 months after the decision. Read s 91 as amended before stating it, and compute the date (Section 1.F).
+* **COIDA objections and appeals against the Commissioner or a licensee** where the amount or the disablement assessment is disputed — read the Act's objection and appeal provisions for the period and forum, and flag the deadline. Objections lie under s 91(1), as substituted by s 58(b) of Act 10 of 2022 (in force 23 January 2026): within **12 months** after the Commissioner's decision (it was 180 days), lodged with the Commissioner in the prescribed manner. Compute the date (Section 1.F), and check how a licensee's own decision is challenged before relying on s 91 against it.
 * **The other side is litigating** — attorneys on record, counter-claims, threats of civil action, or any step that puts the user at risk of a costs order.
 * **High Court, delictual or criminal matters** — third-party claims, fraud complaints, criminal charges.
 * **A sworn document resting on facts the user cannot personally verify.**

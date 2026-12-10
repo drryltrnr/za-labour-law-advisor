@@ -43,7 +43,7 @@ jobs:
           fi
 
       - name: Build the plugin and skill packages
-        run: python3 scripts/build_plugin.py
+        run: python3 scripts/check_skill.py && python3 scripts/build_plugin.py
 
       - name: Release notes
         run: |

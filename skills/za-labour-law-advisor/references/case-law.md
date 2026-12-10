@@ -1,0 +1,36 @@
+# Case-Law Research — Find, Open, Pin (SKILL.md Section 1.G)
+
+**Load when:** any case is about to be cited, a user or the other side cites one, or the answer turns on how a court has read a provision.
+
+The skill has no case-law database of its own. It uses whatever research tools the session has, in the order below, and it never cites a judgment it has not opened.
+
+## 1. Find it — work down this list
+
+1. **A South African legal-research connector**, where the session has one — for example the Legal Data Hunter MCP: `search` with `country: ["ZA"]` and `namespace: "case_law"`, or `resolve_reference` with `hint_country: "ZA"` for a known neutral citation. Treat hits as pointers only.
+2. **SAFLII** (saflii.org) — neutral citations follow the court code: `ZACC` (Constitutional Court), `ZASCA` (Supreme Court of Appeal), `ZALAC` (Labour Appeal Court), `ZALCJHB` / `ZALCCT` / `ZALCD` / `ZALCPE` (Labour Court seats). A judgment's URL is `saflii.org/za/cases/{CODE}/{YEAR}/{NUMBER}.html`, with a `.pdf` beside it.
+3. **lawlibrary.org.za** — the same judgments with point-in-time legislation alongside.
+4. **Web search** restricted to those domains (`site:saflii.org "[2023] ZALAC 12"`).
+
+A nil result is not proof a case does not exist; a hit in commentary is not proof it says what the commentary says.
+
+## 2. Open it — before it goes into anything
+
+* Open the judgment itself (HTML or PDF), not a headnote, summary, blog or AI answer.
+* Confirm: parties, court, case number, neutral citation, date of judgment, and the judges.
+* Read the facts and the order. A holding is what the court decided on its facts; everything else is reasoning or obiter.
+* Check for a later appeal or reversal: search the neutral citation and the case number on SAFLII and in the connector, and check the next court up.
+
+## 3. Pin it — only after reading the paragraph
+
+* **Pin a paragraph number only after you have read that paragraph in the opened judgment**, and quote or closely paraphrase what it says. Paragraph numbers recalled from memory, commentary or an earlier draft are wrong often enough that they must never be carried forward unchecked.
+* Pin the paragraph that states the proposition, not the paragraph near it. If no single paragraph states it, say "see paras X–Y" and summarise accurately.
+* State a case for what it decided, at the level of generality it decided it. Where the facts differ from the user's (for example, a case about deducting strike-period pay cited against an hours cut), cite it by analogy and say so.
+* Where the judgment cannot be opened in the session, say so, cite it as "not opened — verify before filing", and do not pin a paragraph.
+
+## 4. Record it
+
+Add each case to the audit trail (SKILL.md Section 7, item 1) with: neutral citation, how it was obtained (connector, SAFLII HTML or PDF), the paragraphs actually read, and the date read.
+
+## Worked example — NWPL v NEHAWU
+
+*North West Provincial Legislature v NEHAWU obo 158 Members* [2023] ZALAC 12 (SAFLII PDF, read 10 December 2026): the employer deducted salary (three days a month) to recover pay for a strike period. The Labour Appeal Court held the unilateral deductions unlawful self-help under BCEA s 34, and that set-off fails where the debt is undetermined (paras 5, 15, 18 and 21). It does **not** concern a reduction of hours and does **not** discuss s 34(5). Cite it for unilateral deductions; cite it only by analogy for an hours cut or an overpayment recovery.
