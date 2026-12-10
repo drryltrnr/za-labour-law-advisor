@@ -41,6 +41,9 @@ FORBIDDEN = [
     ("*", r"is answered with s 198A\(4\)", "s 198A(4) needs the avoidance or exercise-of-right purpose"),
     ("*", r"a facilitator on request \(s 189A\(3\)\)", "s 189A(3)(b): majority request within 15 days"),
     ("*", r"(fetch the current regulations before pleading comparability|GN R\.?595[^.\n]{0,60}(current|in force))", "EE Regulations 2025 replaced the 2014 regulations"),
+    ("*", r"(?<!not \")Kroukamp", "SAFLII spells it Kroukam"),
+    ("*", r"record in writing why internal escalation is futile", "Maleka v Boyce paras 88-93: use the grievance, ask for an independent chair"),
+    ("*", r"(as a last resort|had no (other )?choice but to resign\b(?! but))", "Strategic Liquor para 4: no 'no choice' requirement"),
     ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
 ]
 # (file, regex that MUST match, why)
@@ -67,6 +70,12 @@ REQUIRED = [
     ("references/eea.md", r"GN 6125, GG 52515", "EE Regulations 2025"),
     ("references/eea.md", r"\*\*Reg 7\(2\)\*\*", "reg 7(2) proportionality"),
     ("references/eea.md", r"s 48\(2\)", "CCMA damages cap"),
+    ("references/lra-ccma.md", r"credible possibility", "Kroukam evidential burden"),
+    ("references/lra-ccma.md", r"s 187\(1\)\(d\)", "victimisation for LRA rights"),
+    ("references/leaving-employment.md", r"\[2026\] ZACC 7", "Maleka v Boyce"),
+    ("references/leaving-employment.md", r"\[2009\] ZACC 17, para 4", "Strategic Liquor"),
+    ("references/leaving-employment.md", r"s 141\(1\)", "consent arbitration"),
+    ("references/leaving-employment.md", r"issue estoppel", "ULP overlap risk"),
     ("references/prescription.md", r"\[2018\] ZACC 7", "Pieman's Pantry holding"),
     ("references/meibc-mibfa.md", r"s 147\(3\)\(a\)", "s 147 transfer"),
     ("references/leaving-employment.md", r"s 48\(1\)\(a\)", "TTD expiry on equal or greater earnings"),
