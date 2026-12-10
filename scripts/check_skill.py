@@ -22,6 +22,8 @@ FORBIDDEN = [
     ("*", r"s 43 as substituted", "Act 10 of 2022 substituted only the s 43 heading"),
     ("*", r"deducting expenses from wages", "loose description of COIDA s 64"),
     ("*", r"Notice 3941[^.\n]{0,80}(levy|rate|Main Agreement)", "Notice 3941 renews RAECA only and carries no rates"),
+    ("*", r"(Rules period, not the Act|come from the CCMA Rules, not the Act|set by the CCMA Rules, not the Act)", "the 90-day arbitration request period is LRA s 136(1)(b)"),
+    ("*", r"s 91[^.\n]{0,40}applies to (RMA|a licensee|the licensee)", "s 91(1) names decisions of the Commissioner only"),
     ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
 ]
 # (file, regex that MUST match, why)
@@ -36,6 +38,12 @@ REQUIRED = [
     ("references/coida.md", r"GN R\.7205", "2026 regulations"),
     ("references/coida.md", r"recouping from the employee", "s 64 description"),
     ("references/coida.md", r"\*\*s 32\(2\)\*\*", "s 32(2) payment to the employer"),
+    ("SKILL.md", r"s 136\(1\)\(b\)", "arbitration request period"),
+    ("SKILL.md", r"GN 4208, GG 55620", "CCMA Rules 2026"),
+    ("references/lra-ccma.md", r"Stellenbosch Farmers' Winery", "credibility test"),
+    ("references/lra-ccma.md", r"Rule 25\(1\)\(c\)", "legal representation rule"),
+    ("references/coida.md", r"reg 2\(3\)", "regulation 2(3) read in full"),
+    ("references/coida.md", r"no express route against a licensee", "licensee objection gap"),
     ("references/case-law.md", r"only after you have read that paragraph", "case-law routine"),
 ]
 

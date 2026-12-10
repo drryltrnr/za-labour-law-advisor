@@ -31,6 +31,10 @@ A nil result is not proof a case does not exist; a hit in commentary is not proo
 
 Add each case to the audit trail (SKILL.md Section 7, item 1) with: neutral citation, how it was obtained (connector, SAFLII HTML or PDF), the paragraphs actually read, and the date read.
 
+## Opened and pinned
+
+* *Stellenbosch Farmers' Winery Group Ltd v Martell & Cie SA* [2002] ZASCA 98, 2003 (1) SA 11 (SCA), 6 September 2002 (SAFLII, read 10 December 2026) — para 5: the technique for resolving two irreconcilable versions (credibility, reliability, probabilities, then onus).
+
 ## Worked example — NWPL v NEHAWU
 
 *North West Provincial Legislature v NEHAWU obo 158 Members* [2023] ZALAC 12 (SAFLII PDF, read 10 December 2026): the employer deducted salary (three days a month) to recover pay for a strike period. The Labour Appeal Court held the unilateral deductions unlawful self-help under BCEA s 34, and that set-off fails where the debt is undetermined (paras 5, 15, 18 and 21). It does **not** concern a reduction of hours and does **not** discuss s 34(5). Cite it for unilateral deductions; cite it only by analogy for an hours cut or an overpayment recovery.
