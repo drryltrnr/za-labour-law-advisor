@@ -35,6 +35,7 @@ REQUIRED = [
     ("references/coida.md", r"GG 53990", "commencement proclamation"),
     ("references/coida.md", r"GN R\.7205", "2026 regulations"),
     ("references/coida.md", r"recouping from the employee", "s 64 description"),
+    ("references/coida.md", r"\*\*s 32\(2\)\*\*", "s 32(2) payment to the employer"),
     ("references/case-law.md", r"only after you have read that paragraph", "case-law routine"),
 ]
 
