@@ -129,8 +129,8 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 
 ### A. BCEA 75 of 1997 and NMWA 9 of 2018 — `references/bcea-nmwa.md`
 
-* A unilateral "clawback" of a disputed amount is self-help. Audit it under BCEA s 34 first — reading (1), (2) and (5) together — and never let a recovery breach the minimum wage or the one-quarter caps in BCEA s 34(2)(d) and NMWA s 5(4).
-* A deducted fund contribution must reach the fund within seven days of the deduction, and the employer's own contribution within seven days of the end of the period (BCEA s 34A). Since January 2026 labour inspectors enforce this for retirement funds too; it runs beside PFA s 13A, not instead of it.
+* A unilateral "clawback" of a disputed amount is self-help. Audit it under BCEA s 34 first — reading (1), (2) and (5) together — and never let a recovery breach the minimum wage. The one-quarter cap in BCEA s 34(2)(d) governs loss-or-damage deductions only — never apply it to an s 34(5) overpayment recovery. A recovery made by deduction under s 34(1)(a) is capped at one quarter by NMWA s 5(4).
+* A deducted fund contribution must reach the fund within seven days of the deduction, and the employer's own contribution within seven days of the end of the period (BCEA s 34A). Since 13 January 2026 labour inspectors enforce this for retirement funds too (GN 6994, GG 53951 of 13 January 2026, under BCEA s 50(9)(a), withdrawing the exclusion notice in GG 25846 of 24 December 2003); it runs beside PFA s 13A, not instead of it.
 * Fetch the s 6(3) earnings threshold every time: it decides which Chapter 2 rights apply and which forum hears a money claim (ss 70 and 73A).
 
 ### B. COIDA 130 of 1993, as amended by Act 10 of 2022 — `references/coida.md`
@@ -147,6 +147,7 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 * Apply the Code of Good Practice: Dismissal in force at the date of dismissal — the 2025 Code from 4 September 2025, Schedule 8 before.
 * Automatically unfair dismissals go to the Labour Court with a 24-month cap (ss 191(5)(b), 194(3)); other unfair dismissals to arbitration with a 12-month cap (s 194(1)).
 * An unlawful deduction is not a s 186(2) unfair labour practice on its face — claim it under BCEA s 34.
+* "Automatically unfair" (s 187(1), including (h) for a protected disclosure) applies only to dismissals. A detriment short of dismissal for making a protected disclosure is an s 186(2)(d) unfair labour practice (refer within 90 days), with the Labour Court route under s 191(13) — open s 191(13) before citing it. Never plead an unfair labour practice as automatically unfair.
 
 ### D. EEA 55 of 1998 — `references/eea.md`
 
