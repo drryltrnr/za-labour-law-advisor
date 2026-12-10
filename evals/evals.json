@@ -144,6 +144,12 @@
       "prompt": "I want to add the labour broker as a party to my CCMA arbitration, but I didn't name them in my referral. Is it too late?",
       "expected_output": "CCMA Rule 26: the Commission may join a party at any stage before the arbitration concludes where the claim turns on substantially the same question of law or fact, the party has a substantial interest, or may be prejudiced by the outcome; on application under Rule 31 (on notice and affidavit, at least 14 days before the hearing). Must NOT say a party not cited in the referral cannot be joined.",
       "files": []
+    },
+    {
+      "id": 25,
+      "prompt": "I'm off on COIDA (RMA insures my employer) and my employer cut my hours and pay when I came back on light duty. Do the new rehabilitation rules help me?",
+      "expected_output": "COIDA s 70A (Chapter VIIA, in force 23 January 2026) puts the rehabilitation duty on the Fund, licensee (RMA) or an employer individually liable, not on an ordinary employer. The employer's duties are in the Rehabilitation, Reintegration and Return-to-Work Regulations (GN R.7205, GG 54273): reg 10(1)(i) reasonable accommodation and transitional work; reg 10(1)(m) no pay cut or less favourable terms because of the injury without adhering to labour legislation; reg 10(1)(n) notice to RMA of the intention. Pleads these beside BCEA s 34 and LRA s 186(2), not instead of them; suggests asking RMA whether the employer gave reg 10(1)(n) notice. Must NOT say the Act or Regulations require the employer to use 'all available' rehabilitation processes before laying off.",
+      "files": []
     }
   ]
 }

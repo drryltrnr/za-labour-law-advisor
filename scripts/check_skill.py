@@ -28,6 +28,8 @@ FORBIDDEN = [
     ("*", r"no joinder of a party not cited", "CCMA Rule 26 allows joinder at any stage before the arbitration ends"),
     ("*", r"exclude Saturdays, Sundays and public holidays from that count", "CCMA Rule 3 counts calendar days"),
     ("*", r"unless the parties consent or the commissioner allows", "Rule 25(1)(c)(i) needs the commissioner and all other parties to consent"),
+    ("*", r"(commentary reports|reported as requiring)[^.\n]{0,80}all available rehabilitation", "the 'all available processes' duty is in neither the Act nor the Regulations"),
+    ("*", r"As reported, the 2026 Regulations require", "rehabilitation regulations now read from the gazette"),
     ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
 ]
 # (file, regex that MUST match, why)
@@ -41,6 +43,8 @@ REQUIRED = [
     ("references/coida.md", r"GG 53990", "commencement proclamation"),
     ("references/coida.md", r"GN R\.7205", "2026 regulations"),
     ("references/coida.md", r"recouping from the employee", "s 64 description"),
+    ("references/coida.md", r"reg 10\(1\)\(m\)", "rehabilitation reg on pay cuts and dismissals"),
+    ("references/coida.md", r"s 70A", "Chapter VIIA duty-bearers"),
     ("references/coida.md", r"\*\*s 32\(2\)\*\*", "s 32(2) payment to the employer"),
     ("SKILL.md", r"s 136\(1\)\(b\)", "arbitration request period"),
     ("SKILL.md", r"GN 4208, GG 55620", "CCMA Rules 2026"),
