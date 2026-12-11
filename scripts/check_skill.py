@@ -52,6 +52,10 @@ FORBIDDEN = [
     ("*", r"ultra vires\. and", "spliced sentence in the COIDA s 43/s 44 tension bullet"),
     ("*", r"read the order (itself )?for the interim position", "Van Wyk [2025] ZACC 20 opened; interim reading-in summarised"),
     ("*", r"Parental leave of ten consecutive days", "Van Wyk order para 5 deletes s 25A in the interim"),
+    ("*", r"\(cA\), \(d\), \(e\) or \(eA\)", "UIC Act s 1 remuneration para (b) includes (eD) since Act 44 of 2024"),
+    ("*", r"each contribute one per cent", "UIF rate may be varied under UIC Act s 6(1)(b): fetch it"),
+    ("*", r"plead it as the worker's contention", "Fourth Schedule 'income' excludes s 10 exempt amounts: plead the chain"),
+    ("*", r"3602/3696", "3696 is a total code, not a source code"),
 ]
 # (file, regex that MUST match, why)
 REQUIRED = [
@@ -114,6 +118,10 @@ REQUIRED = [
     ("references/watch-list.md", r"3 October 2028", "Van Wyk suspension end date"),
     ("references/meibc-mibfa.md", r"Any other sector — no module", "generic route for other councils and sectoral determinations"),
     ("SKILL.md", r"no module for any other council", "Section 4 points to the generic sector route"),
+    ("references/sars-paye-uif.md", r"\(eA\) \*\*or \(eD\)\*\*", "UIC Act remuneration exclusion as amended"),
+    ("references/sars-paye-uif.md", r"s 6\(1\)\(b\)", "UIF rate variation power"),
+    ("references/sars-paye-uif.md", r"after deducting therefrom any amounts exempt", "ITA s 1 income definition chain"),
+    ("references/gazette-verification.md", r"UIF contribution rate", "fetch-table row for the UIF rate"),
 ]
 
 
