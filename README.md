@@ -15,7 +15,7 @@ The skill loads whenever a conversation touches South African labour law — eve
 - **Prescription Act** — when a money claim prescribes and what interrupts it
 - **MEIBC / MIBFA** — sector modules for the metal and engineering industries: bargaining council extension notices, levies, benefit funds and Pension Funds Act s 13A. Other councils (e.g. MIBCO, the NBCRFI) and sectoral determinations have no module: the skill follows a generic route and builds the position from their own instruments
 
-The core `SKILL.md` holds the method — the working sequence, the verification rules, the traps carried into every matter, escalation and output formats — in about 5,000 words, roughly 60% lighter than v0.3.1. The statute-by-statute detail lives in `skills/za-labour-law-advisor/references/` and is loaded only when a matter triggers it:
+The core `SKILL.md` holds the method — the working sequence, the verification rules, the traps carried into every matter, escalation and output formats — in about 6,100 words. The statute-by-statute detail lives in `skills/za-labour-law-advisor/references/` and is loaded only when a matter triggers it:
 
 | File | Covers |
 | :--- | :--- |

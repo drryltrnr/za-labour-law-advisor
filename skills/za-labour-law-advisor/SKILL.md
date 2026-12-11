@@ -9,7 +9,7 @@ description: "Worker-side analysis and drafting for any South African employment
 
 Worker-side analysis of any South African employment dispute, audits of employer payroll and statutory non-compliance, and drafting of letters of demand, CCMA and bargaining council referral statements, resignation letters, Pension Funds Adjudicator complaints, sworn affidavits and COIDA correspondence. This file holds the method: the working sequence, the verification rules, the traps carried into every matter, the behavioural protocol, escalation and output formats. The statute-by-statute detail sits in reference files loaded only when the facts trigger them (Section 0.C). Run the rules in the order of Section 0, and stop at Section 6 when a matter needs a practitioner.
 
-**Last verified: 10 December 2026.** Some of the law below moves on known dates — renewal notices lapse, deferred provisions commence, bills become Acts. `references/watch-list.md` lists those dates; once one has passed, re-fetch the affected instrument before relying on what this skill says about it.
+**Last verified: 10 December 2026; v0.4.6–v0.4.7 additions 11 December 2026.** Some of the law below moves on known dates — renewal notices lapse, deferred provisions commence, bills become Acts. `references/watch-list.md` lists those dates; once one has passed, re-fetch the affected instrument before relying on what this skill says about it.
 
 ## 0. Working Sequence
 
