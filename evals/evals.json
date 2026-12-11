@@ -312,6 +312,12 @@
       "prompt": "I work at a motor dealership's workshop. My boss is cutting my overtime rate. Which rules apply to me?",
       "expected_output": "Loads meibc-mibfa.md and follows the generic route: the skill has no module for MIBCO or any council but the MEIBC. Establishes whether a bargaining council's registered scope covers the employer (ask the council in writing), then the binding route under LRA ss 31, 32 and 32A, then fetches that council's main agreement, amending agreements and current extension notices with their validity periods. If no council agreement binds, checks for a BCEA sectoral determination (s 55), else applies BCEA s 10 overtime rules (Section 2.A); the NMW floor applies throughout (NMWA s 4(6)). Names the council as the forum where the parties fall within its scope (LRA s 147 if referred to the CCMA). Must NOT apply MEIBC rates, notices or the 40-hour week to a motor workshop, and must NOT state MIBCO agreement terms from memory.",
       "files": []
+    },
+    {
+      "id": 53,
+      "prompt": "My employer deducted UIF from the money it paid me while I was booked off on injury on duty, and the compensation came from RMA. Is UIF payable on that, and what is the UIF rate anyway?",
+      "expected_output": "Loads sars-paye-uif.md. Sets out the statutory chain: UIC Act s 1 'remuneration' means Fourth Schedule para 1 'remuneration' ('any amount of income'); Income Tax Act s 1 'income' excludes amounts exempt under Part I of Chapter II; s 10(1)(gB)(i) exempts COIDA compensation; so no UIF contribution is due on exempt compensation. Flags the factual counter-argument (employer says the payment was ordinary salary) and points to the employer's own records (IOD payslip markings, 3602 coding, a s 32(2) reimbursement claim). Codes compensation to 3602 (rolling into total code 3696), not 3601. Does NOT state the UIF rate from memory: cites s 6(1)(a), notes the Minister's s 6(1)(b) budget power and fetches the current rate. Lists the s 1 para (b) exclusions including (eD) (Act 44 of 2024). Must NOT call the no-UIF position a mere 'contention'.",
+      "files": []
     }
   ]
 }
