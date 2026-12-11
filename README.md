@@ -13,7 +13,7 @@ The skill loads whenever a conversation touches South African labour law — eve
 - **UIA / UIC Act** — benefit entitlements and appeals, and enforcement through the BCEA's inspectorate machinery
 - **SARS** — PAYE and UIF payroll errors, the tax exemption on injury compensation, and which SARS channel fits which complaint
 - **Prescription Act** — when a money claim prescribes and what interrupts it
-- **MEIBC / MIBFA** — sector modules for the metal and engineering industries: bargaining council extension notices, levies, benefit funds and Pension Funds Act s 13A
+- **MEIBC / MIBFA** — sector modules for the metal and engineering industries: bargaining council extension notices, levies, benefit funds and Pension Funds Act s 13A. Other councils (e.g. MIBCO, the NBCRFI) and sectoral determinations have no module: the skill follows a generic route and builds the position from their own instruments
 
 The core `SKILL.md` holds the method — the working sequence, the verification rules, the traps carried into every matter, escalation and output formats — in about 5,000 words, roughly 60% lighter than v0.3.1. The statute-by-statute detail lives in `skills/za-labour-law-advisor/references/` and is loaded only when a matter triggers it:
 
@@ -24,7 +24,7 @@ The core `SKILL.md` holds the method — the working sequence, the verification 
 | `coida.md` | COIDA as amended by Act 10 of 2022 and its 2026 commencement and regulations |
 | `lra-ccma.md` | Dismissal, retrenchment, unfair labour practices, referrals, awards, review, TES |
 | `eea.md` | Discrimination, equal pay, harassment |
-| `meibc-mibfa.md` | MEIBC sector module, MIBFA funds, Pension Funds Act s 13A |
+| `meibc-mibfa.md` | MEIBC sector module, MIBFA funds, Pension Funds Act s 13A; the generic route for any other council or a sectoral determination |
 | `sars-paye-uif.md` | PAYE, UIF, SARS channels |
 | `prescription.md` | When money claims prescribe and what interrupts them |
 | `leaving-employment.md` | Stay, resign or claim constructive dismissal; earning during a COIDA claim |

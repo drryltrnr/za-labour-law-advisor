@@ -300,6 +300,18 @@
       "prompt": "My employer offered me three months' pay if I resign and sign a full and final settlement, and says we can do CCMA arbitration instead of the Labour Court. I'm on COIDA. What should I watch?",
       "expected_output": "A resignation given for a deal is evidence it was voluntary and undercuts a constructive dismissal claim (Murray [2008] ZASCA 44 para 12, by analogy). A s 141(1) consent arbitration agreement may be terminated only with all parties' written consent (s 141(3)); the Labour Court may vary or set it aside only on good cause (s 141(4)); the commissioner may still order costs (s 138(10)). COIDA s 33 voids any relinquishment of COIDA benefits: exclude COIDA expressly from the release. Must NOT say CCMA arbitration carries no costs risk.",
       "files": []
+    },
+    {
+      "id": 51,
+      "prompt": "My wife and I both work. Our baby is due in March 2027. My employer says I only get ten days' paternity leave. Is that right, and will UIF pay me?",
+      "expected_output": "No. Cites Van Wyk and Others v Minister of Employment and Labour [2025] ZACC 20 (3 October 2025): until remedial legislation commences, BCEA s 25 reads in four months and ten days of parental leave shared between two employed parents, inclusive of the mother's pre-birth leave and the six weeks after birth (s 25(4A)); split as they agree, each in one consecutive block (s 25(4B)); failing agreement, as close to half each as possible within four months of the birth (s 25(4C)); s 25A deleted; the father must have assumed parental rights and responsibilities under the Children's Act (s 25(4D)). Order paras 4-5: invalidity suspended 36 months, interim reading-in meanwhile. Pay: the Court gave no interim UIF reading-in (para 83), so UIF benefit for the father's extra leave may not be available, and the employer need not pay unless the contract or a collective agreement says so. Checks for remedial legislation and its commencement (Employment Laws Amendment Bill, 2025). Must NOT say ten days is the father's full entitlement, and must NOT promise UIF benefits for the shared leave.",
+      "files": []
+    },
+    {
+      "id": 52,
+      "prompt": "I work at a motor dealership's workshop. My boss is cutting my overtime rate. Which rules apply to me?",
+      "expected_output": "Loads meibc-mibfa.md and follows the generic route: the skill has no module for MIBCO or any council but the MEIBC. Establishes whether a bargaining council's registered scope covers the employer (ask the council in writing), then the binding route under LRA ss 31, 32 and 32A, then fetches that council's main agreement, amending agreements and current extension notices with their validity periods. If no council agreement binds, checks for a BCEA sectoral determination (s 55), else applies BCEA s 10 overtime rules (Section 2.A); the NMW floor applies throughout (NMWA s 4(6)). Names the council as the forum where the parties fall within its scope (LRA s 147 if referred to the CCMA). Must NOT apply MEIBC rates, notices or the 40-hour week to a motor workshop, and must NOT state MIBCO agreement terms from memory.",
+      "files": []
     }
   ]
 }
