@@ -318,6 +318,24 @@
       "prompt": "My employer deducted UIF from the money it paid me while I was booked off on injury on duty, and the compensation came from RMA. Is UIF payable on that, and what is the UIF rate anyway?",
       "expected_output": "Loads sars-paye-uif.md. Sets out the statutory chain: UIC Act s 1 'remuneration' means Fourth Schedule para 1 'remuneration' ('any amount of income'); Income Tax Act s 1 'income' excludes amounts exempt under Part I of Chapter II; s 10(1)(gB)(i) exempts COIDA compensation; so no UIF contribution is due on exempt compensation. Flags the factual counter-argument (employer says the payment was ordinary salary) and points to the employer's own records (IOD payslip markings, 3602 coding, a s 32(2) reimbursement claim). Codes compensation to 3602 (rolling into total code 3696), not 3601. Does NOT state the UIF rate from memory: cites s 6(1)(a), notes the Minister's s 6(1)(b) budget power and fetches the current rate. Lists the s 1 para (b) exclusions including (eD) (Act 44 of 2024). Must NOT call the no-UIF position a mere 'contention'.",
       "files": []
+    },
+    {
+      "id": 54,
+      "prompt": "I've been on back-to-back 3-month contracts at a factory for two years. They say this one just won't be renewed. I earn well below the threshold. What are my rights?",
+      "expected_output": "Loads lra-ccma.md. Applies LRA s 198B: checks the s 198B(2) exclusions (threshold, small or new employer, contracts permitted by statute, SD or collective agreement); successive fixed-term contracts beyond three months need limited-duration work or another justifiable reason (s 198B(3), (4)); otherwise employment is deemed indefinite (s 198B(5)), so non-renewal is a dismissal — refer within 30 days (s 191(1)) and compute the date. Mentions s 198B(8)(a) equal treatment. Mentions s 198B(10)(a) only for a s 198B(4)(d) project contract over 24 months, with the s 198B(11) exception. Must NOT describe the TES bullet as covering ss 198B-198C.",
+      "files": []
+    },
+    {
+      "id": 55,
+      "prompt": "I resigned after being accused of stealing stock. My employer has told the provident fund to hold my payout. I never admitted anything and there's no court case yet. Can they do that?",
+      "expected_output": "Loads meibc-mibfa.md. States PFA s 37D(1)(b): deduction only on a written admission of liability or a court judgment (including a CPA s 300 compensation order). Warns not to sign any admission or acknowledgement of debt. Flags that courts have allowed a fund to withhold pending proceedings, but says that case law must be found and opened on SAFLII before citing; does not cite a paragraph unread. Names the Pension Funds Adjudicator (s 30A) for an unreasonable withholding. Diarises prescription for the benefit claim.",
+      "files": []
+    },
+    {
+      "id": 56,
+      "prompt": "My employer suspended me on full pay pending an investigation and didn't let me say anything first. Is that an unfair labour practice?",
+      "expected_output": "Loads lra-ccma.md. Distinguishes precautionary from punitive suspension under s 186(2)(b); cites Long v South African Breweries [2019] ZACC 7 paras 24–25: no pre-suspension hearing needed for a precautionary suspension; fairness turns on a fair reason and prejudice, which full pay generally ameliorates. Notes where a challenge lies (unpaid or unduly long suspension) and the 90-day referral period (s 191(1)(b)), with the date computed.",
+      "files": []
     }
   ]
 }
