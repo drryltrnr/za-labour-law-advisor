@@ -47,6 +47,11 @@ FORBIDDEN = [
     ("*", r"calculated and likely to destroy", "Murray para 12 reads 'calculated or likely'"),
     ("*", r"without the Labour Court's costs risk", "s 138(10): CCMA may order costs"),
     ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
+    ("*", r"commentary gives 8 and 13 January", "s 34A withdrawal is GN 6994, GG 53951, read from the gazette"),
+    ("*", r"\bat v\d+\.\d+", "leftover release-version stamp in the skill text"),
+    ("*", r"ultra vires\. and", "spliced sentence in the COIDA s 43/s 44 tension bullet"),
+    ("*", r"read the order (itself )?for the interim position", "Van Wyk [2025] ZACC 20 opened; interim reading-in summarised"),
+    ("*", r"Parental leave of ten consecutive days", "Van Wyk order para 5 deletes s 25A in the interim"),
 ]
 # (file, regex that MUST match, why)
 REQUIRED = [
@@ -102,6 +107,13 @@ REQUIRED = [
     ("references/coida.md", r"reg 2\(3\)", "regulation 2(3) read in full"),
     ("references/coida.md", r"no express route against a licensee", "licensee objection gap"),
     ("references/case-law.md", r"only after you have read that paragraph", "case-law routine"),
+    ("references/bcea-nmwa.md", r"GN 6994, GG 53951", "s 34A withdrawal notice, in sync with SKILL.md"),
+    ("references/bcea-nmwa.md", r"\[2025\] ZACC 20", "Van Wyk citation"),
+    ("references/bcea-nmwa.md", r"Pay was not read in", "Van Wyk: no interim UIF reading-in"),
+    ("references/case-law.md", r"\[2025\] ZACC 20", "Van Wyk opened and pinned"),
+    ("references/watch-list.md", r"3 October 2028", "Van Wyk suspension end date"),
+    ("references/meibc-mibfa.md", r"Any other sector — no module", "generic route for other councils and sectoral determinations"),
+    ("SKILL.md", r"no module for any other council", "Section 4 points to the generic sector route"),
 ]
 
 

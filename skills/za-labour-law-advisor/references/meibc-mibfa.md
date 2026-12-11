@@ -1,8 +1,18 @@
 # MEIBC and MIBFA — sector module (SKILL.md Sections 2.E–2.F)
 
-**Load when:** the employer falls within the MEIBC's registered scope; the matter turns on a bargaining council's binding route, extension or renewal notices, levies or dispute-resolution centre; MIBFA funds are involved; or retirement-fund contributions were deducted but not paid over, in any sector (Pension Funds Act s 13A).
+**Load when:** the employer falls within the MEIBC's registered scope; the matter turns on a bargaining council's binding route, extension or renewal notices, levies or dispute-resolution centre; MIBFA funds are involved; or retirement-fund contributions were deducted but not paid over, in any sector (Pension Funds Act s 13A); or another bargaining council or a BCEA sectoral determination may bind the employer (the generic route below — no module).
 
 Section numbers are the skill's section identifiers; SKILL.md Section 0.C shows which file holds each. This file records the law as last verified (`watch-list.md` lists what moves on known dates). Run SKILL.md Section 1 on everything in it before relying on it.
+
+## Any other sector — no module, so build it from the instruments
+
+The skill holds a sector module only for the MEIBC and the MIBFA funds. For any other bargaining council (for example MIBCO in the motor industry or the NBCRFI in road freight) and for any sector covered by a BCEA sectoral determination, it holds no agreement text, rates, notice history or council procedure. Never carry an MEIBC figure, notice or procedure across to another council. Build the position from the primary instruments every time:
+
+1. **Council and scope.** Establish which registered bargaining council, if any, covers the employer's sector and area, from the council's registered scope (its constitution and certificate of registration). Do not rely on the employer's description or an industry label. Ask the council in writing (SKILL.md Section 1.B ladder, step 3) and keep its answer for the record.
+2. **Binding route.** Apply the three routes in Part E below (LRA ss 31, 32 and 32A) to that council's own instruments. Fetch the main agreement, every amending agreement, and the current extension and renewal notices, and read each notice's own validity period. The MEIBC worked example below shows the traps to expect.
+3. **No council agreement binds? Check for a sectoral determination.** The Minister makes these under BCEA s 55; one may set minimum terms and conditions, including minimum rates of remuneration, for a sector and area (s 55(4)(a)), for all or some of the employers and employees in it (s 55(5)). Fetch the current determination and every amending notice from the gazette. Neither a determination nor a council agreement may pay below the national minimum wage (NMWA s 4(6), Section 2.A). Where nothing sectoral binds, audit against the BCEA and NMWA baselines in Section 2.A.
+4. **Forum.** Where the parties fall within a council's registered scope, the dispute belongs at that council. A referral made to the CCMA instead is referred on or kept, not dismissed (LRA s 147, Part E). Get the council's referral forms and procedure from the council itself.
+5. **Say what is missing.** In the audit trail, list each sectoral instrument fetched with its validity period, and state that the skill has no module for that council or determination.
 
 ## E. MEIBC Main Collective Agreement (Metal & Engineering Industries)
 
