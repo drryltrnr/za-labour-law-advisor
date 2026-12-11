@@ -19,8 +19,13 @@ def main() -> int:
     manifest = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
     name, version = manifest["name"], manifest["version"]
 
+    skill_mds = sorted((ROOT / "skills").glob("*/SKILL.md"))
+    if not skill_mds:
+        print(f"No skills/*/SKILL.md under {ROOT}: refusing to build a plugin with no skill in it.")
+        return 1
+
     missing = []
-    for skill_md in sorted((ROOT / "skills").glob("*/SKILL.md")):
+    for skill_md in skill_mds:
         for ref in sorted(set(re.findall(r"references/[\w.-]+\.md", skill_md.read_text(encoding="utf-8")))):
             if not (skill_md.parent / ref).is_file():
                 missing.append(f"{skill_md.relative_to(ROOT)} -> {ref}")

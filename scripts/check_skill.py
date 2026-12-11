@@ -12,7 +12,13 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SKILL = ROOT / "skills" / "za-labour-law-advisor"
+# Repo layout: skills/za-labour-law-advisor/SKILL.md. Flat layout (an unpacked
+# .skill with scripts/ copied beside it): SKILL.md at ROOT. Only SKILL.md and
+# references/ are scanned, never release-notes/, which quotes old defects.
+_NESTED = ROOT / "skills" / "za-labour-law-advisor"
+SKILL = _NESTED if (_NESTED / "SKILL.md").is_file() else ROOT
+if not (SKILL / "SKILL.md").is_file():
+    sys.exit(f"check_skill: no SKILL.md at {_NESTED} or {ROOT}")
 
 # (file, regex that must NOT match, why)
 FORBIDDEN = [
@@ -137,7 +143,7 @@ REQUIRED = [
 
 def files(pattern):
     if pattern == "*":
-        return sorted(SKILL.rglob("*.md"))
+        return [SKILL / "SKILL.md"] + sorted((SKILL / "references").glob("*.md"))
     return [SKILL / pattern]
 
 

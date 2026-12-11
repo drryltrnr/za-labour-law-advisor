@@ -2,7 +2,7 @@
 
 **Load when:** at the start of any drafting job, and before relying on an instrument named below.
 
-**Last verified: 10 December 2026.** Each row names an instrument whose status changes on a known or expected date, or a point recorded from practitioner commentary whose primary text has not yet been opened. Where the "Re-check" column applies to the matter in hand, fetch the current position before relying on what the skill says — and when the primary text has been read, update this row and the file that relies on it.
+**Last verified: 10 December 2026; v0.4.6–v0.4.7 additions 11 December 2026.** Each row names an instrument whose status changes on a known or expected date, or a point recorded from practitioner commentary whose primary text has not yet been opened. Where the "Re-check" column applies to the matter in hand, fetch the current position before relying on what the skill says — and when the primary text has been read, update this row and the file that relies on it.
 
 ## Status changes and unconfirmed points
 
