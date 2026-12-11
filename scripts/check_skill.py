@@ -56,6 +56,9 @@ FORBIDDEN = [
     ("*", r"each contribute one per cent", "UIF rate may be varied under UIC Act s 6(1)(b): fetch it"),
     ("*", r"plead it as the worker's contention", "Fourth Schedule 'income' excludes s 10 exempt amounts: plead the chain"),
     ("*", r"3602/3696", "3696 is a total code, not a source code"),
+    ("*", r"7-day rule \(s 13A\(1\)\)", "PFA deadline is s 13A(3)(a); s 13A(1) is the duty to pay"),
+    ("*", r"PFA s 13A\(1\) from the end of the month", "PFA deadline is s 13A(3)(a)"),
+    ("*", r"ss 198.198D \(TES\)", "TES bullet covers ss 198-198A only; ss 198B-198C have their own bullet"),
 ]
 # (file, regex that MUST match, why)
 REQUIRED = [
@@ -122,6 +125,13 @@ REQUIRED = [
     ("references/sars-paye-uif.md", r"s 6\(1\)\(b\)", "UIF rate variation power"),
     ("references/sars-paye-uif.md", r"after deducting therefrom any amounts exempt", "ITA s 1 income definition chain"),
     ("references/gazette-verification.md", r"UIF contribution rate", "fetch-table row for the UIF rate"),
+    ("references/meibc-mibfa.md", r"s 13A\(3\)\(a\)", "PFA payment deadline"),
+    ("references/meibc-mibfa.md", r"s 37D\(1\)\(b\)", "exit-benefit deduction rule"),
+    ("references/lra-ccma.md", r"s 198B\(5\)", "fixed-term deemed indefinite"),
+    ("references/lra-ccma.md", r"s 198B\(10\)\(a\)", "project-contract severance"),
+    ("references/lra-ccma.md", r"s 198C\(3\)", "part-time equal treatment"),
+    ("references/lra-ccma.md", r"\[2019\] ZACC 7", "Long v SAB precautionary suspension"),
+    ("references/case-law.md", r"\[2019\] ZACC 7", "Long v SAB opened and pinned"),
 ]
 
 
