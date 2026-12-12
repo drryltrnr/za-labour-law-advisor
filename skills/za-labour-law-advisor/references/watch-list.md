@@ -35,7 +35,7 @@
 The neutral citation, parties and date were confirmed in the SAFLII listing. The judgments were not re-read on that date — open each before citing it (Section 1.D).
 
 * *North West Provincial Legislature v NEHAWU obo 158 Members* (JA17/22) [2023] ZALAC 12 (21 June 2023) — **opened 10 December 2026:** unilateral salary deductions to recover strike-period pay; paras 5, 15, 18, 21. Not about hours cuts or s 34(5) (`case-law.md`)
-* *Public Servants Association obo Ubogu v Head of the Department of Health, Gauteng* (CCT6/17, CCT14/17) [2017] ZACC 45 (7 December 2017)
+* *Public Servants Association obo Ubogu v Head of the Department of Health, Gauteng* (CCT6/17, CCT14/17) [2017] ZACC 45 (7 December 2017) — **opened 12 December 2026:** order para 80 declares Public Service Act s 38(2)(b)(i) unconstitutional and remits the overpayment dispute to the Labour Court; Jafta J dissented. A public-service statute, so cite by analogy for private employers (`case-law.md`)
 * *Stellenbosch Farmers' Winery Group Ltd v Martell & Cie SA* (427/01) [2002] ZASCA 98 (6 September 2002) — **opened 10 December 2026:** para 5, credibility, reliability and probabilities
 * *FAWU obo Gaoshubelwe v Pieman's Pantry (Pty) Ltd* [2018] ZACC 7 (20 March 2018) — **opened 10 December 2026:** majority paras 140, 198–202, referral to conciliation interrupts prescription
 * *Assign Services (Pty) Ltd v NUMSA* (CCT194/17) [2018] ZACC 22 (26 July 2018)

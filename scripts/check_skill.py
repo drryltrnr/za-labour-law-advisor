@@ -22,6 +22,7 @@ if not (SKILL / "SKILL.md").is_file():
 
 # (file, regex that must NOT match, why)
 FORBIDDEN = [
+    ("*", r"open both and confirm the holding before citing either", "NEHAWU and Ubogu both opened"),
     ("*", r"3 hours a day|three hours' overtime a day", "s 10(1) daily overtime cap removed by Act 11 of 2002; 12-hour day is s 10(1A)"),
     ("references/bcea-nmwa.md", r"run with it, except sick leave", "s 37(5) ambiguity: exception qualifies (b) only"),
     ("*", r"Rule 7\(2\)[^.\n]{0,40}proof of service|proof of service[^.\n]{0,40}Rule 7\(2\)", "Rule 7(2) says when a document is filed; proof of service is Rule 10(2)(a)"),
@@ -158,6 +159,9 @@ REQUIRED = [
     ("references/case-law.md", r"\[2008\] ZASCA 164", "Highveld opened and pinned"),
     ("references/watch-list.md", r"GN 7384, GG 54544, 17 April 2026", "threshold gazette read, no figure carried"),
     ("references/bcea-nmwa.md", r"annual figure only", "threshold gazette states annual figure only"),
+    ("references/bcea-nmwa.md", r"s 70 limits only the \*\*compliance order\*\*", "s 70 does not limit s 68 undertakings"),
+    ("references/bcea-nmwa.md", r"\(s 74\(2A\)\)", "dismissal arbitrator decides BCEA money; no second bite"),
+    ("references/case-law.md", r"\[2017\] ZACC 45", "Ubogu opened, order para 80"),
     ("references/bcea-nmwa.md", r"lapses after one year \(s 10\(5\)\)", "first-three-months overtime agreement lapses"),
     ("references/bcea-nmwa.md", r"\(s 6\(2\)\)", "emergency-work exemption"),
     ("references/bcea-nmwa.md", r"GG 42059", "s 9A read in the gazette"),
