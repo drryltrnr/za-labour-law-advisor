@@ -22,6 +22,7 @@ if not (SKILL / "SKILL.md").is_file():
 
 # (file, regex that must NOT match, why)
 FORBIDDEN = [
+    ("references/watch-list.md", r"reported as held back", "s 1(g) held back is verified from Proc 306/2026, not reported"),
     ("*", r"open both and confirm the holding before citing either", "NEHAWU and Ubogu both opened"),
     ("*", r"3 hours a day|three hours' overtime a day", "s 10(1) daily overtime cap removed by Act 11 of 2002; 12-hour day is s 10(1A)"),
     ("references/bcea-nmwa.md", r"run with it, except sick leave", "s 37(5) ambiguity: exception qualifies (b) only"),
@@ -202,6 +203,10 @@ def main() -> int:
         m = re.search(r"\*\*Last verified: [^*]*\*\*", head)
         if not m or f"v{ver}" not in m.group(0):
             errors.append(f"HEADER   SKILL.md 'Last verified' line does not name v{ver} from plugin.json")
+        wl = (SKILL / "references" / "watch-list.md").read_text(encoding="utf-8")
+        m2 = re.search(r"\*\*Last verified: [^*]*\*\*", wl)
+        if not m2 or f"v{ver}" not in m2.group(0):
+            errors.append(f"HEADER   watch-list.md 'Last verified' line does not name v{ver} from plugin.json")
     for e in errors:
         print(e)
     print("OK" if not errors else f"{len(errors)} problem(s)")
