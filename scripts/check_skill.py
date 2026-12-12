@@ -22,6 +22,10 @@ if not (SKILL / "SKILL.md").is_file():
 
 # (file, regex that must NOT match, why)
 FORBIDDEN = [
+    ("*", r"WITHOUT PREJUDICE OF RIGHTS", "privilege risk: a demand must not be headed without prejudice"),
+    ("*", r"designated address for\s+electronic service under CCMA Rule 5A", "Rule 5A is the Commission's SMS/WhatsApp notice channel"),
+    ("*", r"rules 1A, 3, 5, 5A", "Rule 5 has not been read from the page images"),
+    ("*", r"[Cc]ompound interest[^.\n]{0,80}13A\(7\)|13A\(7\)[^.\n]{0,80}compound", "s 13A(7) interest wording not verified as compound"),
     ("*", r"s 39\(1\)[^.\n]{0,80}\bwithin (30|thirty) days", "COIDA s 39(1) is seven days"),
     ("*", r"one-quarter caps? in BCEA s 34\(2\)\(d\) and NMWA", "s 34(2)(d) cap applied to a recovery"),
     ("*", r"lodged[^.\n]{0,60}within \*{0,2}three years", "lodging period is 12 months (s 43); three years is s 44"),
@@ -138,6 +142,11 @@ REQUIRED = [
     ("references/lra-ccma.md", r"s 198C\(3\)", "part-time equal treatment"),
     ("references/lra-ccma.md", r"\[2019\] ZACC 7", "Long v SAB precautionary suspension"),
     ("references/case-law.md", r"\[2019\] ZACC 7", "Long v SAB opened and pinned"),
+    ("references/lra-ccma.md", r"Rule 5A is the Commission's channel", "Rule 5A scope in the service checklist"),
+    ("references/lra-ccma.md", r"Rule 5 \(service by a party\) and Rule 7\(2\)[^.]*have not been read", "Rule 5 / 7(2) flagged unread"),
+    ("references/watch-list.md", r"\[2008\] ZASCA 164", "Highveld citation verified"),
+    ("references/pleading-hygiene.md", r"Keep third-party money out of the worker's total", "arrears schedule separates fund/levy debts"),
+    ("references/pleading-hygiene.md", r"Gate — run Section 3 first", "resignation blueprint gate"),
 ]
 
 

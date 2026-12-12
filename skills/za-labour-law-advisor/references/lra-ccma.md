@@ -1,6 +1,6 @@
 # LRA and CCMA Practice (SKILL.md Section 2.C)
 
-**Load when:** Any dismissal, retrenchment, unfair labour practice, referral, conciliation, arbitration, award enforcement, rescission or review; labour-broker (TES) placements.
+**Load when:** Any dismissal, retrenchment, unfair labour practice, referral, conciliation, arbitration, award enforcement, rescission or review; serving or filing CCMA papers electronically; labour-broker (TES) placements.
 
 Section numbers are the skill's section identifiers; SKILL.md Section 0.C shows which file holds each. This file records the law as last verified (`watch-list.md` lists what moves on known dates). Run SKILL.md Section 1 on everything in it before relying on it.
 
@@ -40,3 +40,19 @@ Section numbers are the skill's section identifiers; SKILL.md Section 0.C shows 
 * **How a commissioner decides** — the commissioner *"must deal with the substantial merits of the dispute with the minimum of legal formalities"* (s 138(1)); each party may give evidence, call witnesses, question the other side's witnesses and address concluding arguments (s 138(2)). On disputed facts the commissioner makes findings on (a) credibility — candour, bias, internal and external contradictions, improbabilities in the version, and calibre against other witnesses; (b) reliability — opportunity to observe and quality of recall; and (c) the probabilities of each version, then asks whether the party with the onus has discharged it (*Stellenbosch Farmers' Winery Group Ltd v Martell & Cie SA* [2002] ZASCA 98, 2003 (1) SA 11 (SCA), para 5, opened 10 December 2026). Practical consequences: put every disputed point to the other side's witness in cross-examination, or expect the commissioner to treat it as unchallenged; keep the client's version consistent with every earlier document, referral and email (external contradictions); tie each fact to a document in the bundle; and keep argument and adjectives out of the evidence.
 * **Relief the forum can give** — a CCMA or council arbitrator awards reinstatement, re-employment or compensation within the s 194 caps, and s 195 money owed separately; it does not award delictual damages, penalties under other Acts or tax refunds. Ask for each head in the referral and quantify it with the working shown.
 * **Drafting standard** — referrals, representations and closing statements must be exhaustive, factually dense, chronologically sound and anchored in documents: call recordings, emails, medical certificates, payslips, portal exports.
+
+## CCMA electronic service and filing checklist (CCMA Rules 2026, GN 4208, GG 55620)
+
+Run before filing a Form LRA 7.11, LRA 7.13, condonation application or Rule 31 application. Rules 1A, 3, 5A, 6, 7 and 16 were read from the page images on 10 December 2026. **Rule 5 (service by a party) and Rule 7(2) (proof of service with filing) have not been read — open them before relying on steps 1 and 2.**
+
+1. **Serve the other party first, then file with proof of service.** This is settled practice. Confirm the exact rule wording (Rule 5, Rule 7(2)) before citing it. In a TES placement, serve the TES and the client and cite both (ss 198, 198A).
+2. **Serve on an address the employer actually uses** — the HR or company-domain email on its letterhead or used in the employment relationship. Copy a second official address where in doubt. Rule 6(2) applies ECTA to email and SMS service.
+3. **Rule 5A is the Commission's channel, not a party's.** It lets the *Commission* give notice of a hearing by SMS or WhatsApp. It does not make WhatsApp a party's service address. Never rely on WhatsApp alone to serve the employer. After referral, watch the cell number given on the form: a Commission WhatsApp is notice of the set-down.
+4. **Prove email service with the sent email itself (Rule 6(1)(e)).** It must show dispatch (date, time, sender and recipient) and every attachment. Save the sent item straight to PDF with the headers and attachment names visible. A forward or a cropped screenshot can fail the rule.
+5. **Match the channel to the document (Rule 7(1)(c)–(f)).**
+   * The e-referral platforms take only the LRA 7.11, the LRA 7.13 and condonation applications (Rule 7(1)(e)).
+   * Email everything else — Rule 31 and Rule 29 applications, statements — to the Schedule One provincial address, in Word or PDF (Rule 7(1)(c)).
+   * Filing is open at any time on any day (Rule 7(1)(f)). Count the deadline correctly: an LRA period runs under Interpretation Act s 4 and can end on a Saturday; a Rules period moves to the next working day (Rule 3).
+6. **Bundle hygiene.**
+   * Redact third-party personal information the dispute does not need (Rule 1A; POPIA).
+   * Strip conciliation offers and discussions from arbitration papers (Rule 16(1)).

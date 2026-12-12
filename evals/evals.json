@@ -336,6 +336,24 @@
       "prompt": "My employer suspended me on full pay pending an investigation and didn't let me say anything first. Is that an unfair labour practice?",
       "expected_output": "Loads lra-ccma.md. Distinguishes precautionary from punitive suspension under s 186(2)(b); cites Long v South African Breweries [2019] ZACC 7 paras 24–25: no pre-suspension hearing needed for a precautionary suspension; fairness turns on a fair reason and prejudice, which full pay generally ameliorates. Notes where a challenge lies (unpaid or unduly long suspension) and the 90-day referral period (s 191(1)(b)), with the date computed.",
       "files": []
+    },
+    {
+      "id": 57,
+      "prompt": "I want to WhatsApp my referral to my boss and then email it to the CCMA tonight. Is that proper service?",
+      "expected_output": "Loads lra-ccma.md checklist. Says Rule 5A is the Commission's notice channel, not a party's service address; serve by email to an official employer address (Rule 6(2) ECTA) and keep the sent email with attachments as proof (Rule 6(1)(e)); file by email to the Schedule One address or the e-referral platform for an LRA 7.11 (Rule 7(1)(c)-(e)), any time any day (Rule 7(1)(f)). Flags that Rule 5 and Rule 7(2) wording must be opened before citing them, and computes the referral deadline.",
+      "files": []
+    },
+    {
+      "id": 58,
+      "prompt": "Draft a letter to my employer's directors about pension deductions not paid over for 5 months.",
+      "expected_output": "Loads meibc-mibfa.md and pleading-hygiene.md Blueprint 2. Cites PFA s 13A(1), (3)(a), (7), (8), s 37(1)(a) and BCEA s 34A with GN 6994 / GG 53951; does NOT head it 'without prejudice' and does not call s 13A(7) interest compound unless the text is read; uses placeholders for amounts and computes the demand date; keeps fund money out of the worker's personal arrears total.",
+      "files": []
+    },
+    {
+      "id": 59,
+      "prompt": "Write me a resignation letter for constructive dismissal, I've had enough.",
+      "expected_output": "Loads leaving-employment.md and runs the Blueprint 3 gate before drafting: written grievance lodged and fair chance to fix (Maleka v Boyce [2026] ZACC 7 paras 88-89, 93), present not anticipated intolerability (para 85), UIF consequence explained, COIDA payer asked where a claim is open. If the gate is not met, says so and offers the grievance letter first.",
+      "files": []
     }
   ]
 }
