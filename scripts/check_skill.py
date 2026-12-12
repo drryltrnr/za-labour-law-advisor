@@ -22,6 +22,7 @@ if not (SKILL / "SKILL.md").is_file():
 
 # (file, regex that must NOT match, why)
 FORBIDDEN = [
+    ("*", r"Notice 1530 of 2022[^.\n]{0,120}(amended|extended) by Notice 3446", "Notice 3446/2025 amends GN R.4302 of 2024"),
     ("*", r"WITHOUT PREJUDICE OF RIGHTS", "privilege risk: a demand must not be headed without prejudice"),
     ("*", r"designated address for\s+electronic service under CCMA Rule 5A", "Rule 5A is the Commission's SMS/WhatsApp notice channel"),
     ("*", r"rules 1A, 3, 5, 5A", "Rule 5 has not been read from the page images"),
@@ -147,6 +148,9 @@ REQUIRED = [
     ("references/watch-list.md", r"\[2008\] ZASCA 164", "Highveld citation verified"),
     ("references/pleading-hygiene.md", r"Keep third-party money out of the worker's total", "arrears schedule separates fund/levy debts"),
     ("references/pleading-hygiene.md", r"Gate — run Section 3 first", "resignation blueprint gate"),
+    ("references/meibc-mibfa.md", r"GN R\.4302 of 2 February 2024", "NBCPSS amending agreement amends R.4302, not Notice 1530/2022"),
+    ("references/meibc-mibfa.md", r"GN R\.7319, GG 54424", "NBCRFLI extension verified"),
+    ("references/meibc-mibfa.md", r"GN R\.7083, GG 54075", "SD 9 tables in the NMWA s 6(5) notice"),
 ]
 
 

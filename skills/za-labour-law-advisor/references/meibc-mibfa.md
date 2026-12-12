@@ -6,13 +6,33 @@ Section numbers are the skill's section identifiers; SKILL.md Section 0.C shows 
 
 ## Any other sector — no module, so build it from the instruments
 
-The skill holds a sector module only for the MEIBC and the MIBFA funds. For any other bargaining council (for example MIBCO in the motor industry or the NBCRFI in road freight) and for any sector covered by a BCEA sectoral determination, it holds no agreement text, rates, notice history or council procedure. Never carry an MEIBC figure, notice or procedure across to another council. Build the position from the primary instruments every time:
+The skill holds a sector module only for the MEIBC and the MIBFA funds. For any other bargaining council (for example MIBCO in the motor industry or the NBCRFLI in road freight) and for any sector covered by a BCEA sectoral determination, it holds no agreement text, rates, notice history or council procedure (the three starting points below are instrument citations only). Never carry an MEIBC figure, notice or procedure across to another council. Build the position from the primary instruments every time:
 
 1. **Council and scope.** Establish which registered bargaining council, if any, covers the employer's sector and area, from the council's registered scope (its constitution and certificate of registration). Do not rely on the employer's description or an industry label. Ask the council in writing (SKILL.md Section 1.B ladder, step 3) and keep its answer for the record.
 2. **Binding route.** Apply the three routes in Part E below (LRA ss 31, 32 and 32A) to that council's own instruments. Fetch the main agreement, every amending agreement, and the current extension and renewal notices, and read each notice's own validity period. The MEIBC worked example below shows the traps to expect.
 3. **No council agreement binds? Check for a sectoral determination.** The Minister makes these under BCEA s 55; one may set minimum terms and conditions, including minimum rates of remuneration, for a sector and area (s 55(4)(a)), for all or some of the employers and employees in it (s 55(5)). Fetch the current determination and every amending notice from the gazette. Neither a determination nor a council agreement may pay below the national minimum wage (NMWA s 4(6), Section 2.A). Where nothing sectoral binds, audit against the BCEA and NMWA baselines in Section 2.A.
 4. **Forum.** Where the parties fall within a council's registered scope, the dispute belongs at that council. A referral made to the CCMA instead is referred on or kept, not dismissed (LRA s 147, Part E). Get the council's referral forms and procedure from the council itself.
 5. **Say what is missing.** In the audit trail, list each sectoral instrument fetched with its validity period, and state that the skill has no module for that council or determination.
+
+### Verified starting points for three high-volume sectors (not modules)
+
+These are only where to start the step 2 fetch. They are not modules. Each gazette was opened on gov.za on 12 December 2026 and read from its page images. No clause content, rate or allowance has been read for this skill: fetch the agreement and read it before auditing. The validity dates are listed in `watch-list.md`.
+
+* **Private security (NBCPSS).**
+  * *Operative extension:* Notice 3446 of 2025, GG 53225, 26 August 2025. It extends the Main Collective Amending Agreement to non-parties under LRA s 32(2), from the second Monday after publication until 28 February 2027.
+  * *Underlying agreement:* the amending agreement amends the Main Collective Agreement published under GN R.4302 of 2 February 2024. That is the main agreement to fetch.
+  * *Scope (cl 1(1)):* guarding or protecting fixed property, premises, goods, persons or employees, including alarm monitoring and response. It excludes assets-in-transit work that falls within the road-freight council's registered scope.
+  * *Who it covers (cl 1(2)(b)):* it also covers car guards, sub-contractors, fixed-term workers and disguised employment, such as "self-employed" security officers deemed employees under cl 21.
+  * *Not yet read:* the predecessor agreements and SD 6.
+* **Road freight and logistics (NBCRFLI).**
+  * *Operative extension:* GN R.7319, GG 54424, 30 March 2026. It extends the Main Collective Amending Agreement to non-parties under LRA s 32(2), from the second Monday after publication until 28 February 2027.
+  * *Amendment chain (as the notice recites):* the Main Collective Agreement under GN R.726 of 28 May 2016, as amended and extended by R.422 (2017), R.426 and R.1364 (2019), R.410 and R.549 (2021), R.831 (2022), R.1692 and R.3727 (2023), R.4988 (2024) and R.262 of 28 May 2025.
+  * *Assets in transit:* check this council's scope against the NBCPSS exclusion.
+* **Wholesale and retail (Sectoral Determination 9).**
+  * *Where the wage tables are:* the current tables are not in a stand-alone SD 9 notice. They are substituted each year inside the Minister's NMWA s 6(5) amendment notice. For 2026 that is GN R.7083, GG 54075, 3 February 2026, binding from 1 March 2026; item 4 substitutes the SD 9 tables.
+  * *How the tables are set out:* Table 1 is Area A, set by a named list of municipalities; Area B is everywhere else. Employees working 27 hours a week or less have separate hourly columns under cl 2(3)(a) and (b), apart from the cl 2(2) rates. Read SD 9 cl 2 to see which column applies.
+  * *Other sectors in the same notice:* that notice also substitutes other sectoral tables, including contract cleaning, where the notice leaves KwaZulu-Natal to the BCCCI agreement. Open the notice for any sectoral-determination worker.
+  * *Not yet read:* the SD 9 base text (GN R.1600 of 2002 and its amendments), so do not cite its other clauses from this file.
 
 ## E. MEIBC Main Collective Agreement (Metal & Engineering Industries)
 

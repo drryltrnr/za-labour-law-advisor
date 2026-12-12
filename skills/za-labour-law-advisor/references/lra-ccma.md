@@ -45,7 +45,7 @@ Section numbers are the skill's section identifiers; SKILL.md Section 0.C shows 
 
 Run before filing a Form LRA 7.11, LRA 7.13, condonation application or Rule 31 application. Rules 1A, 3, 5A, 6, 7 and 16 were read from the page images on 10 December 2026. **Rule 5 (service by a party) and Rule 7(2) (proof of service with filing) have not been read — open them before relying on steps 1 and 2.**
 
-1. **Serve the other party first, then file with proof of service.** This is settled practice. Confirm the exact rule wording (Rule 5, Rule 7(2)) before citing it. In a TES placement, serve the TES and the client and cite both (ss 198, 198A).
+1. **Serve the other party first, then file with proof of service.** This is standard CCMA practice. Confirm the exact rule wording (Rule 5, Rule 7(2)) before citing it. In a TES placement, serve the TES and the client and cite both (ss 198, 198A).
 2. **Serve on an address the employer actually uses** — the HR or company-domain email on its letterhead or used in the employment relationship. Copy a second official address where in doubt. Rule 6(2) applies ECTA to email and SMS service.
 3. **Rule 5A is the Commission's channel, not a party's.** It lets the *Commission* give notice of a hearing by SMS or WhatsApp. It does not make WhatsApp a party's service address. Never rely on WhatsApp alone to serve the employer. After referral, watch the cell number given on the form: a Commission WhatsApp is notice of the set-down.
 4. **Prove email service with the sent email itself (Rule 6(1)(e)).** It must show dispatch (date, time, sender and recipient) and every attachment. Save the sent item straight to PDF with the headers and attachment names visible. A forward or a cropped screenshot can fail the rule.

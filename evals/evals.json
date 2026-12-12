@@ -354,6 +354,12 @@
       "prompt": "Write me a resignation letter for constructive dismissal, I've had enough.",
       "expected_output": "Loads leaving-employment.md and runs the Blueprint 3 gate before drafting: written grievance lodged and fair chance to fix (Maleka v Boyce [2026] ZACC 7 paras 88-89, 93), present not anticipated intolerability (para 85), UIF consequence explained, COIDA payer asked where a claim is open. If the gate is not met, says so and offers the grievance letter first.",
       "files": []
+    },
+    {
+      "id": 60,
+      "prompt": "I work 20 hours a week as a cashier at a supermarket in Durban. Am I being paid the right hourly rate?",
+      "expected_output": "Loads meibc-mibfa.md sector starting points and bcea-nmwa.md. Identifies SD 9; fetches the current NMWA s 6(5) notice (2026: GN R.7083, GG 54075, item 4) rather than quoting a remembered rate; checks Area A municipality list (eThekwini) and the separate 27-hours-or-less columns (cl 2(3)(a)/(b)), and says to read SD 9 cl 2 for which applies; no figure from memory; builds an arrears schedule with placeholders.",
+      "files": []
     }
   ]
 }
