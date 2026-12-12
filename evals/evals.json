@@ -384,6 +384,12 @@
       "prompt": "I earn below the threshold and was unfairly dismissed in Johannesburg. My employer also owes me 4 months of unpaid overtime and they took R500 a month off my pay for 'uniform' I never agreed to. The labour inspector says she can't help because I referred my dismissal to the CCMA. Should I file the money separately later?",
       "expected_output": "No: put the BCEA/NMWA money into the dismissal referral, where the arbitrator may determine it (BCEA s 74(2)); once decided, no further proceedings may follow on it (s 74(2A)), so separate later filing risks losing it. s 70(c) only bars a compliance order for amounts already in CCMA proceedings, not a s 68 undertaking. The uniform deduction breaches s 34(1) (no written agreement for a specified debt) and, if for goods, s 34(3). s 73A is the standalone CCMA route if no dismissal case. Diarise prescription. Cites no rand threshold figure. Ends with the not-legal-advice line.",
       "files": []
+    },
+    {
+      "id": 65,
+      "prompt": "I'm a Black woman earning well above the BCEA threshold. A male colleague doing the same job is paid 30% more and my supervisor makes racist comments about me. I reported it to HR in an email 7 months ago and nothing happened. Can I go to the CCMA for arbitration?",
+      "expected_output": "Pleads race and gender together (EEA s 6(1), (3), (4)); listed grounds put the burden on the employer (s 11(1)). Above the threshold and not sexual harassment, so (aA) does not open CCMA arbitration; route is Labour Court (s 10(6)(a)) or CCMA only with all parties' consent (s 10(6)(b)). Six-month limit from the act (s 10(2)) - for the pay gap, the latest payment; for older comments, condonation (s 10(3)). s 60: the employer was told in writing and did nothing, so it is deemed to have contravened unless it proves it did all reasonably practicable. Cites the 2022 Harassment Code and the 2025 EE Regulations reg 7(2). Fetches the threshold; no figure. Ends with the not-legal-advice line.",
+      "files": []
     }
   ]
 }
