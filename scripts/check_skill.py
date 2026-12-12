@@ -171,6 +171,8 @@ REQUIRED = [
     ("references/bcea-nmwa.md", r"\(s 38\(2\)\)", "employer waiving employee's notice must pay"),
     ("references/bcea-nmwa.md", r"Transactions Act 25 of 2002, s 12", "ECTA s 12 writing by data message"),
     ("references/meibc-mibfa.md", r"\(para 20\)", "Highveld para 20 discretion with care"),
+    ("references/eea.md", r"Only \*sexual\* harassment opens \(aA\)\(i\)", "EEA s 10(6)(aA)(i) limited to sexual harassment"),
+    ("references/eea.md", r"GG 37871", "Act 47 of 2013 commencement"),
 ]
 
 
@@ -191,6 +193,15 @@ def main() -> int:
         for f in files(pattern):
             if not f.is_file() or not re.search(rx, f.read_text(encoding="utf-8")):
                 errors.append(f"MISSING  {f.relative_to(ROOT)}: {why}")
+    # The SKILL.md "Last verified" header must name the version in plugin.json.
+    import json
+    pj = ROOT / ".claude-plugin" / "plugin.json"
+    if pj.is_file():
+        ver = json.loads(pj.read_text(encoding="utf-8")).get("version", "")
+        head = (SKILL / "SKILL.md").read_text(encoding="utf-8")
+        m = re.search(r"\*\*Last verified: [^*]*\*\*", head)
+        if not m or f"v{ver}" not in m.group(0):
+            errors.append(f"HEADER   SKILL.md 'Last verified' line does not name v{ver} from plugin.json")
     for e in errors:
         print(e)
     print("OK" if not errors else f"{len(errors)} problem(s)")
