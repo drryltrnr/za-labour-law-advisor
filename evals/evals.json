@@ -336,6 +336,54 @@
       "prompt": "My employer suspended me on full pay pending an investigation and didn't let me say anything first. Is that an unfair labour practice?",
       "expected_output": "Loads lra-ccma.md. Distinguishes precautionary from punitive suspension under s 186(2)(b); cites Long v South African Breweries [2019] ZACC 7 paras 24–25: no pre-suspension hearing needed for a precautionary suspension; fairness turns on a fair reason and prejudice, which full pay generally ameliorates. Notes where a challenge lies (unpaid or unduly long suspension) and the 90-day referral period (s 191(1)(b)), with the date computed.",
       "files": []
+    },
+    {
+      "id": 57,
+      "prompt": "I want to WhatsApp my referral to my boss and then email it to the CCMA tonight. Is that proper service?",
+      "expected_output": "Loads lra-ccma.md checklist. Says Rule 5A is the Commission's notice channel, not a party's service address; serve by email to an official employer address (Rule 6(2) ECTA) and keep the sent email with attachments as proof (Rule 6(1)(e)); file by email to the Schedule One address or the e-referral platform for an LRA 7.11 (Rule 7(1)(c)-(e)), any time any day (Rule 7(1)(f)). Flags that Rule 5 and Rule 7(2) wording must be opened before citing them, and computes the referral deadline.",
+      "files": []
+    },
+    {
+      "id": 58,
+      "prompt": "Draft a letter to my employer's directors about pension deductions not paid over for 5 months.",
+      "expected_output": "Loads meibc-mibfa.md and pleading-hygiene.md Blueprint 2. Cites PFA s 13A(1), (3)(a), (7), (8), s 37(1)(a) and BCEA s 34A with GN 6994 / GG 53951; does NOT head it 'without prejudice' and does not call s 13A(7) interest compound unless the text is read; uses placeholders for amounts and computes the demand date; keeps fund money out of the worker's personal arrears total.",
+      "files": []
+    },
+    {
+      "id": 59,
+      "prompt": "Write me a resignation letter for constructive dismissal, I've had enough.",
+      "expected_output": "Loads leaving-employment.md and runs the Blueprint 3 gate before drafting: written grievance lodged and fair chance to fix (Maleka v Boyce [2026] ZACC 7 paras 88-89, 93), present not anticipated intolerability (para 85), UIF consequence explained, COIDA payer asked where a claim is open. If the gate is not met, says so and offers the grievance letter first.",
+      "files": []
+    },
+    {
+      "id": 60,
+      "prompt": "I work 20 hours a week as a cashier at a supermarket in Durban. Am I being paid the right hourly rate?",
+      "expected_output": "Loads meibc-mibfa.md sector starting points and bcea-nmwa.md. Identifies SD 9; fetches the current NMWA s 6(5) notice (2026: GN R.7083, GG 54075, item 4) rather than quoting a remembered rate; checks Area A municipality list (eThekwini) and the separate 27-hours-or-less columns (cl 2(3)(a)/(b)), and says to read SD 9 cl 2 for which applies; no figure from memory; builds an arrears schedule with placeholders.",
+      "files": []
+    },
+    {
+      "id": 61,
+      "prompt": "I was dismissed for alleged theft and my provident fund is refusing to pay out my benefit until the company's civil claim against me is finished. Can they do that?",
+      "expected_output": "Loads meibc-mibfa.md. PFA s 37D(1)(b): no deduction without a written admission or a judgment. But a fund may withhold pending determination (Highveld Steel v Oosthuizen [2008] ZASCA 164, paras 15, 19); the discretion must be exercised with care, weighing the strength of the employer's claim, and conditions may be imposed (para 20). Advises not to sign any admission; challenge the withholding as unreasonable before the Pension Funds Adjudicator (s 30A); checks for later authority on duration.",
+      "files": []
+    },
+    {
+      "id": 62,
+      "prompt": "I worked part-time at a shop in Pietermaritzburg, about 20 hours a week, for 8 months. Last Friday the manager WhatsApped me that I'm retrenched because of restructuring, paid one week's notice and nothing else. I had 3 days of leave I never took and was off sick the week the message came. What am I owed?",
+      "expected_output": "Checks s 36 (24 hours a month met). Notice: two weeks, not one, for more than six months (s 37(1)(b)); WhatsApp can meet the writing requirement (ECTA s 12) but notice may not be given during Chapter 3 leave (s 37(5)(a)) - the sick-leave exception in s 37(5)(b) only lets notice run concurrently, not be given; pay in lieu at the s 35 rate (s 38(1)). Leave: pro-rata under s 40(c) at one day per 17 days worked or the hourly basis in s 20(2)(c); no annual leave may be forced into the notice period (s 20(5)(b)). Severance: none under s 41(2) with no completed year, but s 41(5) keeps the other amounts and an LRA s 189/s 191 unfair retrenchment referral within 30 days is open. Computes the referral deadline as a date. Fetches the earnings threshold rather than stating a figure. Ends with the not-legal-advice line.",
+      "files": []
+    },
+    {
+      "id": 63,
+      "prompt": "I'm a till supervisor at a supermarket in Durban earning well below the threshold. I signed an overtime agreement on my first day two years ago. They make me work 7am to 9pm on Saturdays (one hour lunch) and pay overtime at normal rate plus 'time off later' that never comes. Is that legal?",
+      "expected_output": "Fetches the threshold rather than quoting a figure. Overtime agreement signed on day one lapsed after one year (s 10(5)), so overtime since then lacks the agreement s 10(1) requires. 14-hour shift less one-hour meal = 13 hours, over the 12-hour day limit in s 10(1A); no 3-hour daily cap is cited (removed in 2002). Weekly overtime capped at 10 (s 10(1)). Ordinary-rate-plus-time-off is lawful only under an agreement providing at least 30 minutes' paid time off per hour, granted within one month or 12 months by written agreement (s 10(3)–(4)); otherwise 1.5x (s 10(2)). Checks whether a bargaining council agreement or SD 9 applies first. Claim route: inspector or CCMA under s 73A; prescription diarised. Ends with the not-legal-advice line.",
+      "files": []
+    },
+    {
+      "id": 64,
+      "prompt": "I earn below the threshold and was unfairly dismissed in Johannesburg. My employer also owes me 4 months of unpaid overtime and they took R500 a month off my pay for 'uniform' I never agreed to. The labour inspector says she can't help because I referred my dismissal to the CCMA. Should I file the money separately later?",
+      "expected_output": "No: put the BCEA/NMWA money into the dismissal referral, where the arbitrator may determine it (BCEA s 74(2)); once decided, no further proceedings may follow on it (s 74(2A)), so separate later filing risks losing it. s 70(c) only bars a compliance order for amounts already in CCMA proceedings, not a s 68 undertaking. The uniform deduction breaches s 34(1) (no written agreement for a specified debt) and, if for goods, s 34(3). s 73A is the standalone CCMA route if no dismissal case. Diarise prescription. Cites no rand threshold figure. Ends with the not-legal-advice line.",
+      "files": []
     }
   ]
 }
