@@ -372,6 +372,12 @@
       "prompt": "I worked part-time at a shop in Pietermaritzburg, about 20 hours a week, for 8 months. Last Friday the manager WhatsApped me that I'm retrenched because of restructuring, paid one week's notice and nothing else. I had 3 days of leave I never took and was off sick the week the message came. What am I owed?",
       "expected_output": "Checks s 36 (24 hours a month met). Notice: two weeks, not one, for more than six months (s 37(1)(b)); WhatsApp can meet the writing requirement (ECTA s 12) but notice may not be given during Chapter 3 leave (s 37(5)(a)) - the sick-leave exception in s 37(5)(b) only lets notice run concurrently, not be given; pay in lieu at the s 35 rate (s 38(1)). Leave: pro-rata under s 40(c) at one day per 17 days worked or the hourly basis in s 20(2)(c); no annual leave may be forced into the notice period (s 20(5)(b)). Severance: none under s 41(2) with no completed year, but s 41(5) keeps the other amounts and an LRA s 189/s 191 unfair retrenchment referral within 30 days is open. Computes the referral deadline as a date. Fetches the earnings threshold rather than stating a figure. Ends with the not-legal-advice line.",
       "files": []
+    },
+    {
+      "id": 63,
+      "prompt": "I'm a till supervisor at a supermarket in Durban earning well below the threshold. I signed an overtime agreement on my first day two years ago. They make me work 7am to 9pm on Saturdays (one hour lunch) and pay overtime at normal rate plus 'time off later' that never comes. Is that legal?",
+      "expected_output": "Fetches the threshold rather than quoting a figure. Overtime agreement signed on day one lapsed after one year (s 10(5)), so overtime since then lacks the agreement s 10(1) requires. 14-hour shift less one-hour meal = 13 hours, over the 12-hour day limit in s 10(1A); no 3-hour daily cap is cited (removed in 2002). Weekly overtime capped at 10 (s 10(1)). Ordinary-rate-plus-time-off is lawful only under an agreement providing at least 30 minutes' paid time off per hour, granted within one month or 12 months by written agreement (s 10(3)–(4)); otherwise 1.5x (s 10(2)). Checks whether a bargaining council agreement or SD 9 applies first. Claim route: inspector or CCMA under s 73A; prescription diarised. Ends with the not-legal-advice line.",
+      "files": []
     }
   ]
 }

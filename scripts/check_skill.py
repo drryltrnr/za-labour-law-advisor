@@ -22,6 +22,7 @@ if not (SKILL / "SKILL.md").is_file():
 
 # (file, regex that must NOT match, why)
 FORBIDDEN = [
+    ("*", r"3 hours a day|three hours' overtime a day", "s 10(1) daily overtime cap removed by Act 11 of 2002; 12-hour day is s 10(1A)"),
     ("references/bcea-nmwa.md", r"run with it, except sick leave", "s 37(5) ambiguity: exception qualifies (b) only"),
     ("*", r"Rule 7\(2\)[^.\n]{0,40}proof of service|proof of service[^.\n]{0,40}Rule 7\(2\)", "Rule 7(2) says when a document is filed; proof of service is Rule 10(2)(a)"),
     ("*", r"Notice 1530 of 2022[^.\n]{0,120}(amended|extended) by Notice 3446", "Notice 3446/2025 amends GN R.4302 of 2024"),
@@ -157,6 +158,9 @@ REQUIRED = [
     ("references/case-law.md", r"\[2008\] ZASCA 164", "Highveld opened and pinned"),
     ("references/watch-list.md", r"GN 7384, GG 54544, 17 April 2026", "threshold gazette read, no figure carried"),
     ("references/bcea-nmwa.md", r"annual figure only", "threshold gazette states annual figure only"),
+    ("references/bcea-nmwa.md", r"lapses after one year \(s 10\(5\)\)", "first-three-months overtime agreement lapses"),
+    ("references/bcea-nmwa.md", r"\(s 6\(2\)\)", "emergency-work exemption"),
+    ("references/bcea-nmwa.md", r"GG 42059", "s 9A read in the gazette"),
     ("references/bcea-nmwa.md", r"qualifies \(b\) only", "s 37(5) sick-leave exception attaches to (b) only"),
     ("references/bcea-nmwa.md", r"s 37\(1\)\(c\)\(i\) only", "s 37(2)(b) reduction excludes farm/domestic"),
     ("references/bcea-nmwa.md", r"s 20\(2\)\(a\)–\(c\)", "hourly annual-leave accrual for part-timers"),
