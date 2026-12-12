@@ -2,14 +2,14 @@
 
 **Load when:** at the start of any drafting job, and before relying on an instrument named below.
 
-**Last verified: 10 December 2026; v0.4.6–v0.4.7 additions 11 December 2026; v0.4.9 additions 12 December 2026.** Each row names an instrument whose status changes on a known or expected date, or a point recorded from practitioner commentary whose primary text has not yet been opened. Where the "Re-check" column applies to the matter in hand, fetch the current position before relying on what the skill says — and when the primary text has been read, update this row and the file that relies on it.
+**Last verified: 10 December 2026; v0.4.6–v0.4.7 additions 11 December 2026; v0.4.9–v0.4.11 additions 12 December 2026.** Each row names an instrument whose status changes on a known or expected date, or a point recorded from practitioner commentary whose primary text has not yet been opened. Where the "Re-check" column applies to the matter in hand, fetch the current position before relying on what the skill says — and when the primary text has been read, update this row and the file that relies on it.
 
 ## Status changes and unconfirmed points
 
 | Item | Status at last verification | Re-check | Relied on in |
 | :--- | :--- | :--- | :--- |
 | COIDA Amendment Act 10 of 2022 — commencement | **Verified:** Proclamation Notice 306 of 2026, GG 53990, 23 January 2026 (read from the gazette). All sections 23 Jan 2026 except: ss 3–6 on 1 Feb 2026; ss 19(a),(b), 20(c), 28(c), 36(1), 50(3), 52, 54(1),(2) on 1 Apr 2026; s 1(g) and s 1(h) re (i)–(iii) of "employee" not commenced | Check for a proclamation commencing s 1(g) and s 1(h) | 2.B |
-| COIDA Amendment Act s 1(g) — substituted definition of "earnings" | **Held back:** reported as held back from the 2026 commencement | Every matter that computes earnings — check for a later proclamation | 2.B (s 63) |
+| COIDA Amendment Act s 1(g) — substituted definition of "earnings" | **Held back (verified):** Proclamation Notice 306 of 2026 (GG 53990), read from the gazette, does not commence s 1(g) — see the row above. Until a later proclamation, compute earnings under the old definition | Every matter that computes earnings — check for a later proclamation | 2.B (s 63) |
 | COIDA s 43 / s 44 — claim and prescription periods | **Verified against Act 10 of 2022 (GG 48431):** s 23 substitutes only the s 43 heading, so s 43(1)(a) stays at 12 months; s 24 substitutes s 44 — benefits lapse unless the accident reaches the Commissioner within three years (was 12 months). In force 23 Jan 2026. Commentary's "s 43 three years" is wrong | Read regulation 2 of GN R.7205 in full for the reach to pre-2026 accidents | 2.B; SKILL.md Section 2.B carried rules |
 | COIDA Regulations of 6 March 2026 | **Verified:** GN R.7205 of 2026, GG 54273 (Reg Gazette 11951), 6 March 2026, under s 97; prescription, Chapter XA inspection, rehabilitation and return-to-work, and third-party registration sets; effective on publication | Regulation 2 read in full 10 Dec 2026: reg 2(3) gives three years for claims under ss 38, 39, 43, 44 and 65, cutting across s 43(1)(a) (12 months) — watch for a challenge or an amendment. Rehabilitation regs 2–4, 10, 11 and 13 and COIDA s 70A read from the gazettes 10 Dec 2026 | 2.B, 3.B |
 | COIDA s 91 — objection period | **Verified against Act 10 of 2022:** s 58(b) substitutes s 91(1) — 12 months after the Commissioner's decision (was 180 days); in force 23 Jan 2026 | None unless amended again | SKILL.md Section 6 |
@@ -48,4 +48,4 @@ The neutral citation, parties and date were confirmed in the SAFLII listing. The
 * Webber Wentzel, *Enforcement of retirement fund contributions: the withdrawal of the variation notice and the Employment Laws Amendment Bill, 2025*
 * Moonstone, *Bill gives Labour Court, CCMA and bargaining councils power to order unpaid contributions*, 30 March 2026
 
-Commentary is a pointer to the instrument, never a substitute for it (Section 1.B). Replace each row's source with the primary instrument once it has been opened.
+Commentary is a pointer to the instrument, never a substitute for it (Section 1.B). Replace each row's source with the primary instrument once it has been opened. Status on 12 December 2026: the COIDA commencement and held-back rows rest on Proclamation Notice 306 of 2026 (GG 53990) and the s 34A row on GN 6994 (GG 53951), all read from the gazette; the commentary above is kept only as the trail that led to them.
