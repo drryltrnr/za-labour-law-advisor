@@ -366,6 +366,12 @@
       "prompt": "I was dismissed for alleged theft and my provident fund is refusing to pay out my benefit until the company's civil claim against me is finished. Can they do that?",
       "expected_output": "Loads meibc-mibfa.md. PFA s 37D(1)(b): no deduction without a written admission or a judgment. But a fund may withhold pending determination (Highveld Steel v Oosthuizen [2008] ZASCA 164, paras 15, 19); the discretion must be exercised with care, weighing the strength of the employer's claim, and conditions may be imposed (para 20). Advises not to sign any admission; challenge the withholding as unreasonable before the Pension Funds Adjudicator (s 30A); checks for later authority on duration.",
       "files": []
+    },
+    {
+      "id": 62,
+      "prompt": "I worked part-time at a shop in Pietermaritzburg, about 20 hours a week, for 8 months. Last Friday the manager WhatsApped me that I'm retrenched because of restructuring, paid one week's notice and nothing else. I had 3 days of leave I never took and was off sick the week the message came. What am I owed?",
+      "expected_output": "Checks s 36 (24 hours a month met). Notice: two weeks, not one, for more than six months (s 37(1)(b)); WhatsApp can meet the writing requirement (ECTA s 12) but notice may not be given during Chapter 3 leave (s 37(5)(a)) - the sick-leave exception in s 37(5)(b) only lets notice run concurrently, not be given; pay in lieu at the s 35 rate (s 38(1)). Leave: pro-rata under s 40(c) at one day per 17 days worked or the hourly basis in s 20(2)(c); no annual leave may be forced into the notice period (s 20(5)(b)). Severance: none under s 41(2) with no completed year, but s 41(5) keeps the other amounts and an LRA s 189/s 191 unfair retrenchment referral within 30 days is open. Computes the referral deadline as a date. Fetches the earnings threshold rather than stating a figure. Ends with the not-legal-advice line.",
+      "files": []
     }
   ]
 }
