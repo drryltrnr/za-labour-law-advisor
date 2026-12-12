@@ -43,10 +43,15 @@ Section numbers are the skill's section identifiers; SKILL.md Section 0.C shows 
 
 ## CCMA electronic service and filing checklist (CCMA Rules 2026, GN 4208, GG 55620)
 
-Run before filing a Form LRA 7.11, LRA 7.13, condonation application or Rule 31 application. Rules 1A, 3, 5A, 6, 7 and 16 were read from the page images on 10 December 2026. **Rule 5 (service by a party) and Rule 7(2) (proof of service with filing) have not been read — open them before relying on steps 1 and 2.**
+Run before filing a Form LRA 7.11, LRA 7.13, condonation application or Rule 31 application. All rules cited here were read from the page images: Rules 1A, 3, 5A, 6, 7 and 16 on 10 December 2026, and Rules 5, 7(2) and 10(2) on 12 December 2026.
 
-1. **Serve the other party first, then file with proof of service.** This is standard CCMA practice. Confirm the exact rule wording (Rule 5, Rule 7(2)) before citing it. In a TES placement, serve the TES and the client and cite both (ss 198, 198A).
-2. **Serve on an address the employer actually uses** — the HR or company-domain email on its letterhead or used in the employment relationship. Copy a second official address where in doubt. Rule 6(2) applies ECTA to email and SMS service.
+1. **Serve the other party, then file.**
+   * *How to serve (Rule 5(1)):* by hand, to the person, a representative authorised in writing, or a person apparently 16 or older in charge of the premises (Rule 5(1)(a)); by leaving a copy at an address chosen for service (Rule 5(1)(b)); by email or fax to the person's address or one they chose for service (Rule 5(1)(c)); or by registered post (Rule 5(1)(d)).
+   * *Serving an employer:* a copy may be handed to a responsible employee at the workplace where the employees concerned work (Rule 5(2)(b)). A company can also be served at its registered office or principal place of business (Rule 5(2)(a)).
+   * *If no one will accept it:* affix the copy to the main door (Rule 5(3)).
+   * *Proof of service for a referral:* when the referral is made other than through the e-referral platforms, attach written proof of service under Rule 6 (Rule 10(2)(a)). Rule 7(2) only fixes *when* a document counts as filed, for example when the email is received at the regional office (Rule 7(2)(c)).
+   * *TES placements:* serve the TES and the client, and cite both (ss 198, 198A).
+2. **Serve on an address the employer actually uses or has chosen** (Rule 5(1)(c)): the HR or company-domain email on its letterhead or used in the employment relationship. Copy a second official address where in doubt. Rule 6(2) applies ECTA to email service. Under Rule 6(2), proof of service creates a presumption, until the contrary is proved, that the other party knows what the document says.
 3. **Rule 5A is the Commission's channel, not a party's.** It lets the *Commission* give notice of a hearing by SMS or WhatsApp. It does not make WhatsApp a party's service address. Never rely on WhatsApp alone to serve the employer. After referral, watch the cell number given on the form: a Commission WhatsApp is notice of the set-down.
 4. **Prove email service with the sent email itself (Rule 6(1)(e)).** It must show dispatch (date, time, sender and recipient) and every attachment. Save the sent item straight to PDF with the headers and attachment names visible. A forward or a cropped screenshot can fail the rule.
 5. **Match the channel to the document (Rule 7(1)(c)–(f)).**

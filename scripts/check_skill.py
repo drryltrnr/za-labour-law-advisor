@@ -22,6 +22,7 @@ if not (SKILL / "SKILL.md").is_file():
 
 # (file, regex that must NOT match, why)
 FORBIDDEN = [
+    ("*", r"Rule 7\(2\)[^.\n]{0,40}proof of service|proof of service[^.\n]{0,40}Rule 7\(2\)", "Rule 7(2) says when a document is filed; proof of service is Rule 10(2)(a)"),
     ("*", r"Notice 1530 of 2022[^.\n]{0,120}(amended|extended) by Notice 3446", "Notice 3446/2025 amends GN R.4302 of 2024"),
     ("*", r"WITHOUT PREJUDICE OF RIGHTS", "privilege risk: a demand must not be headed without prejudice"),
     ("*", r"designated address for\s+electronic service under CCMA Rule 5A", "Rule 5A is the Commission's SMS/WhatsApp notice channel"),
@@ -144,13 +145,16 @@ REQUIRED = [
     ("references/lra-ccma.md", r"\[2019\] ZACC 7", "Long v SAB precautionary suspension"),
     ("references/case-law.md", r"\[2019\] ZACC 7", "Long v SAB opened and pinned"),
     ("references/lra-ccma.md", r"Rule 5A is the Commission's channel", "Rule 5A scope in the service checklist"),
-    ("references/lra-ccma.md", r"Rule 5 \(service by a party\) and Rule 7\(2\)[^.]*have not been read", "Rule 5 / 7(2) flagged unread"),
+    ("references/lra-ccma.md", r"Rule 10\(2\)\(a\)", "proof of service for non-platform referrals"),
+    ("references/lra-ccma.md", r"Rule 7\(2\) only fixes \*when\*", "Rule 7(2) is about when filing happens"),
     ("references/watch-list.md", r"\[2008\] ZASCA 164", "Highveld citation verified"),
     ("references/pleading-hygiene.md", r"Keep third-party money out of the worker's total", "arrears schedule separates fund/levy debts"),
     ("references/pleading-hygiene.md", r"Gate — run Section 3 first", "resignation blueprint gate"),
     ("references/meibc-mibfa.md", r"GN R\.4302 of 2 February 2024", "NBCPSS amending agreement amends R.4302, not Notice 1530/2022"),
     ("references/meibc-mibfa.md", r"GN R\.7319, GG 54424", "NBCRFLI extension verified"),
     ("references/meibc-mibfa.md", r"GN R\.7083, GG 54075", "SD 9 tables in the NMWA s 6(5) notice"),
+    ("references/case-law.md", r"\[2008\] ZASCA 164", "Highveld opened and pinned"),
+    ("references/meibc-mibfa.md", r"\(para 20\)", "Highveld para 20 discretion with care"),
 ]
 
 
