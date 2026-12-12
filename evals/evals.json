@@ -390,6 +390,12 @@
       "prompt": "I'm a Black woman earning well above the BCEA threshold. A male colleague doing the same job is paid 30% more and my supervisor makes racist comments about me. I reported it to HR in an email 7 months ago and nothing happened. Can I go to the CCMA for arbitration?",
       "expected_output": "Pleads race and gender together (EEA s 6(1), (3), (4)); listed grounds put the burden on the employer (s 11(1)). Above the threshold and not sexual harassment, so (aA) does not open CCMA arbitration; route is Labour Court (s 10(6)(a)) or CCMA only with all parties' consent (s 10(6)(b)). Six-month limit from the act (s 10(2)) - for the pay gap, the latest payment; for older comments, condonation (s 10(3)). s 60: the employer was told in writing and did nothing, so it is deemed to have contravened unless it proves it did all reasonably practicable. Cites the 2022 Harassment Code and the 2025 EE Regulations reg 7(2). Fetches the threshold; no figure. Ends with the not-legal-advice line.",
       "files": []
+    },
+    {
+      "id": 66,
+      "prompt": "My fixed-term contract at a call centre in Cape Town was supposed to be renewed like every year for 4 years. On 3 November HR emailed that it won't be renewed; my last day is 30 November. I won at the CCMA last time on a different issue but the employer took the award on review and still hasn't paid. When must I refer, and what can I get?",
+      "expected_output": "Dismissal under s 186(1)(b) (reasonable expectation of renewal or indefinite retention). Date of dismissal is the date of notice of non-renewal, 3 November (s 190(2)(a)), not 30 November, so 30 days runs from then (s 191(1)(b)(i)) - computes the date under Interpretation Act s 4; condonation under s 191(2) if late. Conciliation within 30 days, extendable by agreement or by the director up to 5 days (s 135(2)-(2B)). Remedies: reinstatement retrospective to dismissal date (s 193(1)), default unless s 193(2) exceptions; compensation capped at 12 months (s 194(1)) plus other amounts (s 195). Old award: review does not suspend it unless security is furnished (s 145(7)-(8)); certified award enforceable (s 143); review application interrupts prescription (s 145(9)). Ends with the not-legal-advice line.",
+      "files": []
     }
   ]
 }

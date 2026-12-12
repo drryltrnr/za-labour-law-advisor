@@ -174,6 +174,9 @@ REQUIRED = [
     ("references/meibc-mibfa.md", r"\(para 20\)", "Highveld para 20 discretion with care"),
     ("references/eea.md", r"Only \*sexual\* harassment opens \(aA\)\(i\)", "EEA s 10(6)(aA)(i) limited to sexual harassment"),
     ("references/eea.md", r"GG 37871", "Act 47 of 2013 commencement"),
+    ("references/lra-ccma.md", r"s 135\(2A\)–\(2B\)", "director's five-day conciliation extension (Act 8 of 2018)"),
+    ("references/lra-ccma.md", r"\(s 193\(1\)\(a\)–\(b\)\)", "retrospective reinstatement"),
+    ("references/lra-ccma.md", r"\(s 190\(2\)\(a\)–\(c\)\)", "date of dismissal for non-renewal and refusals"),
 ]
 
 
