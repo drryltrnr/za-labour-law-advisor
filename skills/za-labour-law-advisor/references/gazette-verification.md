@@ -1,8 +1,22 @@
 # Gazette Verification — Search, Sources, Citation and Figures (SKILL.md Sections 1.B, 1.C, 1.E)
 
-**Load when:** Fetching any figure, notice, proclamation or Act text; a search comes back empty; setting out citations in a document.
+**Load when:** Reading from or writing to the local verified cache; fetching any figure, notice, proclamation or Act text; a search comes back empty; setting out citations in a document.
 
 Section numbers are the skill's section identifiers; SKILL.md Section 0.C shows which file holds each. This file records the law as last verified (`watch-list.md` lists what moves on known dates). Run SKILL.md Section 1 on everything in it before relying on it.
+
+## Local Verified Cache — Read Before Any Search (SKILL.md Section 0.B, step 0)
+
+**Path:** `D:\Documents\Verified_Gazettes\verified-gazettes.md`
+
+Every agent and sub-agent reads this file **first** — before any search pattern in this file, any Gazette fetch, and any figure fetch under Section E. It holds Acts and commencement status, volatile figures, sectoral instruments and case citations already verified for active matters, each row dated `Last Verified` and (except case rows) `Re-verify After`.
+
+1. **Current row = already verified.** Where the instrument, figure or case is in the cache and its `Re-verify After` date has not passed, treat it as verified for Section 1 and do not re-search or re-fetch it. In the audit trail, give the row's own Gazette/Notice number and record the source as `"Local cache: D:\Documents\Verified_Gazettes\verified-gazettes.md"` with the row's `Last Verified` date. For that item this satisfies the fetch-at-moment-of-use rule in Section E and SKILL.md Sections 1.D, 1.E and 1.G.
+2. **Case rows** carry no `Re-verify After` date: treat a cached case as verified for the name, neutral citation, court, pinned paragraphs and proposition the row records. Open the judgment only for a paragraph or proposition the row does not record.
+3. **Search live only for gaps** — an item missing from the cache, past its `Re-verify After` date, or needing a subsection, notice or pinpoint its row does not record. Use the patterns and sources below for that item only.
+4. **Write back immediately.** The moment a live search verifies a new instrument, Gazette or Notice number, figure or case, append a row to the matching table in the cache (cache section 1 Acts, 2 figures, 3 sectoral instruments, 4 cases) using that table's columns: exact Gazette and Notice number, effective date, how it was obtained (source and domain), `Last Verified` as today's date, and — except for case rows — a `Re-verify After` date no later than the item's next known change date (`watch-list.md`). Re-read the file immediately before writing and append with a targeted edit rather than rewriting the whole file, so rows another agent has just added are not lost.
+5. **Never overwrite a verified row** unless a newer gazetted notice supersedes it; then replace that row, cite the superseding notice, and keep the prior figure in brackets as *(prev: …)*. A re-verified item that has not changed keeps its row; update only `Last Verified` and `Re-verify After`.
+6. **Sub-agents.** When delegating any search or fetch, put the cache path and rules 1–5 in the brief; the sub-agent follows them, including write-back.
+7. **Cache unavailable.** If the file cannot be opened, say so in the audit trail and run Section 1 live for everything.
 
 ## B. Search Execution
 
@@ -48,7 +62,7 @@ Run these patterns against Government Printing Works, the official departmental 
 
 ## E. Volatile Figures — the Fetch Table
 
-**This skill states no current monetary figure.** Fetch every one at the moment of use from the source below, and cite the notice actually fetched.
+**This skill states no current monetary figure.** Fetch every one at the moment of use from the source below, and cite the notice actually fetched. The one exception: a figure with a current row in the local verified cache (above) is not re-fetched — cite the cache row instead.
 
 | Figure | Set by | Where to fetch it |
 | :--- | :--- | :--- |
