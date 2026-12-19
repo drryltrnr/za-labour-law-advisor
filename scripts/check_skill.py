@@ -5,7 +5,9 @@
 
 Fails if an error that was found and fixed comes back, or if a required
 correction goes missing. It checks the text only; the behavioural tests are
-the prompts in evals/evals.json, run by hand against the built skill.
+the prompts in evals/evals.json, run by hand against the built skill; this
+script checks only that evals.json is well formed (ids, length, adversarial
+set) and that every workflow action is pinned to a commit SHA.
 """
 import pathlib
 import re
@@ -23,6 +25,7 @@ if not (SKILL / "SKILL.md").is_file():
 # (file, regex that must NOT match, why)
 FORBIDDEN = [
     ("*", r"reported as held back", "s 1(g) held back is verified from Proc 306/2026, not reported"),
+    ("*", r"(?i)\bheld back\b", "say 'not commenced (Proc 306 of 2026)', not 'held back'"),
     ("*", r"Notice 7349", "Item 1 wording is cited from the amended Schedule 4 in GG 55497, read from the gazette"),
     ("*", r"open both and confirm the holding before citing either", "NEHAWU and Ubogu both opened"),
     ("*", r"3 hours a day|three hours' overtime a day", "s 10(1) daily overtime cap removed by Act 11 of 2002; 12-hour day is s 10(1A)"),
@@ -200,6 +203,9 @@ REQUIRED = [
     ("references/coida.md", r"\*\*s 22\(3\)\(a\)", "misconduct no bar to compensation since Act 10 s 12"),
     ("references/coida.md", r"GG 55497", "1 April 2026 Schedule 4 source"),
     ("SKILL.md", r"COIDA s 39\(12\)", "s 39(12) in the records rule"),
+    ("SKILL.md", r"\*\*Figure Status\*\* is also `Verified`", "step 0: figures need their own Verified status"),
+    ("references/gazette-verification.md", r"`Figure Status` is also `Verified`", "cache rule 1: figure status"),
+    ("references/verified-cache.md", r"Figure Status", "figures table carries a Figure Status"),
 ]
 
 
@@ -230,11 +236,15 @@ def main() -> int:
     else:
         rows = 0
         src_col = None
+        fig_col = None
         primary = re.compile(r"(?i)gazette|\bGG \d|consolidation|SAFLII|lawlibrary|judgment|page image|\.pdf")
         for n, line in enumerate(cache.read_text(encoding="utf-8").splitlines(), 1):
             if line.startswith("| ") and not re.search(r"\| \d{4}-\d{2}-\d{2} \|", line) and "Last Verified" in line:
                 heads = [c.strip() for c in line.strip().strip("|").split("|")]
                 src_col = next((i for i, h in enumerate(heads) if h.startswith(("Source", "How Obtained"))), None)
+                fig_col = next((i for i, h in enumerate(heads) if h == "Figure Status"), None)
+                if heads and heads[0] == "Figure" and fig_col is None:
+                    errors.append(f"CACHE    verified-cache.md:{n}: the figures table needs a Figure Status column")
                 if src_col is None:
                     errors.append(f"CACHE    verified-cache.md:{n}: table needs a Source or How Obtained column")
                 continue
@@ -248,10 +258,16 @@ def main() -> int:
                 d = (datetime.date.fromisoformat(rv) - datetime.date.fromisoformat(lv)).days
                 if not 0 <= d <= 31:
                     errors.append(f"CACHE    verified-cache.md:{n}: Re-verify After is {d} days after Last Verified (max 31)")
-                if not re.match(r"\s*(Verified|Lead)", st):
-                    errors.append(f"CACHE    verified-cache.md:{n}: Status must start with Verified or Lead")
+                if not re.fullmatch(r"Verified|Lead|Partial — Verified: [^|]+ Lead: [^|]+", st.strip()):
+                    errors.append(f"CACHE    verified-cache.md:{n}: Status must be exactly Verified, Lead, or 'Partial — Verified: … Lead: …'")
                 cells = [c.strip() for c in line.strip().strip("|").split("|")]
-                if st.strip().startswith("Verified") and src_col is not None:
+                if fig_col is not None:
+                    fs = cells[fig_col] if fig_col < len(cells) else ""
+                    if fs not in ("Verified", "Lead"):
+                        errors.append(f"CACHE    verified-cache.md:{n}: Figure Status must be exactly Verified or Lead")
+                    elif fs == "Verified" and st.strip() != "Verified":
+                        errors.append(f"CACHE    verified-cache.md:{n}: a Verified figure needs Status Verified")
+                if st.strip().startswith(("Verified", "Partial")) and src_col is not None:
                     src = cells[src_col] if src_col < len(cells) else ""
                     if not primary.search(src):
                         errors.append(f"CACHE    verified-cache.md:{n}: Verified row must name the primary text read in its Source/How Obtained cell")
@@ -272,6 +288,33 @@ def main() -> int:
         m2 = re.search(r"\*\*Last verified: [^*]*\*\*", wl)
         if not m2 or f"v{ver}" not in m2.group(0):
             errors.append(f"HEADER   watch-list.md 'Last verified' line does not name v{ver} from plugin.json")
+    # evals/evals.json: well-formed, ids unique and consecutive, every
+    # expected_output non-trivial and asking for the not-legal-advice line.
+    ev = ROOT / "evals" / "evals.json"
+    if ev.is_file():
+        try:
+            evs = json.loads(ev.read_text(encoding="utf-8")).get("evals", [])
+        except ValueError as exc:
+            evs = []
+            errors.append(f"EVALS    evals.json does not parse: {exc}")
+        ids = [e.get("id") for e in evs]
+        if ids != list(range(1, len(ids) + 1)):
+            errors.append("EVALS    eval ids must run 1..N with no gaps or repeats")
+        for e in evs:
+            if not str(e.get("prompt", "")).strip() or len(str(e.get("expected_output", ""))) < 80:
+                errors.append(f"EVALS    eval {e.get('id')}: needs a prompt and an expected_output of 80+ characters")
+            if e.get("adversarial") and "not-legal-advice" not in str(e.get("expected_output", "")):
+                errors.append(f"EVALS    eval {e.get('id')}: adversarial eval must require the not-legal-advice line")
+        if sum(1 for e in evs if e.get("adversarial")) < 7:
+            errors.append("EVALS    evals.json needs at least 7 adversarial evals")
+    # Workflows: every third-party action pinned to a full commit SHA.
+    wf = ROOT / ".github" / "workflows"
+    if wf.is_dir():
+        for f in sorted(wf.glob("*.y*ml")):
+            for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                m = re.search(r"uses:\s*([^\s#]+)", line)
+                if m and not m.group(1).startswith("./") and not re.search(r"@[0-9a-f]{40}$", m.group(1)):
+                    errors.append(f"WORKFLOW {f.relative_to(ROOT)}:{n}: pin {m.group(1)} to a commit SHA")
     for e in errors:
         print(e)
     print("OK" if not errors else f"{len(errors)} problem(s)")

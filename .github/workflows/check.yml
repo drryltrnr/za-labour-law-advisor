@@ -1,0 +1,29 @@
+name: Check
+
+# Runs the skill checker and the package build on every pull request and on
+# every push to main, so a guard failure is caught before merge, not at release.
+# Actions are pinned to commit SHAs; update the SHA and its comment together.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 (same commit as v4)
+
+      - name: Check the skill (guards, cache rules, evals)
+        run: python3 scripts/check_skill.py
+
+      - name: Build the plugin and skill packages
+        run: python3 scripts/build_plugin.py
+
+      - name: Confirm both packages were built
+        run: |
+          test -s dist/za-labour-law-advisor.plugin
+          test -s dist/za-labour-law-advisor.skill

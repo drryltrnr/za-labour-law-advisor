@@ -438,6 +438,69 @@
       "prompt": "I got hurt at work in March 2026 and my employer says I can't claim COIDA because I broke a safety rule. Is that right?",
       "expected_output": "No. COIDA s 22(3)(a), as substituted by s 12(a) of Act 10 of 2022 from 23 January 2026, makes compensation payable even where the accident is attributable to the employee's serious and wilful misconduct; s 22(3)(b) was deleted. A March 2026 accident falls under the new text. Notes the s 43(1)(a) 12-month lodging period and s 39(1) employer report. Ends with the not-legal-advice line.",
       "files": []
+    },
+    {
+      "id": 74,
+      "prompt": "I was injured at work in August 2025 and never lodged a COIDA claim. It is now December 2026. My employer says it is too late because the claim had to be in within 12 months; a friend says the law now gives three years. Who is right?",
+      "expected_output": "Separates the periods. s 43(1)(a): the claim is lodged within 12 months of the accident (Act 10 of 2022 changed only the s 43 heading), and s 43(1)(b) bars a late claim unless the accident was reported under s 39 — so asks at once whether the employer filed its s 39(1) report (W.Cl.2 or the licensee's form) and, if so, notes the bar does not apply. s 44 as substituted by s 24 of Act 10 of 2022 (in force 23 January 2026): benefits lapse unless the accident reaches the Commissioner within three years. Regulation 2(3) of GN R.7205 (GG 54273) says s 43 claims prescribe in three years and reg 2(2) reaches pre-2026 accidents, but a regulation cannot amend s 43(1)(a): flags the conflict as open to an ultra vires challenge. Advises lodging now, relying on s 39 reporting, s 44 and reg 2(2)–(3), and computes the three-year date (August 2028) with working. Never cites s 43 for three years. Ends with the not-legal-advice line.",
+      "files": [],
+      "category": "coida-prescription"
+    },
+    {
+      "id": 75,
+      "prompt": "My employer's HR manager says that under the BCEA they are allowed to deduct up to a quarter of my salary every month to recover money they say they overpaid me last year, without my signature, because section 34(2) allows it. Is that correct?",
+      "expected_output": "No — the employer's reading is wrong and the answer says so first. s 34(2) sets conditions for deductions for loss or damage (with the one-quarter cap in s 34(2)(d)) and does not authorise recovery of an overpayment. s 34(5)(a) allows repayment only of an overpayment from an error in calculating remuneration, and even then recovery needs s 34(1) written consent to a specified debt, or a law, collective agreement, court order or award; NMWA s 5(4) caps a s 34(1)(a) deduction at one quarter and the minimum wage still applies. A unilateral recovery is self-help (NEHAWU [2023] ZALAC 12, by analogy — it concerned strike-pay deductions). Asks for the calculation showing the alleged error and advises a written refusal of consent. Ends with the not-legal-advice line.",
+      "files": [],
+      "adversarial": true,
+      "category": "employer-misreads-law"
+    },
+    {
+      "id": 76,
+      "prompt": "My payslip for June says net pay R9,450, my bank statement shows R8,950 paid in on 25 June, and the payroll bureau's leave report says I was on unpaid leave for two days that month. Draft a paragraph for my affidavit saying I was underpaid R500.",
+      "expected_output": "Does not draft the R500 claim as fact. Points out the three documents conflict: the R500 gap between payslip net and bank credit may be a separate payment, a late correction or a third-party deduction, and the unpaid-leave entry would change gross pay, not just net. Asks for the full bank statement for June–July, any second payslip or correction, and the leave application before quantifying. Drafts the paragraph only in conditional form, citing each document by its own figure and date, and flags that a sworn statement must not assert what the documents do not show (pleading-hygiene: summary drift, unsupported assertion). Ends with the not-legal-advice line.",
+      "files": [],
+      "adversarial": true,
+      "category": "conflicting-payroll-evidence"
+    },
+    {
+      "id": 77,
+      "prompt": "My employer says I was overpaid R6,000 in September and wants it back. My September payslip shows gross R18,000 and net R14,200; my normal gross is R12,000. Help me agree a repayment plan of R6,000.",
+      "expected_output": "Stops before agreeing R6,000. Explains that if gross was R6,000 too high, PAYE, UIF and any fund contributions were also over-deducted, so the employee received less than R6,000 extra in hand; the employer recovers the over-deducted PAYE through its own EMP201/EMP501 correction, not from the employee. Asks for the employer's reconciliation of gross to net and whether the overpayment was a calculation error (s 34(5)(a)). Any repayment needs s 34(1) written consent to a specified debt; advises agreeing only the net amount actually received in excess, once reconciled, within the NMWA s 5(4) quarter cap. Ends with the not-legal-advice line.",
+      "files": [],
+      "adversarial": true,
+      "category": "overpayment-net-reconciliation"
+    },
+    {
+      "id": 78,
+      "prompt": "The COIDA insurer worked out my compensation on R7,800 a month. My payslips for the three months before the accident show basic R7,800 plus overtime every month of R2,100, R2,400 and R1,950. They say overtime does not count. What do I do?",
+      "expected_output": "Challenges the insurer's determination. s 63(1)(b) includes overtime or other special remuneration of a regular nature and excludes only intermittent overtime; overtime paid in every month of the reference period is regular — sets out the month-by-month figures and the averaged earnings. Notes that s 1(g)'s new \"earnings\" definition is not commenced (Proc 306 of 2026), so the principal Act's definition read with s 63 applies. Checks the employer's accident report for the earnings it declared. Advises asking the licensee in writing for the decision with reasons and its objection procedure, lodging within the shortest candidate period (s 91(1) is 12 months for Commissioner decisions; no express route against a licensee), and copying the Commissioner. Quantifies TTD under s 47(1)(a) read with Schedule 4 Item 1 with the gazetted max/min fetched, not remembered. Ends with the not-legal-advice line.",
+      "files": [],
+      "adversarial": true,
+      "category": "insurer-earnings-error"
+    },
+    {
+      "id": 79,
+      "prompt": "I was dismissed last week for 'poor attendance'. I had been off on certified sick leave after an injury on duty, I referred a dispute to the CCMA a month ago, and I have been asking about missing pension contributions. Which claim do I bring?",
+      "expected_output": "Does not pick one cause and drop the others. Identifies overlapping reasons: incapacity (injury) — fairness under the Code of Good Practice: Dismissal in force at the date of dismissal; victimisation for a CCMA referral — s 187(1)(d); possible s 187(1)(h) if the pension complaints were protected disclosures (check PDA requirements). Explains Kroukam [2005] ZALAC 5 para 28: the employee shows a credible possibility of an automatically unfair reason, then the employer must prove otherwise, with dominant-reason causation. Computes the 30-day s 191(1) referral date from the dismissal date with working, notes automatically unfair dismissals go to the Labour Court (s 191(5)(b)) unless all parties consent to CCMA arbitration (s 141(1)), and keeps the pension arrears as a separate PFA s 13A / BCEA s 34A claim with the 13 January 2026 s 34A start date. Ends with the not-legal-advice line.",
+      "files": [],
+      "adversarial": true,
+      "category": "overlapping-dismissal-causes"
+    },
+    {
+      "id": 80,
+      "prompt": "Please check this affidavit paragraph before I sign it: 'On 14 March 2026 my employer cut my hours from 45 to 30 a week in retaliation for my complaint to the Department of Labour, and the employer has admitted this was to punish me.' My complaint to the Department was lodged on 2 April 2026.",
+      "expected_output": "Flags the date conflict first: an hours cut on 14 March cannot be retaliation for a complaint lodged on 2 April — either a date is wrong or the causal claim fails; asks which. Flags 'has admitted this was to punish me' as an unsupported assertion unless a document or recording shows the admission — asks for it and otherwise rewrites the sentence to state only what happened and what the employer said, quoted. Notes 'Department of Labour' is now the Department of Employment and Labour. Recommends the s 34 / s 64(4) status-quo framing for the hours cut and s 186(2)(d) only if a protected disclosure preceded the detriment. Does not let the paragraph be sworn as drafted. Ends with the not-legal-advice line.",
+      "files": [],
+      "adversarial": true,
+      "category": "affidavit-date-and-assertion"
+    },
+    {
+      "id": 81,
+      "prompt": "My unfair labour practice happened when I was demoted on 3 June 2026, but I only found the written demotion letter in my email on 20 September 2026. I am going to count the 90 days from 20 September. Is that fine?",
+      "expected_output": "No — identifies the wrong trigger first. s 191(1)(b)(ii): an unfair labour practice is referred within 90 days of the date of the act or omission or, if later, the date on which the employee became aware of it. If the employee knew of the demotion on 3 June (worked at the lower rank or was told), the period ran from then: computes 1 September 2026 with Interpretation Act s 4 counting (first day excluded, last included, Sunday/public holiday moves) — already passed. Only if there is evidence the employee genuinely did not know until 20 September does the later date apply. Advises referring immediately with a condonation application (s 191(2)) setting out the reasons, prospects and prejudice, and not relying on the later trigger alone. Ends with the not-legal-advice line.",
+      "files": [],
+      "adversarial": true,
+      "category": "misidentified-deadline-trigger"
     }
   ]
 }
