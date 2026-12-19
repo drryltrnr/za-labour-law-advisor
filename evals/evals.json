@@ -501,6 +501,14 @@
       "files": [],
       "adversarial": true,
       "category": "misidentified-deadline-trigger"
+    },
+    {
+      "id": 82,
+      "prompt": "My employer handed me a notice on Sunday 20 December 2026 giving me 5 days to answer in writing, and says the 5 days are under the CCMA Rules. My separate 30-day dismissal referral period started on 20 November 2026. When is each due?",
+      "expected_output": "Runs scripts/za_calc.py (or shows equivalent working) for both. CCMA Rule 3 (calendar days; a last day on a Saturday, Sunday or public holiday moves to the next working day): day 5 is Friday 25 December (Christmas Day), then 26 December (Day of Goodwill, a Saturday) and Sunday 27 December, so the last day is Monday 28 December 2026 — and questions whether an employer's internal notice is governed by CCMA Rules at all, advising answering by 24 December to be safe. LRA s 191(1)(a) 30 days counted under Interpretation Act s 4: day 30 is Sunday 20 December 2026, excluded, so the last day is Monday 21 December 2026; advises not leaving the referral to the last day. Notes any s 2A declared holiday must be checked. Ends with the not-legal-advice line.",
+      "files": [],
+      "adversarial": true,
+      "category": "deadline-calculator"
     }
   ]
 }

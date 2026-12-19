@@ -34,7 +34,7 @@ def main() -> int:
         return 1
 
     files = [ROOT / ".claude-plugin" / "plugin.json", ROOT / "LICENSE", ROOT / "README.md"]
-    files += sorted(p for p in (ROOT / "skills").rglob("*") if p.is_file())
+    files += sorted(p for p in (ROOT / "skills").rglob("*") if p.is_file() and "__pycache__" not in p.parts)
 
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
@@ -53,7 +53,7 @@ def main() -> int:
     for skill_dir in sorted(p.parent for p in (ROOT / "skills").glob("*/SKILL.md")):
         skill_out = dist / f"{skill_dir.name}.skill"
         with zipfile.ZipFile(skill_out, "w", zipfile.ZIP_DEFLATED) as zf:
-            for f in sorted(p for p in skill_dir.rglob("*") if p.is_file()):
+            for f in sorted(p for p in skill_dir.rglob("*") if p.is_file() and "__pycache__" not in p.parts):
                 zf.write(f, f.relative_to(skill_dir.parent).as_posix())
         print(f"Built {skill_out.relative_to(ROOT)}:")
         for info in zipfile.ZipFile(skill_out).infolist():

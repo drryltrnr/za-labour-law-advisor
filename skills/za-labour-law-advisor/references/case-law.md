@@ -47,3 +47,9 @@ Add each case to the audit trail (SKILL.md Section 7, item 1) with: neutral cita
 ## Worked example — NWPL v NEHAWU
 
 *North West Provincial Legislature v NEHAWU obo 158 Members* [2023] ZALAC 12 (SAFLII PDF, read 10 December 2026): the employer deducted salary (three days a month) to recover pay for a strike period. The Labour Appeal Court held the unilateral deductions unlawful self-help under BCEA s 34, and that set-off fails where the debt is undetermined (paras 5, 15, 18 and 21). It does **not** concern a reduction of hours and does **not** discuss s 34(5). Cite it for unilateral deductions; cite it only by analogy for an hours cut or an overpayment recovery.
+
+## Named, not yet opened
+
+Cases the skill names as leads only. Open each before citing it, and never pin a paragraph of one. `scripts/check_skill.py` fails if any neutral citation in the skill is on neither list, or if a case on this list is pinned.
+
+* *Assign Services (Pty) Ltd v NUMSA* (CCT194/17) [2018] ZACC 22, 26 July 2018 — reported as reading LRA s 198A(3)(b) as making the client the sole employer for LRA purposes.

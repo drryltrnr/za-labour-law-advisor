@@ -1,0 +1,38 @@
+name: Evals (manual, paid)
+
+# Runs the behavioural evals against the skill through the Claude API. Manual
+# only: it costs money and its grader is itself a model, so it is never a merge
+# gate. Needs the repository secret ANTHROPIC_API_KEY.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Eval ids, e.g. 74-81 (blank = all)
+        required: false
+      model:
+        description: Model id
+        default: claude-opus-5-5
+
+permissions:
+  contents: read
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 (same commit as v4)
+
+      - name: Install the Anthropic SDK
+        run: python3 -m pip install --quiet anthropic==2.23.0
+
+      - name: Run the evals
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IDS: ${{ inputs.ids }}
+          MODEL: ${{ inputs.model }}
+        run: python3 scripts/run_evals.py ${IDS:+--ids "$IDS"} --model "$MODEL" --out eval-results.json
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2 (same commit as v4)
+        with:
+          name: eval-results
+          path: eval-results.json
