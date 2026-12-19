@@ -22,7 +22,8 @@ if not (SKILL / "SKILL.md").is_file():
 
 # (file, regex that must NOT match, why)
 FORBIDDEN = [
-    ("references/watch-list.md", r"reported as held back", "s 1(g) held back is verified from Proc 306/2026, not reported"),
+    ("*", r"reported as held back", "s 1(g) held back is verified from Proc 306/2026, not reported"),
+    ("*", r"Notice 7349", "Item 1 wording is cited from the amended Schedule 4 in GG 55497, read from the gazette"),
     ("*", r"open both and confirm the holding before citing either", "NEHAWU and Ubogu both opened"),
     ("*", r"3 hours a day|three hours' overtime a day", "s 10(1) daily overtime cap removed by Act 11 of 2002; 12-hour day is s 10(1A)"),
     ("references/bcea-nmwa.md", r"run with it, except sick leave", "s 37(5) ambiguity: exception qualifies (b) only"),
@@ -195,6 +196,10 @@ REQUIRED = [
     ("SKILL.md", r"s 34A applies only from 13 January 2026", "s 34A reaches PFA funds only from GN 6994"),
     ("references/bcea-nmwa.md", r"excluded the application of section 34A", "GN 6994 operative words quoted"),
     ("references/bcea-nmwa.md", r"fell due before 13 January 2026", "no s 34A claim for earlier retirement-fund arrears"),
+    ("references/coida.md", r"\*\*s 39\(12\)", "employee may ask for a copy of the employer's accident report"),
+    ("references/coida.md", r"\*\*s 22\(3\)\(a\)", "misconduct no bar to compensation since Act 10 s 12"),
+    ("references/coida.md", r"GG 55497", "1 April 2026 Schedule 4 source"),
+    ("SKILL.md", r"COIDA s 39\(12\)", "s 39(12) in the records rule"),
 ]
 
 
