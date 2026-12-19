@@ -65,6 +65,8 @@ FORBIDDEN = [
     ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
     ("*", r"D:\\Documents|Verified_Gazettes", "the verified cache ships in the skill; no machine-specific path"),
     ("*", r"personally, jointly and severally liable", "PFA s 13A(8) does not say jointly and severally"),
+    ("*", r"overall financial affairs, and anyone who controls it", "PFA s 13A(8)(a): control is not a ground for a company"),
+    ("*", r"Serving a CCMA or council referral interrupts", "Pieman's Pantry decides CCMA referrals; a council referral is by analogy"),
     ("*", r"name the directors, members and financial officers", "PFA s 13A(8) covers only directors regularly involved in the overall financial affairs"),
     ("*", r"commentary gives 8 and 13 January", "s 34A withdrawal is GN 6994, GG 53951, read from the gazette"),
     ("*", r"\bat v\d+\.\d+", "leftover release-version stamp in the skill text"),
@@ -84,6 +86,10 @@ REQUIRED = [
     ("SKILL.md", r"regularly involved in managing the employer's overall financial affairs", "s 13A(8) limited to financially involved directors"),
     ("references/meibc-mibfa.md", r"s 13A\(9\)\(b\)", "s 13A(9)(b): all directors liable if the employer fails to identify"),
     ("SKILL.md", r"references/verified-cache\.md", "step 0 points to the shipped cache"),
+    ("SKILL.md", r"Control counts only for a close corporation", "s 13A(8): control limited to CCs and other employers"),
+    ("SKILL.md", r"apply it to a bargaining council referral, or another LRA money dispute, by analogy", "Pieman's Pantry scope in the carried rule"),
+    ("references/gazette-verification.md", r"names the primary text read", "cache rule 1: Verified rows name their primary source"),
+    ("references/watch-list.md", r"`verified-cache.md` — row lapse dates", "cache lapse dates on the watch list"),
     ("references/gazette-verification.md", r"at most one month after `Last Verified`", "one-month re-verify cap"),
     ("SKILL.md", r"never apply it to an s 34\(5\) overpayment recovery", "s 34(2)(d) cap rule"),
     ("SKILL.md", r"GN 6994, GG 53951", "s 34A withdrawal notice"),
@@ -213,7 +219,15 @@ def main() -> int:
         errors.append("MISSING  references/verified-cache.md")
     else:
         rows = 0
+        src_col = None
+        primary = re.compile(r"(?i)gazette|\bGG \d|consolidation|SAFLII|lawlibrary|judgment|page image|\.pdf")
         for n, line in enumerate(cache.read_text(encoding="utf-8").splitlines(), 1):
+            if line.startswith("| ") and not re.search(r"\| \d{4}-\d{2}-\d{2} \|", line) and "Last Verified" in line:
+                heads = [c.strip() for c in line.strip().strip("|").split("|")]
+                src_col = next((i for i, h in enumerate(heads) if h.startswith(("Source", "How Obtained"))), None)
+                if src_col is None:
+                    errors.append(f"CACHE    verified-cache.md:{n}: table needs a Source or How Obtained column")
+                continue
             dates = re.findall(r"\| (\d{4}-\d{2}-\d{2}) \| (\d{4}-\d{2}-\d{2}) \| ([^|]+) \|\s*$", line)
             if line.startswith("| ") and not line.startswith("| :") and re.search(r"\| \d{4}-\d{2}-\d{2} \|", line):
                 rows += 1
@@ -226,6 +240,13 @@ def main() -> int:
                     errors.append(f"CACHE    verified-cache.md:{n}: Re-verify After is {d} days after Last Verified (max 31)")
                 if not re.match(r"\s*(Verified|Lead)", st):
                     errors.append(f"CACHE    verified-cache.md:{n}: Status must start with Verified or Lead")
+                cells = [c.strip() for c in line.strip().strip("|").split("|")]
+                if st.strip().startswith("Verified") and src_col is not None:
+                    src = cells[src_col] if src_col < len(cells) else ""
+                    if not primary.search(src):
+                        errors.append(f"CACHE    verified-cache.md:{n}: Verified row must name the primary text read in its Source/How Obtained cell")
+                    elif re.search(r"(?i)secondary", src) and not re.search(r"(?i)gazette|consolidation|SAFLII|lawlibrary|judgment|page image", re.sub(r"(?i)[^.;]*secondary[^.;]*", "", src)):
+                        errors.append(f"CACHE    verified-cache.md:{n}: Verified row rests on secondary sources only")
         if rows == 0:
             errors.append("CACHE    verified-cache.md has no dated rows")
     # The SKILL.md "Last verified" header must name the version in plugin.json.
