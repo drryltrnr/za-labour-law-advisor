@@ -96,8 +96,8 @@ SECTION 13A, AND BCEA SECTION 34A
    4.1 s 13A(1) and (3)(a): contributions must reach the fund within seven
        days after the end of the month for which they are payable; late
        payment attracts interest under s 13A(7).
-   4.2 BCEA s 34A, enforceable by labour inspectors for retirement funds
-       since GN 6994, GG 53951 of 13 January 2026.
+   4.2 BCEA s 34A, which applies to retirement-fund contributions only from
+       13 January 2026 (GN 6994, GG 53951); for earlier months rely on 4.1.
    4.3 Non-compliance with s 13A is an offence (s 37(1)(a)).
    4.4 s 13A(8): [quote the persons and amounts the subsection names].
    4.5 s 13A(9): I ask the fund to request the employer in writing to

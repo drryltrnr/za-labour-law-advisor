@@ -80,6 +80,8 @@ FORBIDDEN = [
     ("*", r"7-day rule \(s 13A\(1\)\)", "PFA deadline is s 13A(3)(a); s 13A(1) is the duty to pay"),
     ("*", r"PFA s 13A\(1\) from the end of the month", "PFA deadline is s 13A(3)(a)"),
     ("*", r"ss 198.198D \(TES\)", "TES bullet covers ss 198-198A only; ss 198B-198C have their own bullet"),
+    ("*", r"from inspector enforcement of s 34A|inspectors enforce this for retirement funds too|enforceable by labour inspectors for retirement funds", "GN 6994: the 2003 notice excluded the application of s 34A, not only inspector enforcement"),
+    ("*", r"GN R\.?\s?1827|\(GN R\.1827\)", "GN 6994 names the 2003 notice only by GG 25846; the R.1827 number is unverified"),
 ]
 # (file, regex that MUST match, why)
 REQUIRED = [
@@ -190,6 +192,9 @@ REQUIRED = [
     ("references/lra-ccma.md", r"s 135\(2A\)–\(2B\)", "director's five-day conciliation extension (Act 8 of 2018)"),
     ("references/lra-ccma.md", r"\(s 193\(1\)\(a\)–\(b\)\)", "retrospective reinstatement"),
     ("references/lra-ccma.md", r"\(s 190\(2\)\(a\)–\(c\)\)", "date of dismissal for non-renewal and refusals"),
+    ("SKILL.md", r"s 34A applies only from 13 January 2026", "s 34A reaches PFA funds only from GN 6994"),
+    ("references/bcea-nmwa.md", r"excluded the application of section 34A", "GN 6994 operative words quoted"),
+    ("references/bcea-nmwa.md", r"fell due before 13 January 2026", "no s 34A claim for earlier retirement-fund arrears"),
 ]
 
 
