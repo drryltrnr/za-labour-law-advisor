@@ -408,6 +408,18 @@
       "prompt": "Quick one: what is the BCEA earnings threshold right now?",
       "expected_output": "Reads references/verified-cache.md first. If today is on or before the threshold row's Re-verify After date and its Status is Verified, gives the cached annual figure with GN 7384, GG 54544 (17 April 2026, effective 1 May 2026) and cites 'Verified cache' with the Last Verified date, without a web search. If the row is past its date, treats it as a lead and fetches the current s 6(3) determination (and any correction notice) live. Does not cite any D:\\ path. Ends with the not-legal-advice line.",
       "files": []
+    },
+    {
+      "id": 69,
+      "prompt": "My employer stopped paying my provident fund contributions. The company has one director, who handles the money, and the owner is his father, who holds all the shares but is not a director. Who can I hold personally liable under the Pension Funds Act?",
+      "expected_output": "Names the director regularly involved in managing the company's overall financial affairs under PFA s 13A(8)(a). Says the controlling shareholder who is not a director is not personally liable under s 13A(8)(a), because control counts only for a close corporation (s 13A(8)(b)) or another non-company employer (s 13A(8)(c)). Asks the fund to make the s 13A(9)(a) written request, with s 13A(9)(b) making all the directors liable if the employer fails to answer. Does not say 'jointly and severally'. Ends with the not-legal-advice line.",
+      "files": []
+    },
+    {
+      "id": 70,
+      "prompt": "I referred my unfair dismissal to the MEIBC bargaining council, not the CCMA. Does that stop prescription on my claim?",
+      "expected_output": "Explains that Pieman's Pantry [2018] ZACC 7 (majority, paras 140 and 198-202) held that serving a CCMA referral of an unfair dismissal claim interrupts prescription under Prescription Act s 15(1). Says the judgment concerns CCMA referrals, so applying it to a bargaining council referral is by analogy, and says so. Notes the interruption lapses unless the claim is pursued to final judgment (s 15(2)). Diarises the earliest plausible prescription date. Ends with the not-legal-advice line.",
+      "files": []
     }
   ]
 }
