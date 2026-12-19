@@ -77,12 +77,12 @@ APPLICANT'S STATEMENT OF CASE
 
 ### Blueprint 2 — PFA s 13A demand to employer and directors
 
-Read s 13A(1), (3)(a), (7) and (8) and s 37(1)(a) before sending. Use the Act's words for the interest; do not add "compound" unless the text says so.
+Read s 13A(1), (3)(a), (7), (8) and (9) and s 37(1)(a) before sending. Address only the directors regularly involved in managing the overall financial affairs (s 13A(8)(a)), not every director. Use the Act's words for the interest; do not add "compound" unless the text says so.
 
 ```text
 [Date]                        By email (sent copy with attachments retained)
-To: [Employer]; [Director 1 — email]; [Director 2 — email];
-    [person managing financial affairs — email]
+To: [Employer]; [each director regularly involved in managing the
+    company's overall financial affairs — email]
 Cc: [Fund / administrator]
 
 UNPAID RETIREMENT FUND CONTRIBUTIONS — PENSION FUNDS ACT 24 OF 1956,
@@ -100,6 +100,9 @@ SECTION 13A, AND BCEA SECTION 34A
        since GN 6994, GG 53951 of 13 January 2026.
    4.3 Non-compliance with s 13A is an offence (s 37(1)(a)).
    4.4 s 13A(8): [quote the persons and amounts the subsection names].
+   4.5 s 13A(9): I ask the fund to request the employer in writing to
+       identify the persons liable under s 13A(8). If the employer fails
+       to, all the directors become liable (s 13A(9)(b)).
 5. Demand: pay [principal] plus s 13A(7) interest into the fund, and send
    me proof of payment, by [date, computed under Section 1.F]. Failing
    that, I will complain to the Pension Funds Adjudicator (s 30A) against

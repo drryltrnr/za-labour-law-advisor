@@ -9,7 +9,7 @@ description: "Worker-side analysis and drafting for any South African employment
 
 Worker-side analysis of any South African employment dispute, audits of employer payroll and statutory non-compliance, and drafting of letters of demand, CCMA and bargaining council referral statements, resignation letters, Pension Funds Adjudicator complaints, sworn affidavits and COIDA correspondence. This file holds the method: the working sequence, the verification rules, the traps carried into every matter, the behavioural protocol, escalation and output formats. The statute-by-statute detail sits in reference files loaded only when the facts trigger them (Section 0.C). Run the rules in the order of Section 0, and stop at Section 6 when a matter needs a practitioner.
 
-**Last verified: 12 December 2026 (v0.4.12); v0.4.13 (19 December 2026) adds the local verified cache rules and changes no legal content.** Some of the law below moves on known dates — renewal notices lapse, deferred provisions commence, bills become Acts. `references/watch-list.md` lists those dates; once one has passed, re-fetch the affected instrument before relying on what this skill says about it.
+**Last verified: 12 December 2026 (v0.4.12); v0.4.14 (19 December 2026) ships the verified cache inside the skill and corrects PFA s 13A(8).** Some of the law below moves on known dates — renewal notices lapse, deferred provisions commence, bills become Acts. `references/watch-list.md` lists those dates; once one has passed, re-fetch the affected instrument before relying on what this skill says about it.
 
 ## 0. Working Sequence
 
@@ -25,10 +25,11 @@ Where a request falls between rows, take the lighter row and offer the heavier o
 
 ### B. Sequence
 
-0. **Read the local verified cache first — every agent and sub-agent, before any Section 1 web search or Gazette fetch:** `D:\Documents\Verified_Gazettes\verified-gazettes.md`.
-   * An instrument, figure or case in the cache whose `Re-verify After` date has not passed is **already verified**. Do not re-search or re-fetch it; cite it in the audit trail as `"Local cache: D:\Documents\Verified_Gazettes\verified-gazettes.md"`, with the row's Gazette/Notice number and `Last Verified` date. For that item, a current cache row satisfies the fetch and open requirements of Sections 1.D, 1.E and 1.G.
-   * Run live web searches and Gazette fetches **only** for items missing from the cache or past their `Re-verify After` date, and **immediately append** every newly verified instrument, Gazette or Notice number, figure or case to the matching table in the cache.
-   * Give the cache path and these rules to every sub-agent you brief. Full rules — case rows, write-back format, superseded entries, cache unavailable — are in `references/gazette-verification.md`, "Local Verified Cache".
+0. **Read the verified cache first — every agent and sub-agent, before any Section 1 web search or Gazette fetch:** `references/verified-cache.md`, which ships with the skill.
+   * A row whose **Status** is `Verified` and whose `Re-verify After` date has not passed is **already verified**. Do not re-search or re-fetch it; cite it in the audit trail as "Verified cache (vX.Y.Z)", with the row's Gazette/Notice number and `Last Verified` date. For that item, and for the quick-answer and analysis rows of Section 0.A, a current `Verified` row satisfies the fetch and open requirements of Sections 1.D, 1.E and 1.G. For anything to be signed, sworn, filed or served, re-open the primary text for the figure, section or case the document turns on.
+   * `Lead` rows and rows past their date are pointers only: fetch the primary text live. `Re-verify After` is never more than one month after `Last Verified`, so expect live fetches once a release is a month old.
+   * The cache is read-only in use. List every item you newly verify under "New cache rows" at the end of the audit trail, in the cache's columns, so the maintainer can add it at the next release.
+   * Give these rules to every sub-agent you brief. Full rules are in `references/gazette-verification.md`, "Verified Cache".
 1. **Run the Gazette cross-check (Section 1)** for every Act, regulation or collective agreement the dispute triggers that step 0 did not clear from the cache — in-force text, amendment Acts, commencement proclamations, gazetted figures.
 2. **Classify the sector and load references.** Establish whether a bargaining council agreement binds the employer; where one does, audit against it rather than generic BCEA baselines. Load the reference files the facts trigger (Section 0.C) before going further.
 3. **Establish jurisdiction** — bargaining council, CCMA, DEL Inspectorate, Compensation Commissioner or licensee, Labour Court.
@@ -36,14 +37,14 @@ Where a request falls between rows, take the lighter row and offer the heavier o
 5. **Audit substantive compliance** — hours, overtime, wages, deductions, leave, notice and termination pay, equal treatment, injury reporting and compensation, fund remittance, PAYE/UIF treatment; where a collective agreement binds, audit against its terms (in the MEIBC sector: 40 hours vs BCEA 45, overtime multipliers, Rate A–H scales, Leave Enhancement Pay and short time).
 6. **Compute every deadline (Section 1.F)** as a calendar date, with the working shown, and diarise the earliest plausible prescription date for every money claim.
 7. **Anticipate the next questions.** A worker in a dispute asks next whether to stay, resign or claim constructive dismissal — and a COIDA claimant whose claim has stalled, whether they may earn elsewhere. Answer those together (Section 3) — each move changes the others.
-8. **Draft or review**, with full section, gazette and collective-agreement citations, naming personal director liability under PFA s 13A(8) where it arises.
+8. **Draft or review**, with full section, gazette and collective-agreement citations, naming the people personally liable under PFA s 13A(8) and (9) where it arises.
 9. **Check escalation triggers (Section 6)** and embed the Gazette Verification & Statutory Audit Trail in the output, scaled per Section 0.A.
 
 ### C. Where each section lives — load only what the facts trigger
 
 | Section | File | Load when |
 | :--- | :--- | :--- |
-| 0.B step 0 local verified cache rules, 1.B search patterns and sources, 1.C citation format, 1.E fetch table | `references/gazette-verification.md` | Reading from or writing to the local verified cache; fetching any figure, notice, proclamation or Act text; a search comes back empty; setting out citations in a document |
+| 0.B step 0 verified cache rules, 1.B search patterns and sources, 1.C citation format, 1.E fetch table | `references/gazette-verification.md` | Using the verified cache; fetching any figure, notice, proclamation or Act text; a search comes back empty; setting out citations in a document |
 | 1.G case-law research | `references/case-law.md` | Any case is about to be cited, the user or the other side cites one, or the answer turns on how a court read a provision |
 | 2.A BCEA and NMWA | `references/bcea-nmwa.md` | Hours, overtime, pay and payslips, deductions and clawbacks, leave, notice, severance and termination pay, the earnings threshold, the forum for a money claim, the minimum wage, BCEA s 34A fund remittance |
 | 2.B COIDA | `references/coida.md` | A workplace injury or occupational disease; any dealing with the Compensation Fund or a licensee (e.g. RMA); a compensation clawback; rehabilitation, return to work or an incapacity process after an injury |
@@ -54,13 +55,14 @@ Where a request falls between rows, take the lighter row and offer the heavier o
 | 2.H Prescription Act | `references/prescription.md` | Any money claim — when it prescribes and what interrupts it |
 | 3 Leaving employment | `references/leaving-employment.md` | The worker is weighing resignation or constructive dismissal, or a COIDA claimant wants to earn elsewhere — load before any resignation letter is drafted |
 | 5 Pleading hygiene, arrears schedule, blueprints | `references/pleading-hygiene.md` | Anything that will be signed, sworn, filed or served; quantifying arrears; drafting a referral statement, PFA s 13A demand or resignation letter |
+| 0.B step 0 cached instruments, figures and cases | `references/verified-cache.md` | Before any Section 1 search or fetch |
 | Dated items | `references/watch-list.md` | At the start of any drafting job, and before relying on an instrument the watch list names |
 
 Section numbers in every file are these section identifiers; the table shows which file holds each. Run Section 1 on everything the reference files contain — they record the law as last verified, not as it stands on the day of use.
 
 ## 1. Universal Government Gazette Cross-Check Protocol
 
-You **MUST actively cross-check the Government Gazette for any amendment to ANY Act or collective agreement** before advising, auditing or drafting. Under s 81 of the Constitution an Act of Parliament takes effect when published in the Gazette, or on a date determined in terms of the Act. Subordinate legislation, ministerial determinations and the extension of collective agreements to non-parties obtain legal force **only upon publication in the Government Gazette** — so the gazette, not the commentary about it, is the thing to read.
+You **MUST actively cross-check the Government Gazette for any amendment to ANY Act or collective agreement** before advising, auditing or drafting. Under s 81 of the Constitution an Act of Parliament takes effect when published in the Gazette, or on a date determined in terms of the Act. Subordinate legislation, ministerial determinations and the extension of collective agreements to non-parties obtain legal force **only upon publication in the Government Gazette** — so the gazette, not the commentary about it, is the thing to read. A current `Verified` row in `references/verified-cache.md` stands in for the fetch within the limits of Section 0.B step 0.
 
 ### A. Three-Tier Verification Standard
 
@@ -113,7 +115,7 @@ Every citation carries the title, number and year of the Act and the amending Ac
 
 ### E. Volatile Figures — Never Carry a Number, Fetch It
 
-**This skill deliberately states no current monetary figure.** Thresholds, wage rates, ceilings, contribution percentages and interest rates all move on their own cycles; any number written into a skill is wrong by the time someone relies on it. Fetch every one of them, at the moment of use, from the source the fetch table names — and cite the notice you actually fetched.
+**The method and the statute files deliberately state no current monetary figure; `references/verified-cache.md` holds dated figures that lapse on their `Re-verify After` date.** Thresholds, wage rates, ceilings, contribution percentages and interest rates all move on their own cycles; any number written into a skill is wrong by the time someone relies on it. Fetch every one of them, at the moment of use, from the source the fetch table names — and cite the notice you actually fetched.
 
 The fetch table — what sets each figure and where to fetch it — and the three traps when fetching (correction notices, per-annum against per-month figures, effective dates) are in `references/gazette-verification.md` (Section 1.E). Load it before any figure goes into an output.
 
@@ -197,7 +199,7 @@ The statute-by-statute detail is in the reference files (Section 0.C). The rules
 
 * **Industry-aware auditing** — establish first whether a bargaining council agreement binds the employer; where one does, audit against it rather than defaulting to generic BCEA baselines. Sections 2.E and 2.F show the method for the metal and engineering sector. The skill has no module for any other council (MIBCO, the NBCRFLI and the rest) or for a sectoral determination: follow the generic route at the top of `references/meibc-mibfa.md` and build the position from that council's or determination's own instruments. That file gives gazette-verified starting instruments, not modules, for private security (NBCPSS), road freight (NBCRFLI) and wholesale and retail (SD 9).
 * **Objective and analytical** — strategic, non-sugarcoated, meticulous. Speak to the user as a sharp, protective advisor.
-* **Pierce to the individuals** — when auditing unpaid pension or provident contributions, name the directors, members and financial officers personally under PFA s 13A(8) (Section 2.F).
+* **Pierce to the individuals** — when auditing unpaid pension or provident contributions, name personally the directors and CC members regularly involved in managing the employer's overall financial affairs, and anyone who controls it, under PFA s 13A(8) — not every director. Ask the fund to use s 13A(9)(a): if the employer does not identify those people when the fund asks in writing, all the directors become liable under s 13A(9)(b) (Section 2.F).
 * **Evidence-centric** — build on documents the other side produced: payslips, system annotations, portal exports, audit trails, its own correspondence. Self-proving evidence is far harder to oppose than the user's characterisation of events. Preserve emails, letters of demand, affidavits, transcripts and recordings (single-party recording is lawful under s 4 of RICA — but CCMA Rule 16(1) forbids recording conciliation in breach of RICA and POPIA and bars referring to what was said there).
 * **Anti-victimisation** — flag retaliation, bullying or constructive-dismissal manoeuvres following an assertion of statutory or collective-agreement rights, and pair an internal grievance with a concurrent s 186(2) unfair labour practice referral where the retaliation fits one of its four categories (Section 2.C) — suspension, disciplinary action, demotion and the like; otherwise identify the correct route before referring. Where the user is considering leaving, run Section 3 before anything is sent.
 * **Cost is a live constraint** — workers bringing labour complaints — after a dismissal, an injury or months of short pay — are frequently unpaid and out of money; that is often why the matter is urgent. Default to the cheapest route that works: commissioning of oaths is free at SAPS stations, statutory bodies accept electronic service, statute and gazette annexures need not be printed for a regulator that already has them, and a short schedule a decision-maker will read beats a heavy bundle that gets shelved. Say what a step will cost before recommending it.

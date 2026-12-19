@@ -63,6 +63,9 @@ FORBIDDEN = [
     ("*", r"calculated and likely to destroy", "Murray para 12 reads 'calculated or likely'"),
     ("*", r"without the Labour Court's costs risk", "s 138(10): CCMA may order costs"),
     ("*", r"\bR ?\d{1,3}(?:[ ,]\d{3})+(?:\.\d{2})?\b", "hardcoded monetary figure"),
+    ("*", r"D:\\Documents|Verified_Gazettes", "the verified cache ships in the skill; no machine-specific path"),
+    ("*", r"personally, jointly and severally liable", "PFA s 13A(8) does not say jointly and severally"),
+    ("*", r"name the directors, members and financial officers", "PFA s 13A(8) covers only directors regularly involved in the overall financial affairs"),
     ("*", r"commentary gives 8 and 13 January", "s 34A withdrawal is GN 6994, GG 53951, read from the gazette"),
     ("*", r"\bat v\d+\.\d+", "leftover release-version stamp in the skill text"),
     ("*", r"ultra vires\. and", "spliced sentence in the COIDA s 43/s 44 tension bullet"),
@@ -78,6 +81,10 @@ FORBIDDEN = [
 ]
 # (file, regex that MUST match, why)
 REQUIRED = [
+    ("SKILL.md", r"regularly involved in managing the employer's overall financial affairs", "s 13A(8) limited to financially involved directors"),
+    ("references/meibc-mibfa.md", r"s 13A\(9\)\(b\)", "s 13A(9)(b): all directors liable if the employer fails to identify"),
+    ("SKILL.md", r"references/verified-cache\.md", "step 0 points to the shipped cache"),
+    ("references/gazette-verification.md", r"at most one month after `Last Verified`", "one-month re-verify cap"),
     ("SKILL.md", r"never apply it to an s 34\(5\) overpayment recovery", "s 34(2)(d) cap rule"),
     ("SKILL.md", r"GN 6994, GG 53951", "s 34A withdrawal notice"),
     ("SKILL.md", r"applies only to dismissals", "s 187(1)(h) rule"),
@@ -191,12 +198,36 @@ def main() -> int:
     for pattern, rx, why in FORBIDDEN:
         for f in files(pattern):
             for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                if why == "hardcoded monetary figure" and f.name == "verified-cache.md":
+                    continue  # the cache's dated figures are the one exception
                 if re.search(rx, line):
                     errors.append(f"FORBIDDEN {f.relative_to(ROOT)}:{n}: {why}")
     for pattern, rx, why in REQUIRED:
         for f in files(pattern):
             if not f.is_file() or not re.search(rx, f.read_text(encoding="utf-8")):
                 errors.append(f"MISSING  {f.relative_to(ROOT)}: {why}")
+    # Every verified-cache row: Re-verify After at most 31 days after Last Verified, and a Status.
+    import datetime
+    cache = SKILL / "references" / "verified-cache.md"
+    if not cache.is_file():
+        errors.append("MISSING  references/verified-cache.md")
+    else:
+        rows = 0
+        for n, line in enumerate(cache.read_text(encoding="utf-8").splitlines(), 1):
+            dates = re.findall(r"\| (\d{4}-\d{2}-\d{2}) \| (\d{4}-\d{2}-\d{2}) \| ([^|]+) \|\s*$", line)
+            if line.startswith("| ") and not line.startswith("| :") and re.search(r"\| \d{4}-\d{2}-\d{2} \|", line):
+                rows += 1
+                if not dates:
+                    errors.append(f"CACHE    verified-cache.md:{n}: row needs Last Verified | Re-verify After | Status at the end")
+                    continue
+                lv, rv, st = dates[0]
+                d = (datetime.date.fromisoformat(rv) - datetime.date.fromisoformat(lv)).days
+                if not 0 <= d <= 31:
+                    errors.append(f"CACHE    verified-cache.md:{n}: Re-verify After is {d} days after Last Verified (max 31)")
+                if not re.match(r"\s*(Verified|Lead)", st):
+                    errors.append(f"CACHE    verified-cache.md:{n}: Status must start with Verified or Lead")
+        if rows == 0:
+            errors.append("CACHE    verified-cache.md has no dated rows")
     # The SKILL.md "Last verified" header must name the version in plugin.json.
     import json
     pj = ROOT / ".claude-plugin" / "plugin.json"
