@@ -89,6 +89,7 @@ FORBIDDEN = [
 ]
 # (file, regex that MUST match, why)
 REQUIRED = [
+    ("SKILL.md", r"Compute with `scripts/za_calc\.py`", "deadlines and amounts go through the tested calculator"),
     ("SKILL.md", r"regularly involved in managing the employer's overall financial affairs", "s 13A(8) limited to financially involved directors"),
     ("references/meibc-mibfa.md", r"s 13A\(9\)\(b\)", "s 13A(9)(b): all directors liable if the employer fails to identify"),
     ("SKILL.md", r"references/verified-cache\.md", "step 0 points to the shipped cache"),
@@ -288,6 +289,28 @@ def main() -> int:
         m2 = re.search(r"\*\*Last verified: [^*]*\*\*", wl)
         if not m2 or f"v{ver}" not in m2.group(0):
             errors.append(f"HEADER   watch-list.md 'Last verified' line does not name v{ver} from plugin.json")
+    # Citations: every neutral citation in the skill must be on case-law.md's
+    # "Opened and pinned" or "Named, not yet opened" list, and an unopened case
+    # is never pinned to a paragraph.
+    cite = re.compile(r"\[(\d{4})\]\s+(ZA[A-Z]+)\s+(\d+)")
+    cl = (SKILL / "references" / "case-law.md").read_text(encoding="utf-8")
+    if "## Opened and pinned" not in cl or "## Named, not yet opened" not in cl:
+        errors.append("CITES    case-law.md needs 'Opened and pinned' and 'Named, not yet opened' sections")
+    else:
+        opened_txt, _, rest = cl.partition("## Opened and pinned")[2].partition("## Named, not yet opened")
+        opened = {m.groups() for m in cite.finditer(opened_txt)}
+        unopened = {m.groups() for m in cite.finditer(rest)}
+        for f in [SKILL / "SKILL.md"] + sorted((SKILL / "references").glob("*.md")):
+            for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                for m in cite.finditer(line):
+                    k = m.groups()
+                    if k not in opened and k not in unopened:
+                        errors.append(f"CITES    {f.relative_to(ROOT)}:{n}: [{k[0]}] {k[1]} {k[2]} is not on case-law.md's opened or named lists")
+                    elif k in unopened and k not in opened and re.search(r"\bparas?\.?\s*\[?\d", line[m.end():m.end() + 120]):
+                        errors.append(f"CITES    {f.relative_to(ROOT)}:{n}: [{k[0]}] {k[1]} {k[2]} is unopened but pinned to a paragraph")
+    # The calculators must ship with the skill.
+    if not (SKILL / "scripts" / "za_calc.py").is_file():
+        errors.append("MISSING  scripts/za_calc.py (deadline, TTD and overpayment calculators)")
     # evals/evals.json: well-formed, ids unique and consecutive, every
     # expected_output non-trivial and asking for the not-legal-advice line.
     ev = ROOT / "evals" / "evals.json"

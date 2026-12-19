@@ -17,8 +17,11 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 (same commit as v4)
 
-      - name: Check the skill (guards, cache rules, evals)
+      - name: Check the skill (guards, cache rules, citations, evals)
         run: python3 scripts/check_skill.py
+
+      - name: Calculator known-answer tests
+        run: python3 -m unittest discover -s tests -v
 
       - name: Build the plugin and skill packages
         run: python3 scripts/build_plugin.py
