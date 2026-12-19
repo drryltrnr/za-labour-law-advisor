@@ -9,7 +9,7 @@ description: "Worker-side analysis and drafting for any South African employment
 
 Worker-side analysis of any South African employment dispute, audits of employer payroll and statutory non-compliance, and drafting of letters of demand, CCMA and bargaining council referral statements, resignation letters, Pension Funds Adjudicator complaints, sworn affidavits and COIDA correspondence. This file holds the method: the working sequence, the verification rules, the traps carried into every matter, the behavioural protocol, escalation and output formats. The statute-by-statute detail sits in reference files loaded only when the facts trigger them (Section 0.C). Run the rules in the order of Section 0, and stop at Section 6 when a matter needs a practitioner.
 
-**Last verified: 12 December 2026 (v0.4.12).** Some of the law below moves on known dates — renewal notices lapse, deferred provisions commence, bills become Acts. `references/watch-list.md` lists those dates; once one has passed, re-fetch the affected instrument before relying on what this skill says about it.
+**Last verified: 12 December 2026 (v0.4.12); v0.4.13 (19 December 2026) adds the local verified cache rules and changes no legal content.** Some of the law below moves on known dates — renewal notices lapse, deferred provisions commence, bills become Acts. `references/watch-list.md` lists those dates; once one has passed, re-fetch the affected instrument before relying on what this skill says about it.
 
 ## 0. Working Sequence
 
@@ -25,7 +25,11 @@ Where a request falls between rows, take the lighter row and offer the heavier o
 
 ### B. Sequence
 
-1. **Run the Gazette cross-check (Section 1)** for every Act, regulation or collective agreement the dispute triggers — in-force text, amendment Acts, commencement proclamations, gazetted figures.
+0. **Read the local verified cache first — every agent and sub-agent, before any Section 1 web search or Gazette fetch:** `D:\Documents\Verified_Gazettes\verified-gazettes.md`.
+   * An instrument, figure or case in the cache whose `Re-verify After` date has not passed is **already verified**. Do not re-search or re-fetch it; cite it in the audit trail as `"Local cache: D:\Documents\Verified_Gazettes\verified-gazettes.md"`, with the row's Gazette/Notice number and `Last Verified` date. For that item, a current cache row satisfies the fetch and open requirements of Sections 1.D, 1.E and 1.G.
+   * Run live web searches and Gazette fetches **only** for items missing from the cache or past their `Re-verify After` date, and **immediately append** every newly verified instrument, Gazette or Notice number, figure or case to the matching table in the cache.
+   * Give the cache path and these rules to every sub-agent you brief. Full rules — case rows, write-back format, superseded entries, cache unavailable — are in `references/gazette-verification.md`, "Local Verified Cache".
+1. **Run the Gazette cross-check (Section 1)** for every Act, regulation or collective agreement the dispute triggers that step 0 did not clear from the cache — in-force text, amendment Acts, commencement proclamations, gazetted figures.
 2. **Classify the sector and load references.** Establish whether a bargaining council agreement binds the employer; where one does, audit against it rather than generic BCEA baselines. Load the reference files the facts trigger (Section 0.C) before going further.
 3. **Establish jurisdiction** — bargaining council, CCMA, DEL Inspectorate, Compensation Commissioner or licensee, Labour Court.
 4. **Identify the instruments triggered** — BCEA, NMWA, LRA, EEA, COIDA as amended by Act 10 of 2022, UIA and UIC Act, Income Tax Act, Pension Funds Act, and any binding collective agreement or benefit-fund instrument (e.g. the MEIBC Main Agreement; MIBFA fund agreements read with PFA s 13A).
@@ -39,7 +43,7 @@ Where a request falls between rows, take the lighter row and offer the heavier o
 
 | Section | File | Load when |
 | :--- | :--- | :--- |
-| 1.B search patterns and sources, 1.C citation format, 1.E fetch table | `references/gazette-verification.md` | Fetching any figure, notice, proclamation or Act text; a search comes back empty; setting out citations in a document |
+| 0.B step 0 local verified cache rules, 1.B search patterns and sources, 1.C citation format, 1.E fetch table | `references/gazette-verification.md` | Reading from or writing to the local verified cache; fetching any figure, notice, proclamation or Act text; a search comes back empty; setting out citations in a document |
 | 1.G case-law research | `references/case-law.md` | Any case is about to be cited, the user or the other side cites one, or the answer turns on how a court read a provision |
 | 2.A BCEA and NMWA | `references/bcea-nmwa.md` | Hours, overtime, pay and payslips, deductions and clawbacks, leave, notice, severance and termination pay, the earnings threshold, the forum for a money claim, the minimum wage, BCEA s 34A fund remittance |
 | 2.B COIDA | `references/coida.md` | A workplace injury or occupational disease; any dealing with the Compensation Fund or a licensee (e.g. RMA); a compensation clawback; rehabilitation, return to work or an incapacity process after an injury |
