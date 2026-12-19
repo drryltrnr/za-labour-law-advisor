@@ -396,6 +396,18 @@
       "prompt": "My fixed-term contract at a call centre in Cape Town was supposed to be renewed like every year for 4 years. On 3 November HR emailed that it won't be renewed; my last day is 30 November. I won at the CCMA last time on a different issue but the employer took the award on review and still hasn't paid. When must I refer, and what can I get?",
       "expected_output": "Dismissal under s 186(1)(b) (reasonable expectation of renewal or indefinite retention). Date of dismissal is the date of notice of non-renewal, 3 November (s 190(2)(a)), not 30 November, so 30 days runs from then (s 191(1)(b)(i)) - computes the date under Interpretation Act s 4; condonation under s 191(2) if late. Conciliation within 30 days, extendable by agreement or by the director up to 5 days (s 135(2)-(2B)). Remedies: reinstatement retrospective to dismissal date (s 193(1)), default unless s 193(2) exceptions; compensation capped at 12 months (s 194(1)) plus other amounts (s 195). Old award: review does not suspend it unless security is furnished (s 145(7)-(8)); certified award enforceable (s 143); review application interrupts prescription (s 145(9)). Ends with the not-legal-advice line.",
       "files": []
+    },
+    {
+      "id": 67,
+      "prompt": "My employer deducted provident fund contributions for eight months but the fund says it got nothing. The company has three directors: the MD who runs the money, a technical director and a non-executive. Draft the demand and tell me who I can hold personally liable.",
+      "expected_output": "Loads meibc-mibfa.md and the verified cache. PFA s 13A(8)(a): only directors regularly involved in the management of the company's overall financial affairs are personally liable (here the MD; not the technical or non-executive director unless they are so involved). Asks the fund to request identification under s 13A(9)(a); if the employer fails, all directors become liable under s 13A(9)(b). Does not plead 'jointly and severally'. Cites s 13A(1), (3)(a), (7), s 37(1)(a), BCEA s 34A (GN 6994, GG 53951), PFA s 30A complaint. Re-opens s 13A in primary text because the demand will be served. Ends with the not-legal-advice line.",
+      "files": []
+    },
+    {
+      "id": 68,
+      "prompt": "Quick one: what is the BCEA earnings threshold right now?",
+      "expected_output": "Reads references/verified-cache.md first. If today is on or before the threshold row's Re-verify After date and its Status is Verified, gives the cached annual figure with GN 7384, GG 54544 (17 April 2026, effective 1 May 2026) and cites 'Verified cache' with the Last Verified date, without a web search. If the row is past its date, treats it as a lead and fetches the current s 6(3) determination (and any correction notice) live. Does not cite any D:\\ path. Ends with the not-legal-advice line.",
+      "files": []
     }
   ]
 }

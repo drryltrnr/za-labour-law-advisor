@@ -31,6 +31,7 @@ The core `SKILL.md` holds the method — the working sequence, the verification 
 | `pleading-hygiene.md` | Checks for anything signed, sworn, filed or served |
 | `watch-list.md` | Items that change on known dates, and points not yet confirmed against primary text |
 | `case-law.md` | Finding, opening and pinning judgments (SAFLII, lawlibrary.org.za, legal-research connectors) |
+| `verified-cache.md` | Instruments, figures and cases already read in primary text, each dated and marked `Verified` or `Lead`. Read before any search. A row lapses one month after it was verified, and each release refreshes the rows |
 
 They are part of the skill: the package must contain the whole skill folder (see Installing). `evals/evals.json` holds test prompts with known answers for checking the skill after an edit; it is not packaged.
 
