@@ -426,6 +426,18 @@
       "prompt": "My employer deducted provident fund contributions from my pay all through 2025 and never paid them to the fund. Can a labour inspector make them pay under BCEA s 34A?",
       "expected_output": "No, not for 2025 under s 34A. The notice in GG 25846 of 24 December 2003 excluded the application of s 34A to Pension Funds Act funds until GN 6994, GG 53951 withdrew it on 13 January 2026, with no retrospective clause. s 34A covers contributions falling due from 13 January 2026 only. The 2025 arrears go under PFA s 13A(1), (3)(a) and (7), with s 13A(8)-(9) personal liability, the fund agreements and, in a council's scope, LRA s 33A; a PFA s 30A complaint is also open. Diarises prescription. Ends with the not-legal-advice line.",
       "files": []
+    },
+    {
+      "id": 72,
+      "prompt": "I was injured at work and my employer says it reported it to the Compensation Fund, but my claim seems stuck. How do I get a copy of what my employer actually reported?",
+      "expected_output": "Loads coida.md. Cites COIDA s 39(12): on the employee's request the employer must furnish a copy of the accident notice it gave the Commissioner. Advises a written request naming s 39(12), with proof of sending, before or alongside POPIA s 23 / PAIA s 50. Notes the s 39(1) seven-day report and the s 39(6) and (8) penalties without alleging late reporting before the report date is known. Ends with the not-legal-advice line.",
+      "files": []
+    },
+    {
+      "id": 73,
+      "prompt": "I got hurt at work in March 2026 and my employer says I can't claim COIDA because I broke a safety rule. Is that right?",
+      "expected_output": "No. COIDA s 22(3)(a), as substituted by s 12(a) of Act 10 of 2022 from 23 January 2026, makes compensation payable even where the accident is attributable to the employee's serious and wilful misconduct; s 22(3)(b) was deleted. A March 2026 accident falls under the new text. Notes the s 43(1)(a) 12-month lodging period and s 39(1) employer report. Ends with the not-legal-advice line.",
+      "files": []
     }
   ]
 }
